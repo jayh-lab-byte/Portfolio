@@ -1,0 +1,3161 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "home",
+      "name": "Home",
+      "kind": "home",
+      "blocks": [
+        {
+          "id": "hero-1",
+          "type": "hero",
+          "label": "히어로",
+          "hidden": false,
+          "data": {
+            "kicker": "Jaehyung Lee — Product Designer",
+            "meta": "Portfolio 2020—2027 · Seoul, South Korea",
+            "title": "Product experience Designer",
+            "name": "Jaehyung Lee",
+            "sub": "I design digital products by connecting complex problems, thoughtful systems, and practical execution.",
+            "tagline": "FROM PROBLEM TO PRODUCT.",
+            "image": "asset:hero-contour.webp",
+            "footLeft": "© 2027 Product Designer\nA–Z. No fixed domain",
+            "footRight": "PORTFOLIO ↘"
+          }
+        },
+        {
+          "id": "work-2",
+          "type": "work",
+          "label": "Work 목록",
+          "hidden": false,
+          "data": {
+            "heading": "2020-2024 WORK",
+            "items": [
+              {
+                "name": "CIETY",
+                "year": "2022—2023",
+                "role": "Web3 · Community",
+                "line": "A Web3 platform connecting communities, creators, and digital ownership.",
+                "tags": "Web3 · Community Platform · Product Design · UX/UI",
+                "image": "asset:ciety-hero.webp",
+                "pageId": "case-ciety"
+              },
+              {
+                "name": "OMNUUM",
+                "year": "2022",
+                "role": "Web3 · SaaS",
+                "line": "A no-code tool for creating and managing generative NFT collections.",
+                "tags": "Web3 · NFT No-Code Tool · SaaS · UX/UI",
+                "image": "asset:omnuum-hero.jpg",
+                "pageId": "case-omnuum"
+              },
+              {
+                "name": "MARPPLE SHOP",
+                "year": "2022—2023",
+                "role": "Creator Commerce",
+                "line": "A creator commerce platform for selling custom merchandise and digital products.",
+                "tags": "Creator Economy · E-Commerce · Product Design · UX/UI",
+                "image": "asset:marpple-shop-hero.webp",
+                "pageId": "case-marpple-shop"
+              },
+              {
+                "name": "MARPPLE",
+                "year": "2020—2023",
+                "role": "Custom Commerce",
+                "line": "A custom merchandise platform that brings personal designs to life.",
+                "tags": "Print-on-Demand · Custom Commerce · Product Design · UX/UI",
+                "image": "asset:marpple-hero.webp",
+                "pageId": "case-marpple"
+              }
+            ]
+          }
+        },
+        {
+          "id": "process-3",
+          "type": "process",
+          "label": "How I work",
+          "hidden": false,
+          "data": {
+            "heading": "How I work",
+            "sub": "Thinking in systems. Making with care.",
+            "items": [
+              {
+                "name": "Understand",
+                "text": "Start with the context, constraints, and the problem worth solving."
+              },
+              {
+                "name": "Connect",
+                "text": "Turn complex requirements into clear structures, systems, and user flows."
+              },
+              {
+                "name": "Craft",
+                "text": "Pay attention to the details that make experiences intuitive and meaningful."
+              },
+              {
+                "name": "Make & Refine",
+                "text": "Move ideas into prototypes and working products, then test, learn, and improve."
+              }
+            ]
+          }
+        },
+        {
+          "id": "capabilities-4",
+          "type": "capabilities",
+          "label": "Capabilities",
+          "hidden": false,
+          "data": {
+            "heading": "Capabilities",
+            "sub": "A–Z. No fixed domain",
+            "items": [
+              {
+                "name": "Product UX/UI",
+                "text": "Product structure, UX, UI, and interaction design — from shaping the structure of a product to refining the smallest details."
+              },
+              {
+                "name": "Information Architecture",
+                "text": "Turning complex requirements into clear structures, systems, and user flows that different kinds of users can each understand."
+              },
+              {
+                "name": "Platforms & Tools",
+                "text": "Web3 community platforms, no-code SaaS studios, creator commerce, and custom product platforms — including the admin tools behind them."
+              },
+              {
+                "name": "Design to Delivery",
+                "text": "Working with executives and engineering teams from problem framing through prototypes, QA, launch, and operation."
+              }
+            ]
+          }
+        },
+        {
+          "id": "experience-5",
+          "type": "experience",
+          "label": "Additional experience",
+          "hidden": false,
+          "data": {
+            "heading": "Additional experience",
+            "sub": "Selected projects from agency, team, and contract work.",
+            "items": [
+              {
+                "title": "Marpple Corporation — Product Designer, Product Team",
+                "period": "2020.05 — 2023.11"
+              },
+              {
+                "title": "CIETY — Red Dot 2023 · iF 2024 (team awards)",
+                "period": "2022 — 2023"
+              },
+              {
+                "title": "People Inside (DAYLI Financial) — UX/UI Designer, UX Design Agency",
+                "period": "2016.03 — 2018.09"
+              },
+              {
+                "title": "Koh Young Technology — design system for smart factory inspection (SPI, AOI, KYMERO)",
+                "period": "2018"
+              },
+              {
+                "title": "T map for Car — Jaguar / Land Rover in-vehicle infotainment UX",
+                "period": "2018"
+              },
+              {
+                "title": "SK Telecom — ZUST Drive App · Cookiz App · Smart Home Web App · T freemium+ / Music Mate",
+                "period": "2016 — 2017"
+              },
+              {
+                "title": "KBS News App — personalised news experience, atomic design approach",
+                "period": "2017"
+              },
+              {
+                "title": "Coway — IoCare App, IoT lifestyle experience",
+                "period": "2016 — 2017"
+              }
+            ]
+          }
+        },
+        {
+          "id": "archive-6",
+          "type": "archive",
+          "label": "Project Archive 로고 롤링",
+          "hidden": false,
+          "data": {
+            "heading": "Additional Project Archive",
+            "hint": "Hover a logo to preview · Click to open",
+            "items": [
+              {
+                "name": "CIETY",
+                "image": "asset:ciety-a.webp",
+                "row": "1",
+                "pageId": "case-ciety"
+              },
+              {
+                "name": "OMNUUM",
+                "image": "asset:omnuum-a.webp",
+                "row": "1",
+                "pageId": "case-omnuum"
+              },
+              {
+                "name": "MARPPLE",
+                "image": "asset:marpple-a.webp",
+                "row": "1",
+                "pageId": "case-marpple"
+              },
+              {
+                "name": "MARPPLE SHOP",
+                "image": "asset:marpple-shop-a.webp",
+                "row": "1",
+                "pageId": "case-marpple-shop"
+              },
+              {
+                "name": "Journale",
+                "image": "asset:play-journale.webp",
+                "row": "2",
+                "pageId": "play"
+              },
+              {
+                "name": "gogo!",
+                "image": "asset:play-gogo.webp",
+                "row": "2",
+                "pageId": "play"
+              },
+              {
+                "name": "Postory",
+                "image": "asset:play-postory.webp",
+                "row": "2",
+                "pageId": "play"
+              },
+              {
+                "name": "Cliplish",
+                "image": "asset:play-cliplish.webp",
+                "row": "2",
+                "pageId": "play"
+              },
+              {
+                "name": "Margin",
+                "image": "asset:play-margin.webp",
+                "row": "3",
+                "pageId": "play"
+              },
+              {
+                "name": "CSV Insight",
+                "image": "asset:play-csv.webp",
+                "row": "3",
+                "pageId": "play"
+              },
+              {
+                "name": "CIETY",
+                "image": "asset:ciety-e.webp",
+                "row": "3",
+                "pageId": "case-ciety"
+              },
+              {
+                "name": "OMNUUM",
+                "image": "asset:omnuum-e.webp",
+                "row": "3",
+                "pageId": "case-omnuum"
+              }
+            ]
+          }
+        },
+        {
+          "id": "about-7",
+          "type": "about",
+          "label": "About",
+          "hidden": false,
+          "data": {
+            "label": "About — Jaehyung Lee",
+            "text": "The bigger picture. The smallest details. I'm Jaehyung Lee, a product designer working across product structure, UX, UI, and interaction design. I turn complex ideas into clear, usable experiences — from shaping the structure of a product to refining the smallest details. I care about how things work, how they feel, and how they come together as a whole.",
+            "text2": "Still curious. Still making. I'm exploring new ways to turn ideas into working products by combining design thinking, prototyping, and AI-assisted development — testing ideas early, learning through making, and finding better ways to bring thoughtful experiences to life. Design / Prototype / Build / Iterate."
+          }
+        }
+      ]
+    },
+    {
+      "id": "case-ciety",
+      "name": "CIETY",
+      "kind": "case",
+      "slug": "ciety",
+      "blocks": [
+        {
+          "id": "caseHero-8",
+          "type": "caseHero",
+          "label": "CIETY 히어로",
+          "hidden": false,
+          "data": {
+            "kicker": "Product Design · 2022—2023 · Web3 · Community",
+            "name": "CIETY",
+            "subtitle": "Your World, Your CIETY. One community. Multiple ways to connect.",
+            "line": "A Web3 platform connecting communities, creators, and digital ownership.",
+            "role": "Product UX/UI — Jaehyung Lee",
+            "image": "asset:ciety-main.webp",
+            "alt": "CIETY mobile product and community conversations",
+            "bg": "#bcff00",
+            "ink": "#111214"
+          }
+        },
+        {
+          "id": "caseIntro-9",
+          "type": "caseIntro",
+          "label": "소개 · 메타",
+          "hidden": false,
+          "data": {
+            "text": "CIETY는 서로 다른 참여 방식이 하나의 커뮤니티 안에서 이어지도록 설계한 제품입니다. 커뮤니티를 발견하고, 콘텐츠를 나누고, 실시간으로 소통하며, 자신의 정체성과 소속감을 표현하는 경험까지 — 초기 제품 UX/UI 전반을 담당했습니다.",
+            "role": "Product UX/UI — Jaehyung Lee",
+            "scope": "Onboarding · Community / Channel / Role · Feed / Chat / DM · Live / VOD · My Space · Digital Assets / Commerce",
+            "tools": "제품 방향·구현은 경영진·개발팀 협업 · 브랜드 아이덴티티·서체·Friends는 별도 BX 디자이너와 팀 담당"
+          }
+        },
+        {
+          "id": "film-10",
+          "type": "film",
+          "label": "Film — Giftok in motion",
+          "hidden": false,
+          "data": {
+            "label": "Film — Giftok in motion",
+            "caption": "Giftok — motion study, silent edit",
+            "video": "asset:ciety-giftok.mp4",
+            "poster": "asset:ciety-poster.webp"
+          }
+        },
+        {
+          "id": "splitDark-11",
+          "type": "splitDark",
+          "label": "The experience",
+          "hidden": false,
+          "data": {
+            "label": "02 / The experience",
+            "headline": "A Web3 platform connecting communities, creators, and digital ownership.",
+            "text": "크리에이터의 콘텐츠와 대화, 라이브, 커머스는 여러 서비스에 흩어져 있었습니다. CIETY는 기능을 모으는 대신, 참여가 이어지는 커뮤니티를 설계하고자 했습니다. 같은 커뮤니티를 사용해도 해야 할 일은 달랐습니다 — Creator / Operator는 만들고, 관리하고, 방송하는 경험을, Member / Fan은 발견하고, 가입하고, 참여하는 경험을 필요로 했습니다.",
+            "text2": "CIETY는 서로 다른 참여 방식이 하나의 커뮤니티 안에서 이어지도록 설계한 제품입니다. 커뮤니티를 발견하고, 콘텐츠를 나누고, 실시간으로 소통하며, 자신의 정체성과 소속감을 표현하는 경험까지 — 초기 제품 UX/UI 전반을 담당했습니다."
+          }
+        },
+        {
+          "id": "image-12",
+          "type": "image",
+          "label": "Making Web3 accessible",
+          "hidden": false,
+          "data": {
+            "image": "asset:ciety-a.webp",
+            "alt": "CIETY — Making Web3 accessible",
+            "caption": "Making Web3 accessible",
+            "ratio": "original"
+          }
+        },
+        {
+          "id": "mockup-13",
+          "type": "mockup",
+          "label": "목업 — In context",
+          "hidden": false,
+          "data": {
+            "label": "In context — mockup templates",
+            "caption": "",
+            "template": "plinth-duo",
+            "angle": "front",
+            "theme": "dark",
+            "fit": "fit",
+            "image": "asset:ciety-main.webp",
+            "image2": "asset:ciety-poster.webp",
+            "alt": "CIETY mockup",
+            "projectSlug": "ciety"
+          }
+        },
+        {
+          "id": "flow-14",
+          "type": "flow",
+          "label": "프로젝트 플로우",
+          "hidden": false,
+          "data": {
+            "label": "How it was made — project flow",
+            "items": [
+              {
+                "name": "Discover",
+                "text": "흩어진 크리에이터의 콘텐츠·대화·라이브·커머스"
+              },
+              {
+                "name": "Define",
+                "text": "기능을 모으는 대신, 참여가 이어지는 커뮤니티"
+              },
+              {
+                "name": "Design",
+                "text": "커뮤니티·채널·역할·피드·라이브 경험 설계"
+              },
+              {
+                "name": "Develop",
+                "text": "권한·상태·VOD 흐름을 개발팀과 조율"
+              },
+              {
+                "name": "Deliver",
+                "text": "실제 구현·배포 — Live & same-channel VOD"
+              }
+            ]
+          }
+        },
+        {
+          "id": "quote-15",
+          "type": "quote",
+          "label": "인용",
+          "hidden": false,
+          "data": {
+            "text": "기능을 연결하는 것만으로, 참여가 지속되는 것은 아니었습니다.",
+            "attribution": "Jaehyung Lee — on CIETY"
+          }
+        },
+        {
+          "id": "split-16",
+          "type": "split",
+          "label": "Making Web3 accessible",
+          "hidden": false,
+          "data": {
+            "label": "Making Web3 accessible",
+            "text": "Web3를 이해하기 전에, 먼저 커뮤니티에 참여할 수 있도록. 2022년 초기 탐색안에는 DAO, Project, Wallet처럼 Web3에 익숙한 사용자를 전제로 한 개념이 앞에 있었습니다. 2023년 후속 설계에서는 커뮤니티를 발견하고 가입하는 행동을 중심에 두고, 계정과 소셜 로그인으로 시작하는 흐름을 강화했습니다. 진입을 쉽게 만드는 것과 모든 행동을 허용하는 것은 다른 문제였습니다 — 가입(JOIN), 채널 접근(ACCESS), 역할별 행동 권한(ACT)을 구분했습니다.",
+            "text2": ""
+          }
+        },
+        {
+          "id": "duo-17",
+          "type": "duo",
+          "label": "Selected screens",
+          "hidden": false,
+          "data": {
+            "label": "Selected screens",
+            "image1": "asset:ciety-c.webp",
+            "caption1": "Creator / Operator — 역할별 멤버 관리 UI",
+            "image2": "asset:ciety-d.webp",
+            "caption2": "Live → VOD — 같은 채널에 남는 VOD"
+          }
+        },
+        {
+          "id": "gallery-18",
+          "type": "gallery",
+          "label": "Gallery",
+          "hidden": false,
+          "data": {
+            "label": "Gallery",
+            "imageMain": "asset:ciety-main.webp",
+            "captionMain": "CIETY — main visual",
+            "image2": "asset:ciety-e.webp",
+            "caption2": "Screen detail",
+            "image3": "asset:ciety-f.webp",
+            "caption3": "Screen study"
+          }
+        },
+        {
+          "id": "stats-19",
+          "type": "stats",
+          "label": "Outcome in short",
+          "hidden": false,
+          "data": {
+            "label": "Outcome in short",
+            "items": [
+              {
+                "value": "Live → VOD",
+                "text": "방송이 끝나도 콘텐츠는 같은 채널에 남도록 설계·구현"
+              },
+              {
+                "value": "Join / Access / Act",
+                "text": "가입·채널 접근·행동 권한을 구분한 접근 모델"
+              },
+              {
+                "value": "0 → 1",
+                "text": "초기 제품 UX/UI 전반 담당"
+              }
+            ]
+          }
+        },
+        {
+          "id": "specs-20",
+          "type": "specs",
+          "label": "Project facts",
+          "hidden": false,
+          "data": {
+            "label": "Project facts",
+            "items": [
+              {
+                "name": "Period",
+                "text": "2022—2023"
+              },
+              {
+                "name": "Company",
+                "text": "Marpple Corporation"
+              },
+              {
+                "name": "Role",
+                "text": "Product UX/UI — 초기 제품 전반"
+              },
+              {
+                "name": "Scope",
+                "text": "Community · Live / VOD · My Space · Commerce"
+              },
+              {
+                "name": "Featured case",
+                "text": "Live & VOD — 권한·상태·종료 후 VOD"
+              },
+              {
+                "name": "Recognition",
+                "text": "Red Dot 2023 · iF 2024 (팀 수상)"
+              }
+            ]
+          }
+        },
+        {
+          "id": "outcome-21",
+          "type": "outcome",
+          "label": "Outcome",
+          "hidden": false,
+          "data": {
+            "label": "Outcome",
+            "text": "CIETY의 제품 UX/UI 전반을 담당하며 경영진·개발팀·BX 디자이너와 협업했습니다. Live의 권한·상태 설계와, 방송 종료 후 같은 채널에 VOD가 남는 경험은 개발팀과 조율해 실제 구현·배포했습니다. Red Dot 2023 · iF 2024는 팀 수상입니다."
+          }
+        },
+        {
+          "id": "nextProject-22",
+          "type": "nextProject",
+          "label": "다음 프로젝트",
+          "hidden": false,
+          "data": {
+            "label": "Next project",
+            "name": "OMNUUM",
+            "meta": "2022 — Web3 · SaaS",
+            "pageId": "case-omnuum"
+          }
+        }
+      ]
+    },
+    {
+      "id": "case-omnuum",
+      "name": "OMNUUM",
+      "kind": "case",
+      "slug": "omnuum",
+      "blocks": [
+        {
+          "id": "caseHero-23",
+          "type": "caseHero",
+          "label": "OMNUUM 히어로",
+          "hidden": false,
+          "data": {
+            "kicker": "Product Design · 2022 · Web3 · SaaS",
+            "name": "OMNUUM",
+            "subtitle": "From creative ideas to working NFT projects.",
+            "line": "A no-code tool for creating and managing generative NFT collections.",
+            "role": "Product UX/UI · Information Architecture · Interaction",
+            "image": "asset:omnuum-a.webp",
+            "alt": "OMNUUM generative NFT collection tool on a laptop",
+            "bg": "#1b1d20",
+            "ink": "#ffffff"
+          }
+        },
+        {
+          "id": "caseIntro-24",
+          "type": "caseIntro",
+          "label": "소개 · 메타",
+          "hidden": false,
+          "data": {
+            "text": "NFT 컬렉션 제작부터 발행과 운영까지, 복잡한 과정을 하나의 Studio로. OMNUUM은 컬렉션 생성과 검수, 민팅 일정, 웹사이트 제작, 멤버십과 팀 관리 등 프로젝트 전반의 작업을 하나의 Studio에서 다룰 수 있도록 설계한 제품입니다.",
+            "role": "Product UX/UI · Information Architecture · Interaction",
+            "scope": "Generative Art Builder · Mint Schedule & Reveal · Website Builder · Studio Operations",
+            "tools": "CEO·CTO·개발팀과 기술 및 사업 조건을 확인하며 설계"
+          }
+        },
+        {
+          "id": "film-25",
+          "type": "film",
+          "label": "Film — Generative Art Builder tutorial",
+          "hidden": false,
+          "data": {
+            "label": "Film — Generative Art Builder tutorial",
+            "caption": "GAB tutorial — layer, trait & result combinations",
+            "video": "asset:omnuum-gab.mp4",
+            "poster": "asset:omnuum-poster.webp"
+          }
+        },
+        {
+          "id": "splitDark-26",
+          "type": "splitDark",
+          "label": "The context",
+          "hidden": false,
+          "data": {
+            "label": "02 / The context",
+            "headline": "A no-code tool for creating and managing generative NFT collections.",
+            "text": "이미지를 만드는 일보다, 프로젝트를 완성하는 과정이 더 복잡했습니다. NFT 프로젝트를 만들기 위해서는 이미지 레이어와 희귀도를 정의하는 것뿐 아니라, 메타데이터와 컨트랙트, 민팅 일정, 프로젝트 웹사이트와 운영 환경까지 준비해야 했습니다. 전문 기술을 없애는 것이 아니라, 사용자가 실행할 수 있는 작업으로 바꾸는 것이 과제였습니다.",
+            "text2": "NFT 컬렉션 제작부터 발행과 운영까지, 복잡한 과정을 하나의 Studio로. OMNUUM은 컬렉션 생성과 검수, 민팅 일정, 웹사이트 제작, 멤버십과 팀 관리 등 프로젝트 전반의 작업을 하나의 Studio에서 다룰 수 있도록 설계한 제품입니다."
+          }
+        },
+        {
+          "id": "image-27",
+          "type": "image",
+          "label": "Featured case — Generative Art Builder",
+          "hidden": false,
+          "data": {
+            "image": "asset:omnuum-a.webp",
+            "alt": "OMNUUM — Featured case — Generative Art Builder",
+            "caption": "Featured case — Generative Art Builder",
+            "ratio": "original"
+          }
+        },
+        {
+          "id": "mockup-28",
+          "type": "mockup",
+          "label": "목업 — In context",
+          "hidden": false,
+          "data": {
+            "label": "In context — mockup templates",
+            "caption": "",
+            "template": "plinth-macbook",
+            "angle": "front",
+            "theme": "light",
+            "fit": "fit",
+            "image": "asset:omnuum-a.webp",
+            "image2": "asset:omnuum-f.webp",
+            "alt": "OMNUUM mockup",
+            "projectSlug": "omnuum"
+          }
+        },
+        {
+          "id": "flow-29",
+          "type": "flow",
+          "label": "프로젝트 플로우",
+          "hidden": false,
+          "data": {
+            "label": "How it was made — project flow",
+            "items": [
+              {
+                "name": "Create",
+                "text": "레이어·Trait·희귀도 등 생성 규칙 설정"
+              },
+              {
+                "name": "Validate",
+                "text": "그리드 기반 검수와 선택적 재생성"
+              },
+              {
+                "name": "Publish",
+                "text": "Mint Schedule & Reveal — 단계와 조건 확인"
+              },
+              {
+                "name": "Build",
+                "text": "Website Builder — 모듈로 사이트 구성"
+              },
+              {
+                "name": "Operate",
+                "text": "팀·멤버십·결제 등 Studio 운영"
+              }
+            ]
+          }
+        },
+        {
+          "id": "quote-30",
+          "type": "quote",
+          "label": "인용",
+          "hidden": false,
+          "data": {
+            "text": "반복 작업을 줄이는 것과, 사용자의 판단까지 없애는 것은 다릅니다.",
+            "attribution": "Jaehyung Lee — on OMNUUM"
+          }
+        },
+        {
+          "id": "split-31",
+          "type": "split",
+          "label": "Featured case — Generative Art Builder",
+          "hidden": false,
+          "data": {
+            "label": "Featured case — Generative Art Builder",
+            "text": "수천 장을 더 빠르게 만드는 것보다, 어떻게 검수할지가 중요했습니다. 초기에는 생성된 이미지를 한 장씩 확인하고 승인하는 방식이 논의됐지만, 컬렉션이 수천 장으로 늘어날수록 같은 확인 행동을 반복해야 했습니다. 선택한 방식은 Grid-based review — 전체 결과를 한눈에 검수하고, 문제가 있는 이미지를 찾아 필요한 부분만 다시 생성합니다. 검수의 목적은 모든 이미지를 반복해서 클릭하는 것이 아니라, 문제가 있는 결과를 발견하고 판단하는 것이었습니다.",
+            "text2": ""
+          }
+        },
+        {
+          "id": "duo-32",
+          "type": "duo",
+          "label": "Selected screens",
+          "hidden": false,
+          "data": {
+            "label": "Selected screens",
+            "image1": "asset:omnuum-c.webp",
+            "caption1": "Website Builder — Page / Module Tree",
+            "image2": "asset:omnuum-d.webp",
+            "caption2": "Review — 검수 전 안내 설계 화면"
+          }
+        },
+        {
+          "id": "gallery-33",
+          "type": "gallery",
+          "label": "Gallery",
+          "hidden": false,
+          "data": {
+            "label": "Gallery",
+            "imageMain": "asset:omnuum-a.webp",
+            "captionMain": "OMNUUM — main visual",
+            "image2": "asset:omnuum-e.webp",
+            "caption2": "Screen detail",
+            "image3": "asset:omnuum-f.webp",
+            "caption3": "Screen study"
+          }
+        },
+        {
+          "id": "stats-34",
+          "type": "stats",
+          "label": "Outcome in short",
+          "hidden": false,
+          "data": {
+            "label": "Outcome in short",
+            "items": [
+              {
+                "value": "0 → 1",
+                "text": "초기 제품 설계"
+              },
+              {
+                "value": "End-to-end",
+                "text": "UX/UI · IA · Interaction"
+              },
+              {
+                "value": "Launched",
+                "text": "실제 출시 및 운영된 제품"
+              }
+            ]
+          }
+        },
+        {
+          "id": "specs-35",
+          "type": "specs",
+          "label": "Project facts",
+          "hidden": false,
+          "data": {
+            "label": "Project facts",
+            "items": [
+              {
+                "name": "Period",
+                "text": "2022"
+              },
+              {
+                "name": "Company",
+                "text": "Marpple Corporation"
+              },
+              {
+                "name": "Role",
+                "text": "초기 제품 UX/UI · IA · Interaction 전반"
+              },
+              {
+                "name": "Scope",
+                "text": "Project → Collection 구조, 작업 대상·시점·실행자 구분"
+              },
+              {
+                "name": "Featured case",
+                "text": "Generative Art Builder — 그리드 검수"
+              },
+              {
+                "name": "Status",
+                "text": "Launched — 실제 출시 및 운영"
+              }
+            ]
+          }
+        },
+        {
+          "id": "outcome-36",
+          "type": "outcome",
+          "label": "Outcome",
+          "hidden": false,
+          "data": {
+            "label": "Outcome",
+            "text": "OMNUUM은 단순한 콘셉트 디자인이 아니라 실제 출시·운영된 제품이었습니다. 생성 규칙부터 검수, 민팅과 Reveal, 웹사이트, 팀과 멤버십, 결제에 이르기까지 서로 다른 작업을 하나의 제품 안에서 이해할 수 있는 경험으로 구체화했습니다."
+          }
+        },
+        {
+          "id": "nextProject-37",
+          "type": "nextProject",
+          "label": "다음 프로젝트",
+          "hidden": false,
+          "data": {
+            "label": "Next project",
+            "name": "MARPPLE SHOP",
+            "meta": "2022—2023 — Creator Commerce",
+            "pageId": "case-marpple-shop"
+          }
+        }
+      ]
+    },
+    {
+      "id": "case-marpple-shop",
+      "name": "MARPPLE SHOP",
+      "kind": "case",
+      "slug": "marpple-shop",
+      "blocks": [
+        {
+          "id": "caseHero-38",
+          "type": "caseHero",
+          "label": "MARPPLE SHOP 히어로",
+          "hidden": false,
+          "data": {
+            "kicker": "Product Design · 2022—2023 · Creator Commerce",
+            "name": "MARPPLE SHOP",
+            "subtitle": "More than a storefront.",
+            "line": "A creator commerce platform for selling custom merchandise and digital products.",
+            "role": "Product UX/UI · Web / Mobile / Admin",
+            "image": "asset:marpple-shop-g.webp",
+            "alt": "MARPPLE SHOP creator merchandise campaign",
+            "bg": "#1b1d20",
+            "ink": "#ffffff"
+          }
+        },
+        {
+          "id": "caseIntro-39",
+          "type": "caseIntro",
+          "label": "소개 · 메타",
+          "hidden": false,
+          "data": {
+            "text": "크리에이터가 자신의 디자인으로 상품을 만들고 판매하는 곳. 팬이 새로운 크리에이터를 발견하고, 좋아하는 작품을 구매하는 곳. MARPPLE SHOP은 그 경험을 지속적으로 운영하는 도구까지 함께 필요한 플랫폼입니다.",
+            "role": "Product UX/UI · Web / Mobile / Admin",
+            "scope": "Buyer / Creator Shop · Seller Studio · Internal Admin · Plus Admin",
+            "tools": "고객용 메인·크리에이터 숍부터 운영 도구까지 여러 사용자 접점 설계"
+          }
+        },
+        {
+          "id": "splitDark-40",
+          "type": "splitDark",
+          "label": "The context",
+          "hidden": false,
+          "data": {
+            "label": "02 / The context",
+            "headline": "A creator commerce platform for selling custom merchandise and digital products.",
+            "text": "판매 화면은 커머스 경험의 일부에 불과했습니다. 크리에이터가 상품을 판매하기 위해서는 디자인을 적용하고 가격과 판매 조건을 설정해야 하고, 팬은 상품뿐 아니라 어떤 크리에이터의 작품인지 이해하고 구매해야 합니다. BUYER는 발견 → 탐색 → 구매, SELLER는 제작 → 판매 설정 → 관리, OPERATOR는 콘텐츠 등록 → 게시 → 노출, BRAND MANAGER는 브랜드 → 연결된 셀러 → 사이트 운영을 담당합니다.",
+            "text2": "크리에이터가 자신의 디자인으로 상품을 만들고 판매하는 곳. 팬이 새로운 크리에이터를 발견하고, 좋아하는 작품을 구매하는 곳. MARPPLE SHOP은 그 경험을 지속적으로 운영하는 도구까지 함께 필요한 플랫폼입니다.",
+            "_extra": []
+          }
+        },
+        {
+          "id": "image-41",
+          "type": "image",
+          "label": "Featured case — Content operations",
+          "hidden": false,
+          "data": {
+            "image": "asset:marpple-shop-a.webp",
+            "alt": "MARPPLE SHOP — Featured case — Content operations",
+            "caption": "Featured case — Content operations",
+            "ratio": "original"
+          }
+        },
+        {
+          "id": "mockup-42",
+          "type": "mockup",
+          "label": "목업 — In context",
+          "hidden": false,
+          "data": {
+            "label": "In context — mockup templates",
+            "caption": "",
+            "template": "plinth-trio",
+            "angle": "front",
+            "theme": "light",
+            "fit": "fit",
+            "image": "asset:marpple-shop-b.webp",
+            "image2": "asset:marpple-shop-f.webp",
+            "alt": "MARPPLE SHOP mockup",
+            "projectSlug": "marpple-shop"
+          }
+        },
+        {
+          "id": "flow-43",
+          "type": "flow",
+          "label": "프로젝트 플로우",
+          "hidden": false,
+          "data": {
+            "label": "How it was made — project flow",
+            "items": [
+              {
+                "name": "Discover",
+                "text": "반복되는 콘텐츠 변경 요청과 전달 과정"
+              },
+              {
+                "name": "Define",
+                "text": "콘텐츠를 책임지는 사람이 직접 바꿀 수 없었던 문제"
+              },
+              {
+                "name": "Design",
+                "text": "이미지와 문구 분리, Admin 편집 경험"
+              },
+              {
+                "name": "Develop",
+                "text": "Content / Publish / Placement 구분"
+              },
+              {
+                "name": "Deliver",
+                "text": "운영자 self-service 운영 경험"
+              }
+            ]
+          }
+        },
+        {
+          "id": "quote-44",
+          "type": "quote",
+          "label": "인용",
+          "hidden": false,
+          "data": {
+            "text": "문제를 해결하는 방법이 반드시 새로운 화면을 만드는 것일 필요는 없었습니다.",
+            "attribution": "Jaehyung Lee — on MARPPLE SHOP"
+          }
+        },
+        {
+          "id": "split-45",
+          "type": "split",
+          "label": "Featured case — Content operations",
+          "hidden": false,
+          "data": {
+            "label": "Featured case — Content operations",
+            "text": "아홉 벌에서 한 번의 운영으로. 당시 프로모션 콘텐츠를 변경하려면 기기와 언어에 맞춰 3 × 3 = 9가지 이미지 버전을 제작해 개발팀에 전달해야 했습니다. 저는 이미지 안에 고정되어 있던 텍스트를 분리하고, 콘텐츠를 운영하는 담당자가 Admin에서 직접 수정·게시할 수 있는 방식을 제안했습니다. 핵심은 배너를 자동으로 만들어주는 기능이 아니라, 반복적인 수정과 게시 요청을 운영자 스스로 완료할 수 있는 작업으로 바꾸는 것이었습니다. 입력(CONTENT), 공개(PUBLISH), 노출(PLACEMENT)은 서로 다른 결정으로 구분했습니다.",
+            "text2": ""
+          }
+        },
+        {
+          "id": "duo-46",
+          "type": "duo",
+          "label": "Selected screens",
+          "hidden": false,
+          "data": {
+            "label": "Selected screens",
+            "image1": "asset:marpple-shop-c.webp",
+            "caption1": "Seller Studio — 판매 정보·가격·예상 수익",
+            "image2": "asset:marpple-shop-d.webp",
+            "caption2": "Banner maker — 이미지와 언어별 입력 분리"
+          }
+        },
+        {
+          "id": "gallery-47",
+          "type": "gallery",
+          "label": "Gallery",
+          "hidden": false,
+          "data": {
+            "label": "Gallery",
+            "imageMain": "asset:marpple-shop-g.webp",
+            "captionMain": "MARPPLE SHOP — main visual",
+            "image2": "asset:marpple-shop-e.webp",
+            "caption2": "Screen detail",
+            "image3": "asset:marpple-shop-f.webp",
+            "caption3": "Screen study"
+          }
+        },
+        {
+          "id": "stats-48",
+          "type": "stats",
+          "label": "Outcome in short",
+          "hidden": false,
+          "data": {
+            "label": "Outcome in short",
+            "items": [
+              {
+                "value": "3 × 3 = 9",
+                "text": "기기·언어별 이미지 버전 조합을 하나의 운영 흐름으로"
+              },
+              {
+                "value": "Multi-sided",
+                "text": "구매자·셀러·운영자 경험"
+              },
+              {
+                "value": "Self-service",
+                "text": "직접 등록·예약·편성"
+              }
+            ]
+          }
+        },
+        {
+          "id": "specs-49",
+          "type": "specs",
+          "label": "Project facts",
+          "hidden": false,
+          "data": {
+            "label": "Project facts",
+            "items": [
+              {
+                "name": "Period",
+                "text": "2022—2023"
+              },
+              {
+                "name": "Company",
+                "text": "Marpple Corporation"
+              },
+              {
+                "name": "Role",
+                "text": "Product UX/UI — Web / Mobile / Admin"
+              },
+              {
+                "name": "Scope",
+                "text": "Buyer · Seller · Operator · Brand Manager"
+              },
+              {
+                "name": "Featured case",
+                "text": "Content Operations — 9 versions → 1 workflow"
+              },
+              {
+                "name": "Decision",
+                "text": "Seller-centered pricing — 내 수익 → 소비자 가격"
+              }
+            ]
+          }
+        },
+        {
+          "id": "outcome-50",
+          "type": "outcome",
+          "label": "Outcome",
+          "hidden": false,
+          "data": {
+            "label": "Outcome",
+            "text": "MARPPLE SHOP에서는 크리에이터의 제작·판매와 팬의 발견·구매, 플랫폼의 운영·브랜드 관리를 연결하는 여러 제품 경험에 참여했습니다. 운영자가 Admin을 통해 직접 변경할 수 있는 범위가 넓어지면서, 콘텐츠팀과 개발팀 사이의 반복적인 전달 부담이 줄어든 경험도 있었습니다."
+          }
+        },
+        {
+          "id": "nextProject-51",
+          "type": "nextProject",
+          "label": "다음 프로젝트",
+          "hidden": false,
+          "data": {
+            "label": "Next project",
+            "name": "MARPPLE",
+            "meta": "2020—2023 — Custom Commerce",
+            "pageId": "case-marpple"
+          }
+        }
+      ]
+    },
+    {
+      "id": "case-marpple",
+      "name": "MARPPLE",
+      "kind": "case",
+      "slug": "marpple",
+      "blocks": [
+        {
+          "id": "caseHero-52",
+          "type": "caseHero",
+          "label": "MARPPLE 히어로",
+          "hidden": false,
+          "data": {
+            "kicker": "Product Design · 2020—2023 · Custom Commerce",
+            "name": "MARPPLE",
+            "subtitle": "Make it yours. Make it real.",
+            "line": "A custom merchandise platform that brings personal designs to life.",
+            "role": "Product UX/UI · Maker / Sticker / BIZ",
+            "image": "asset:marpple-a.webp",
+            "alt": "Custom jacket configuration interface",
+            "bg": "#1b1d20",
+            "ink": "#ffffff"
+          }
+        },
+        {
+          "id": "caseIntro-53",
+          "type": "caseIntro",
+          "label": "소개 · 메타",
+          "hidden": false,
+          "data": {
+            "text": "누구나 자신의 디자인을 실제 상품으로 만들 수 있도록. MARPPLE은 사용자가 화면에서 이미지를 배치하는 순간부터 상품의 재질과 규격, 인쇄와 재단, 수량에 따른 제작 조건을 함께 고려해야 하는 커스터마이징 플랫폼입니다.",
+            "role": "Product UX/UI · Maker / Sticker / BIZ",
+            "scope": "Product Maker · Sticker Editor · Desktop & Mobile Navigation · BIZ Discovery",
+            "tools": "제작센터 방문과 현장 직원·운영자 인터뷰로 제작 과정 이해"
+          }
+        },
+        {
+          "id": "film-54",
+          "type": "film",
+          "label": "Film — Maker QA recording",
+          "hidden": false,
+          "data": {
+            "label": "Film — Maker QA recording",
+            "caption": "Maker QA — screen recording, silent edit",
+            "video": "asset:marpple-qa.mp4",
+            "poster": "asset:marpple-poster.webp"
+          }
+        },
+        {
+          "id": "splitDark-55",
+          "type": "splitDark",
+          "label": "The context",
+          "hidden": false,
+          "data": {
+            "label": "02 / The context",
+            "headline": "A custom merchandise platform that brings personal designs to life.",
+            "text": "화면에서 완성된 디자인이, 그대로 제작 가능한 것은 아니었습니다. 스티커에는 재단할 윤곽이 필요하고, 상품에 따라 인쇄할 수 있는 색상과 인쇄면의 조건이 달라집니다. 단체 제작에서는 수량과 단가 역시 중요한 판단 기준이 됩니다. 디자인할 수 있는 것과 실제 만들 수 있는 것 사이의 간격을 줄이는 일이 중요했습니다 — DESIGN → VALIDATE → PRODUCE → DELIVER.",
+            "text2": "누구나 자신의 디자인을 실제 상품으로 만들 수 있도록. MARPPLE은 사용자가 화면에서 이미지를 배치하는 순간부터 상품의 재질과 규격, 인쇄와 재단, 수량에 따른 제작 조건을 함께 고려해야 하는 커스터마이징 플랫폼입니다."
+          }
+        },
+        {
+          "id": "image-56",
+          "type": "image",
+          "label": "Featured case — Sticker Editor",
+          "hidden": false,
+          "data": {
+            "image": "asset:marpple-a.webp",
+            "alt": "MARPPLE — Featured case — Sticker Editor",
+            "caption": "Featured case — Sticker Editor",
+            "ratio": "original"
+          }
+        },
+        {
+          "id": "mockup-57",
+          "type": "mockup",
+          "label": "목업 — In context",
+          "hidden": false,
+          "data": {
+            "label": "In context — mockup templates",
+            "caption": "",
+            "template": "plinth-scene-macbook",
+            "angle": "night-desk",
+            "theme": "dark",
+            "fit": "fit",
+            "image": "asset:marpple-a.webp",
+            "image2": "asset:marpple-e.webp",
+            "alt": "MARPPLE mockup",
+            "projectSlug": "marpple"
+          }
+        },
+        {
+          "id": "flow-58",
+          "type": "flow",
+          "label": "프로젝트 플로우",
+          "hidden": false,
+          "data": {
+            "label": "How it was made — project flow",
+            "items": [
+              {
+                "name": "Design",
+                "text": "이미지·텍스트·크기·배치"
+              },
+              {
+                "name": "Validate",
+                "text": "윤곽·규격·인쇄 조건"
+              },
+              {
+                "name": "Produce",
+                "text": "제작 데이터·인쇄·재단"
+              },
+              {
+                "name": "Deliver",
+                "text": "검품·포장·배송"
+              },
+              {
+                "name": "Improve",
+                "text": "카테고리·GNB·탐색 개선과 QA"
+              }
+            ]
+          }
+        },
+        {
+          "id": "quote-59",
+          "type": "quote",
+          "label": "인용",
+          "hidden": false,
+          "data": {
+            "text": "좋은 제작 경험은 사용자가 자유롭게 디자인하는 순간과, 그 결과를 믿고 주문하는 순간을 연결합니다.",
+            "attribution": "Jaehyung Lee — on MARPPLE"
+          }
+        },
+        {
+          "id": "split-60",
+          "type": "split",
+          "label": "Featured case — Sticker Editor",
+          "hidden": false,
+          "data": {
+            "label": "Featured case — Sticker Editor",
+            "text": "쉽게 시작하되, 원하는 만큼 정교하게. 자유형 스티커는 디자인의 외곽을 따라 실제로 재단될 윤곽, 즉 칼선(Cutline)을 정의해야 합니다. 처음부터 직접 그리기는 세밀하지만 경로 편집을 익혀야 하고, 자동 결과만 사용하기는 쉽지만 의도와 다른 윤곽을 수정하기 어렵습니다. 선택한 방식은 Automatic first, Manual when needed — 자동으로 칼선을 만들고, 필요한 경우 직접 보정할 수 있도록 했습니다.",
+            "text2": ""
+          }
+        },
+        {
+          "id": "duo-61",
+          "type": "duo",
+          "label": "Selected screens",
+          "hidden": false,
+          "data": {
+            "label": "Selected screens",
+            "image1": "asset:marpple-c.webp",
+            "caption1": "Desktop Navigation — PC Hover GNB",
+            "image2": "asset:marpple-d.webp",
+            "caption2": "Product Discovery — BIZ 상품 탐색"
+          }
+        },
+        {
+          "id": "gallery-62",
+          "type": "gallery",
+          "label": "Gallery",
+          "hidden": false,
+          "data": {
+            "label": "Gallery",
+            "imageMain": "asset:marpple-a.webp",
+            "captionMain": "MARPPLE — main visual",
+            "image2": "asset:marpple-e.webp",
+            "caption2": "Screen detail",
+            "image3": "asset:marpple-f.webp",
+            "caption3": "Screen study"
+          }
+        },
+        {
+          "id": "stats-63",
+          "type": "stats",
+          "label": "Outcome in short",
+          "hidden": false,
+          "data": {
+            "label": "Outcome in short",
+            "items": [
+              {
+                "value": "Auto → Manual",
+                "text": "자동 칼선으로 시작, 필요할 때 직접 보정"
+              },
+              {
+                "value": "3 views",
+                "text": "Category · Attribute · Curation으로 나눈 탐색 정보"
+              },
+              {
+                "value": "QA & Delivery",
+                "text": "설계·개발·배포 검증까지 참여"
+              }
+            ]
+          }
+        },
+        {
+          "id": "specs-64",
+          "type": "specs",
+          "label": "Project facts",
+          "hidden": false,
+          "data": {
+            "label": "Project facts",
+            "items": [
+              {
+                "name": "Period",
+                "text": "2020—2023"
+              },
+              {
+                "name": "Company",
+                "text": "Marpple Corporation"
+              },
+              {
+                "name": "Role",
+                "text": "Product UX/UI — Maker / Sticker / BIZ"
+              },
+              {
+                "name": "Scope",
+                "text": "2020–2022 Maker & Sticker · 2023 BIZ & GNB"
+              },
+              {
+                "name": "Featured case",
+                "text": "Sticker Editor — 자동 칼선 + 직접 보정"
+              },
+              {
+                "name": "Principle",
+                "text": "Category ≠ Attribute ≠ Curation"
+              }
+            ]
+          }
+        },
+        {
+          "id": "outcome-65",
+          "type": "outcome",
+          "label": "Outcome",
+          "hidden": false,
+          "data": {
+            "label": "Outcome",
+            "text": "MARPPLE에서는 이미지 편집과 스티커 제작 경험을 다루고, 이후 운영 중인 제품의 카테고리·GNB·상품 탐색 개선과 개발 QA에도 참여했습니다. 2023년 10월에는 카테고리 적용과 스테이지 검증, 배포 체크와 이후 QA에 참여했습니다."
+          }
+        },
+        {
+          "id": "nextProject-66",
+          "type": "nextProject",
+          "label": "다음 프로젝트",
+          "hidden": false,
+          "data": {
+            "label": "Next project",
+            "name": "CIETY",
+            "meta": "2022—2023 — Web3 · Community",
+            "pageId": "case-ciety"
+          }
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "name": "Play",
+      "kind": "play",
+      "blocks": [
+        {
+          "id": "playHero-67",
+          "type": "playHero",
+          "label": "Play 히어로",
+          "hidden": false,
+          "data": {
+            "title": "Play",
+            "sub": "Personal experiments with AI",
+            "text": "What if I could just build it? Small ideas, working prototypes, and the decisions in between — 아이디어를 빠르게 구현하고, 직접 사용하며, 무엇이 실제로 작동하는지와 어디서 디자이너의 판단이 필요한지를 탐색한 기록입니다."
+          }
+        },
+        {
+          "id": "playGrid-68",
+          "type": "playGrid",
+          "label": "실험 목록",
+          "hidden": false,
+          "data": {
+            "items": [
+              {
+                "name": "Journale",
+                "desc": "Turn a camera roll into a story you can revisit and shape.",
+                "meta": "AI & Product UX · React · Vite · MapLibre GL · OpenAI API — Working MVP",
+                "image": "asset:play-journale.webp"
+              },
+              {
+                "name": "gogo!",
+                "desc": "Find a walk, then see what is around it.",
+                "meta": "Location & Public Data · React · TypeScript · Kakao Maps · Seoul Open Data — Working MVP",
+                "image": "asset:play-gogo.webp"
+              },
+              {
+                "name": "Postory",
+                "desc": "Notes in. Channel-specific drafts out, with facts to review.",
+                "meta": "Content Tools · React · Vite · IndexedDB · OpenAI API — Local prototype",
+                "image": "asset:play-postory.webp"
+              },
+              {
+                "name": "Cliplish",
+                "desc": "Ten English clips. A place to stop.",
+                "meta": "Learning · React · Vite · YouTube API — Demo feed verified",
+                "image": "asset:play-cliplish.webp"
+              },
+              {
+                "name": "Margin",
+                "desc": "Read a line. Leave a thought.",
+                "meta": "Reflection · JavaScript · CSS · IndexedDB · PWA — Local save verified",
+                "image": "asset:play-margin.webp"
+              },
+              {
+                "name": "CSV Insight",
+                "desc": "A first look at what is inside a CSV.",
+                "meta": "Data Tools · React · Node.js · Recharts · IndexedDB — Local analysis verified",
+                "image": "asset:play-csv.webp"
+              }
+            ]
+          }
+        },
+        {
+          "id": "principles-69",
+          "type": "principles",
+          "label": "작업 원칙",
+          "hidden": false,
+          "data": {
+            "items": [
+              {
+                "name": "Start small",
+                "text": "Find a small question worth building around."
+              },
+              {
+                "name": "Make it work",
+                "text": "Use AI to turn the idea into something I can use."
+              },
+              {
+                "name": "Look closer",
+                "text": "Check the states, the data, and the moments that feel wrong."
+              },
+              {
+                "name": "Make the call",
+                "text": "Keep, change, or cut. Then try it again."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "전역 (헤더 · 푸터)",
+      "kind": "global",
+      "blocks": [
+        {
+          "id": "header-70",
+          "type": "header",
+          "label": "헤더 / 메뉴",
+          "hidden": false,
+          "data": {
+            "brand": "JH/L®",
+            "cta": "LET'S CONNECT ! ↗",
+            "items": [
+              {
+                "name": "MENU",
+                "pageId": "home"
+              },
+              {
+                "name": "WORK",
+                "pageId": "home"
+              },
+              {
+                "name": "PLAY",
+                "pageId": "play"
+              },
+              {
+                "name": "ABOUT",
+                "pageId": "home"
+              },
+              {
+                "name": "CONTACT",
+                "pageId": "home"
+              }
+            ]
+          }
+        },
+        {
+          "id": "footer-71",
+          "type": "footer",
+          "label": "푸터 / Contact",
+          "hidden": false,
+          "data": {
+            "cta": "Let's Connect ! ↗",
+            "email": "920216jh@gmail.com",
+            "phone": "+82 10 5899 9202",
+            "tagline": "Finding friction. Designing flow.",
+            "logo": "JH/L®",
+            "items": [
+              {
+                "name": "© 2027",
+                "text": "Still becoming."
+              },
+              {
+                "name": "Product Designer",
+                "text": "A-Z. No fixed domain"
+              },
+              {
+                "name": "Seoul, South Korea",
+                "text": "Based here, open to everywhere"
+              },
+              {
+                "name": "Jaehyung Lee",
+                "text": "Portfolio"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "example-case-study",
+      "name": "예시 ① 케이스 스터디",
+      "kind": "case",
+      "slug": "example-loopin",
+      "blocks": [
+        {
+          "id": "ex1-1-caseHero",
+          "type": "caseHero",
+          "label": "케이스 히어로 — 예시",
+          "hidden": false,
+          "data": {
+            "kicker": "EXAMPLE · 더미 데이터로 채운 예시 페이지예요",
+            "name": "LOOPIN",
+            "subtitle": "작심삼일을 끝내는 습관 루틴 앱",
+            "line": "예시 프로젝트예요. 실제 프로젝트를 만들 때 이 페이지의 블록 순서와 문장 구조를 참고해서 내용을 교체하세요.",
+            "role": "Product Design Lead · 2025 (예시)",
+            "image": "asset:ciety-main.webp",
+            "alt": "예시 대표 이미지 (기존 프로젝트 화면을 자리표시자로 사용)",
+            "bg": "#1b1d20",
+            "ink": "#ffffff"
+          }
+        },
+        {
+          "id": "ex1-2-tldr",
+          "type": "tldr",
+          "label": "TL;DR — 예시",
+          "hidden": false,
+          "data": {
+            "label": "TL;DR — 바쁜 사람을 위한 3줄 요약",
+            "problem": "습관 앱 가입자의 68%가 첫 주 안에 이탈했다. 할 일이 쌓일수록 앱을 여는 것 자체가 부담이 됐기 때문이다. (예시 수치)",
+            "solution": "오늘 할 일 3개만 보여주는 '오늘의 루프'와, 놓친 날을 실패로 기록하지 않는 '이어가기' 규칙으로 재설계했다.",
+            "result": "4주 유지율이 21%에서 39%로 올랐다. (예시 수치 — 실제 성과는 측정 기간과 함께 적으세요)"
+          }
+        },
+        {
+          "id": "ex1-3-caseIntro",
+          "type": "caseIntro",
+          "label": "소개 · 메타 — 예시",
+          "hidden": false,
+          "data": {
+            "text": "LOOPIN은 매일의 작은 루틴을 기록하는 습관 앱이다. 이 케이스는 '왜 사람들은 습관 앱을 지우는가'라는 질문에서 시작해, 죄책감을 만들지 않는 기록 경험을 설계한 과정을 다룬다. 인트로에는 프로젝트 배경과 내 역할을 3~4문장으로 압축하세요.",
+            "role": "Product Design (단독) — 리서치, UX/UI, 프로토타입",
+            "scope": "iOS · Android 앱 전체 개편, 온보딩, 알림 시스템",
+            "tools": "Figma, ProtoPie, Amplitude, Maze"
+          }
+        },
+        {
+          "id": "ex1-4-specs",
+          "type": "specs",
+          "label": "프로젝트 정보 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Project facts",
+            "items": [
+              {
+                "name": "Period",
+                "text": "2025.03 — 2025.08 (6개월)"
+              },
+              {
+                "name": "Company",
+                "text": "LOOPIN (가상의 회사예요)"
+              },
+              {
+                "name": "Team",
+                "text": "PM 1 · 디자이너 1 · iOS/Android 각 1 · 서버 1"
+              },
+              {
+                "name": "Platform",
+                "text": "iOS / Android"
+              },
+              {
+                "name": "Status",
+                "text": "2025.09 출시, 현재 운영 중"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-5-tagList",
+          "type": "tagList",
+          "label": "태그 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Tags",
+            "items": [
+              {
+                "name": "Mobile App"
+              },
+              {
+                "name": "UX Research"
+              },
+              {
+                "name": "Design System"
+              },
+              {
+                "name": "Retention"
+              },
+              {
+                "name": "0→1 Redesign"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-6-credits",
+          "type": "credits",
+          "label": "크레딧 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Team & Credits",
+            "items": [
+              {
+                "name": "Product Design",
+                "text": "Jaehyung Lee"
+              },
+              {
+                "name": "Product Manager",
+                "text": "이름을 적으세요"
+              },
+              {
+                "name": "iOS Engineering",
+                "text": "이름을 적으세요"
+              },
+              {
+                "name": "Android Engineering",
+                "text": "이름을 적으세요"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-7-toc",
+          "type": "toc",
+          "label": "챕터 목차 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Contents",
+            "items": [
+              {
+                "name": "Problem",
+                "text": "습관 앱은 왜 일주일을 못 넘기는가"
+              },
+              {
+                "name": "Research",
+                "text": "이탈 사용자 인터뷰와 데이터에서 찾은 신호"
+              },
+              {
+                "name": "Design",
+                "text": "오늘의 루프, 이어가기 규칙, 알림 재설계"
+              },
+              {
+                "name": "Outcome",
+                "text": "유지율 변화와 배운 점"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-8-problemStatement",
+          "type": "problemStatement",
+          "label": "문제 정의 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "The Problem",
+            "headline": "사용자는 루틴을 지키고 싶었지만, 놓친 날이 쌓이는 화면 때문에 앱 자체를 피하게 됐다.",
+            "text": "기존 홈 화면은 연속 달성 일수(streak)와 미완료 목록을 가장 크게 보여줬다. 하루를 놓치면 숫자가 0으로 돌아가고, 빨간 미완료 배지가 쌓였다. 기록을 위한 앱이 심판하는 앱이 되어 있었다.",
+            "items": [
+              {
+                "value": "68%",
+                "text": "가입 후 7일 내 이탈률 (예시 수치 — 근거 데이터는 출처와 기간을 함께)"
+              },
+              {
+                "value": "3.1일",
+                "text": "평균 연속 달성 일수. 대부분 3일째에 끊겼다"
+              },
+              {
+                "value": "1위",
+                "text": "앱스토어 리뷰 불만 1위: '하루 놓치면 다 무너지는 느낌'"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-9-splitDark",
+          "type": "splitDark",
+          "label": "다크 섹션 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "The Insight",
+            "headline": "문제는 의지가 아니라,\n놓친 날을 다루는 방식이었다.",
+            "text": "다크 섹션은 전환점 문장을 강하게 던질 때 쓰세요. 리서치에서 발견한 핵심 인사이트처럼, 읽는 사람이 '아' 하는 순간을 검은 배경 위에 크게 놓는 용도예요.",
+            "text2": "본문 2에는 그 인사이트가 왜 중요한지, 그래서 설계 방향이 어떻게 바뀌었는지를 이어서 적으면 됩니다."
+          }
+        },
+        {
+          "id": "ex1-10-hmw",
+          "type": "hmw",
+          "label": "HMW — 예시",
+          "hidden": false,
+          "data": {
+            "label": "How Might We",
+            "text": "문제를 기회 질문으로 바꾸는 블록이에요. 보통 2~3개가 적당합니다.",
+            "items": [
+              {
+                "name": "어떻게 하면 하루를 놓쳐도 다시 돌아오고 싶게 만들 수 있을까?",
+                "text": "이탈의 결정적 순간은 '놓친 다음 날'이었다."
+              },
+              {
+                "name": "어떻게 하면 할 일이 많아도 오늘은 가볍게 느껴지게 할 수 있을까?",
+                "text": "목록이 길수록 시작 자체를 미뤘다."
+              },
+              {
+                "name": "어떻게 하면 알림이 잔소리가 아니라 응원으로 느껴지게 할 수 있을까?",
+                "text": "알림을 끈 사용자의 유지율이 절반 이하였다."
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-11-researchInsights",
+          "type": "researchInsights",
+          "label": "리서치 인사이트 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Research Insights",
+            "method": "이탈 사용자 인터뷰 8명 · 설문 214명 · 행동 로그 분석 (예시)",
+            "items": [
+              {
+                "name": "놓친 날이 이탈의 시작점",
+                "text": "인터뷰 8명 중 7명이 '하루 놓친 뒤로 안 열게 됐다'고 답했다. 실패 경험이 아니라 실패를 보여주는 방식이 문제였다.",
+                "quote": "0으로 돌아간 숫자를 보면 그냥 지우고 싶어져요."
+              },
+              {
+                "name": "목록이 길수록 시작이 늦어진다",
+                "text": "루틴이 7개 이상인 사용자는 첫 완료까지 평균 2.4배 오래 걸렸다. 선택지가 많을수록 오늘의 부담이 커졌다.",
+                "quote": "뭐부터 해야 할지 몰라서 그냥 닫았어요."
+              },
+              {
+                "name": "알림은 타이밍보다 말투",
+                "text": "같은 시간 알림이라도 '아직 안 하셨어요'보다 '어제처럼 가볍게 시작해볼까요'가 열람률이 높았다. (예시 수치)",
+                "quote": ""
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-12-persona",
+          "type": "persona",
+          "label": "페르소나 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Persona",
+            "image": "asset:play-journale.webp",
+            "name": "민지, 29세 (가상의 페르소나)",
+            "role": "마케터 · 출근 전 30분이 유일한 자기 시간",
+            "quote": "완벽하게 지키는 것보다, 끊기지 않고 이어가는 게 중요해요.",
+            "goals": "아침 운동 20분을 주 4회 지키기\n책 10페이지씩 꾸준히 읽기\n주말에도 리듬을 잃지 않기",
+            "pains": "야근한 다음 날이면 전부 무너진 기분이 든다\n알림이 쌓이면 앱을 열기 싫어진다\n기록이 끊기면 처음부터 다시 시작해야 할 것 같다"
+          }
+        },
+        {
+          "id": "ex1-13-journeyMap",
+          "type": "journeyMap",
+          "label": "사용자 여정 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "User Journey",
+            "text": "단계마다 행동·감정·페인·기회를 적는 블록이에요. 감정이 가장 낮은 지점이 설계 기회가 됩니다.",
+            "items": [
+              {
+                "name": "가입 · 온보딩",
+                "action": "루틴 5개를 한 번에 등록",
+                "emotion": "🙂 기대감 높음",
+                "pain": "처음부터 너무 많이 약속하게 됨",
+                "opportunity": "첫 루틴은 1개만, 나머지는 나중에 제안"
+              },
+              {
+                "name": "첫 3일",
+                "action": "매일 체크하며 연속 달성",
+                "emotion": "😀 성취감",
+                "pain": "없음 — 이 구간은 잘 동작",
+                "opportunity": "성취 순간을 더 크게 축하하기"
+              },
+              {
+                "name": "놓친 날",
+                "action": "야근으로 하루 건너뜀, 숫자가 0으로",
+                "emotion": "😖 죄책감 · 회피",
+                "pain": "실패가 확정된 것처럼 보임",
+                "opportunity": "'이어가기' 규칙으로 리셋 대신 연결"
+              },
+              {
+                "name": "재방문 시도",
+                "action": "알림을 보고 앱을 열까 말까 고민",
+                "emotion": "😐 부담",
+                "pain": "미완료 배지가 쌓여 있음",
+                "opportunity": "오늘 할 일 3개만 보여주는 가벼운 홈"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-14-competitor",
+          "type": "competitor",
+          "label": "경쟁 분석 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Competitive Analysis",
+            "usLabel": "LOOPIN (우리)",
+            "themLabel": "기존 습관 앱들",
+            "items": [
+              {
+                "name": "놓친 날 처리",
+                "us": "이어가기 규칙 — 기록이 끊기지 않음",
+                "them": "연속 일수 0으로 리셋"
+              },
+              {
+                "name": "홈 화면",
+                "us": "오늘의 루프 3개만 표시",
+                "them": "전체 목록과 통계가 한 화면에"
+              },
+              {
+                "name": "알림 말투",
+                "us": "응원형 문구, 하루 최대 1회",
+                "them": "미완료 경고형, 루틴마다 발송"
+              },
+              {
+                "name": "통계",
+                "us": "주간 리듬 그래프 중심",
+                "them": "달성률 % 중심"
+              }
+            ],
+            "text": "경쟁 분석의 결론은 '그래서 우리의 기회는 무엇인가'로 끝내세요. 표만 있고 해석이 없으면 읽는 사람이 가져갈 게 없어요."
+          }
+        },
+        {
+          "id": "ex1-15-timeline",
+          "type": "timeline",
+          "label": "타임라인 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Timeline",
+            "items": [
+              {
+                "period": "2025.03 — 04",
+                "name": "Discover",
+                "text": "이탈 데이터 분석, 인터뷰 8명, 문제 정의 워크숍"
+              },
+              {
+                "period": "2025.04 — 05",
+                "name": "Define & Concept",
+                "text": "HMW 도출, '오늘의 루프' 콘셉트 검증 프로토타입 테스트"
+              },
+              {
+                "period": "2025.05 — 07",
+                "name": "Design & Build",
+                "text": "디자인 시스템 정비, 화면 설계, 개발 협업과 QA"
+              },
+              {
+                "period": "2025.08 — 09",
+                "name": "Launch & Learn",
+                "text": "단계적 출시, A/B 테스트, 지표 모니터링과 후속 개선"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-16-quote",
+          "type": "quote",
+          "label": "인용 — 예시",
+          "hidden": false,
+          "data": {
+            "text": "“기록이 끊긴 게 아니라, 제가 잠깐 쉬었던 거였어요. 그 차이가 앱을 다시 열게 만들었습니다.”",
+            "attribution": "베타 테스터 인터뷰 중 (예시 인용 — 실제 발언을 쓰세요)"
+          }
+        },
+        {
+          "id": "ex1-17-designPrinciples",
+          "type": "designPrinciples",
+          "label": "디자인 원칙 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Design Principles",
+            "text": "결정이 갈릴 때 기준으로 삼은 원칙이에요. 원칙마다 실제로 어떻게 적용했는지를 붙여야 설득력이 생깁니다.",
+            "items": [
+              {
+                "name": "심판하지 않는다",
+                "text": "실패를 빨간색과 0으로 보여주지 않는다. 놓친 날은 '쉼'으로 기록된다."
+              },
+              {
+                "name": "오늘은 가볍게",
+                "text": "홈에는 오늘의 루프 3개만. 전체 목록은 한 단계 뒤에 둔다."
+              },
+              {
+                "name": "돌아오는 길을 짧게",
+                "text": "며칠 쉬었든, 앱을 열면 바로 오늘부터 시작할 수 있다."
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-18-iaFlow",
+          "type": "iaFlow",
+          "label": "IA · 유저 플로우 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "User Flow",
+            "text": "핵심 플로우를 노드로 잇는 블록이에요. 화면이 많으면 핵심 경로만 추리세요.",
+            "items": [
+              {
+                "name": "홈 — 오늘의 루프",
+                "text": "오늘 할 일 3개와 이어가기 상태"
+              },
+              {
+                "name": "루틴 상세",
+                "text": "기록 히스토리와 주간 리듬"
+              },
+              {
+                "name": "완료 체크",
+                "text": "한 번의 탭, 축하 모션"
+              },
+              {
+                "name": "주간 리뷰",
+                "text": "일요일 저녁, 한 주 요약 카드"
+              },
+              {
+                "name": "새 루틴 추가",
+                "text": "템플릿에서 고르거나 직접 만들기"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-19-flow",
+          "type": "flow",
+          "label": "프로젝트 플로우 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "How it was made",
+            "items": [
+              {
+                "name": "Discover",
+                "text": "데이터와 인터뷰로 이탈의 진짜 원인을 찾았다."
+              },
+              {
+                "name": "Define",
+                "text": "문제를 '놓친 날의 경험'으로 좁히고 HMW를 세웠다."
+              },
+              {
+                "name": "Design",
+                "text": "오늘의 루프와 이어가기 규칙을 프로토타입으로 검증했다."
+              },
+              {
+                "name": "Deliver",
+                "text": "단계 출시와 A/B 테스트로 지표를 확인하며 다듬었다."
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-20-featureDeepDive",
+          "type": "featureDeepDive",
+          "label": "기능 딥다이브 ① — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Feature 01",
+            "title": "오늘의 루프 — 할 일은 딱 3개만",
+            "text": "등록된 루틴이 몇 개든 홈에는 오늘 가장 중요한 3개만 보여준다. 나머지는 '내일의 루프'로 밀려나지 않고, 주간 리듬 안에서 자연스럽게 돌아온다. 기능 설명은 '무엇을 만들었나'보다 '왜 이렇게 만들었나'를 먼저 쓰세요.",
+            "points": "우선순위는 요일 패턴과 최근 완료 이력으로 자동 정렬\n3개를 마치면 축하 화면과 함께 하루가 닫힌다\n더 하고 싶으면 '하나 더' 버튼으로 확장 가능",
+            "image": "asset:ciety-a.webp",
+            "caption": "예시 이미지 — 실제 화면 캡처로 교체하세요",
+            "flip": "right",
+            "dark": "light"
+          }
+        },
+        {
+          "id": "ex1-21-featureDeepDive",
+          "type": "featureDeepDive",
+          "label": "기능 딥다이브 ② — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Feature 02",
+            "title": "이어가기 — 놓쳐도 끊기지 않는 기록",
+            "text": "하루를 놓쳐도 연속 기록은 0으로 돌아가지 않는다. 대신 '쉼'으로 표시되고, 다음 완료 때 선이 이어진다. 좌우 반전(flip)으로 이미지 위치를 번갈아 두면 긴 페이지에 리듬이 생겨요. 이 블록은 다크 배경 예시입니다.",
+            "points": "쉼은 실패가 아니라 리듬의 일부로 시각화\n주 1회 '쉼표'까지는 기록이 유지됨\n돌아온 첫 완료에는 전용 축하 모션",
+            "image": "asset:ciety-b.webp",
+            "caption": "예시 이미지",
+            "flip": "left",
+            "dark": "dark"
+          }
+        },
+        {
+          "id": "ex1-22-screenTour",
+          "type": "screenTour",
+          "label": "화면 투어 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Screen Tour",
+            "title": "핵심 플로우를 화면 순서대로",
+            "items": [
+              {
+                "image": "asset:marpple-shop-a.webp",
+                "name": "01 — 홈",
+                "text": "오늘의 루프 3개와 이어가기 상태"
+              },
+              {
+                "image": "asset:marpple-shop-b.webp",
+                "name": "02 — 완료",
+                "text": "탭 한 번, 축하 모션과 함께 닫히는 하루"
+              },
+              {
+                "image": "asset:marpple-shop-c.webp",
+                "name": "03 — 주간 리뷰",
+                "text": "쉼까지 포함해 보여주는 한 주의 리듬"
+              },
+              {
+                "image": "asset:marpple-shop-d.webp",
+                "name": "04 — 새 루틴",
+                "text": "템플릿에서 골라 10초 만에 시작"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-23-wireframeEvolution",
+          "type": "wireframeEvolution",
+          "label": "스케치→최종 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "From Sketch to Final",
+            "text": "과정을 보여주는 블록이에요. 스케치 사진, 와이어프레임, 최종 화면을 나란히 두면 '어떻게 좁혀왔는지'가 보입니다.",
+            "image1": "asset:omnuum-a.webp",
+            "caption1": "Sketch — 종이에 그린 홈 구조안 3종",
+            "image2": "asset:omnuum-b.webp",
+            "caption2": "Wireframe — 3개만 보여주는 구조로 확정",
+            "image3": "asset:omnuum-c.webp",
+            "caption3": "Final — 출시 화면"
+          }
+        },
+        {
+          "id": "ex1-24-interactionDetail",
+          "type": "interactionDetail",
+          "label": "인터랙션 디테일 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Interaction Detail",
+            "title": "완료 체크 — 0.4초의 축하",
+            "video": "asset:ciety-giftok.mp4",
+            "image": "asset:ciety-c.webp",
+            "poster": "asset:ciety-poster.webp",
+            "items": [
+              {
+                "name": "Trigger",
+                "text": "체크 버튼 탭, 또는 카드 오른쪽 스와이프"
+              },
+              {
+                "name": "Feedback",
+                "text": "원이 차오르며 루프가 닫히는 모션, 가벼운 햅틱"
+              },
+              {
+                "name": "State",
+                "text": "완료 카드는 접히며 '오늘의 루프'에서 사라지고, 3개를 마치면 하루 마감 화면으로 전환"
+              },
+              {
+                "name": "Edge case",
+                "text": "실수로 눌렀을 때 3초 안에 되돌리기 가능"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-25-designSystem",
+          "type": "designSystem",
+          "label": "디자인 시스템 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Design System",
+            "text": "컬러와 타이포, 컴포넌트 이미지를 함께 보여주는 블록이에요. 시스템을 만들었다면 규칙(언제 무엇을 쓰는지)까지 적으세요.",
+            "items": [
+              {
+                "name": "Loop Green",
+                "hex": "#1f9d66",
+                "usage": "완료 · 이어가기 상태"
+              },
+              {
+                "name": "Ink",
+                "hex": "#191c20",
+                "usage": "본문 텍스트"
+              },
+              {
+                "name": "Rest Gray",
+                "hex": "#9aa0a3",
+                "usage": "쉼 · 비활성 상태 (빨간색을 쓰지 않는 것이 규칙)"
+              },
+              {
+                "name": "Sunrise",
+                "hex": "#f5b544",
+                "usage": "축하 모션과 배지에만 제한적으로"
+              }
+            ],
+            "typeface": "Pretendard",
+            "typeNote": "숫자는 tabular figures로 고정해 기록이 흔들려 보이지 않게 했다. 제목은 Bold, 본문은 Regular/Medium 두 단계만 사용.",
+            "image": "asset:omnuum-screen.webp",
+            "caption": "컴포넌트 라이브러리 예시 이미지"
+          }
+        },
+        {
+          "id": "ex1-26-accessibility",
+          "type": "accessibility",
+          "label": "접근성 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Accessibility & Responsive",
+            "text": "접근성은 체크리스트로 보여주면 구체적으로 읽혀요. 각 항목에 어떻게 지켰는지를 붙이세요.",
+            "items": [
+              {
+                "name": "대비 비율",
+                "text": "본문 텍스트 4.5:1 이상, 상태 색상은 색만으로 구분하지 않고 아이콘 병기"
+              },
+              {
+                "name": "터치 타깃",
+                "text": "완료 체크 버튼 56pt, 목록 행 전체가 탭 영역"
+              },
+              {
+                "name": "모션 줄이기",
+                "text": "시스템 설정에 따라 축하 모션을 페이드로 대체"
+              },
+              {
+                "name": "반응형",
+                "text": "태블릿에서는 주간 리뷰가 사이드 패널로 확장"
+              }
+            ],
+            "image": "asset:marpple-a.webp",
+            "caption": "기기별 화면 예시 이미지"
+          }
+        },
+        {
+          "id": "ex1-27-statement",
+          "type": "statement",
+          "label": "스테이트먼트 — 예시",
+          "hidden": false,
+          "data": {
+            "headline": "습관은 의지가 아니라,\n돌아올 수 있는 구조가 만든다.",
+            "sub": "풀블리드 스테이트먼트는 케이스의 핵심 문장을 한 번 크게 박을 때 쓰세요.",
+            "bg": "#141519",
+            "ink": "#ffffff"
+          }
+        },
+        {
+          "id": "ex1-28-film",
+          "type": "film",
+          "label": "영상 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Film",
+            "caption": "제품 영상 예시 — 실제 영상을 첨부하면 원본 비율로 재생돼요",
+            "video": "asset:omnuum-gab.mp4",
+            "poster": "asset:omnuum-poster.webp"
+          }
+        },
+        {
+          "id": "ex1-29-mockup",
+          "type": "mockup",
+          "label": "목업 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "In context — mockup",
+            "caption": "목업 블록 예시: 빈 목업에 사진을 첨부하거나, 실사 렌더 템플릿과 각도를 고를 수 있어요",
+            "template": "plinth-duo",
+            "angle": "front",
+            "theme": "dark",
+            "fit": "fit",
+            "image": "asset:ciety-main.webp",
+            "image2": "",
+            "alt": "예시 목업",
+            "projectSlug": "ciety"
+          }
+        },
+        {
+          "id": "ex1-30-mockupSequence",
+          "type": "mockupSequence",
+          "label": "목업 시퀀스 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Mockup Sequence",
+            "title": "목업을 1·2·3·4·5 연속으로",
+            "text": "시퀀스 블록은 항목을 원하는 만큼 추가해 한 화면에 구성할 수 있어요. 항목마다 템플릿·각도·사진·크기를 따로 고릅니다. 아래는 실사 렌더 5연속 예시예요.",
+            "layout": "stagger",
+            "columns": "auto",
+            "theme": "dark",
+            "items": [
+              {
+                "template": "plinth-iphone",
+                "angle": "front",
+                "projectSlug": "marpple-shop",
+                "image": "",
+                "image2": "",
+                "fit": "fit",
+                "scale": "md",
+                "caption": "01 — Front"
+              },
+              {
+                "template": "plinth-iphone",
+                "angle": "angled",
+                "projectSlug": "marpple-shop",
+                "image": "",
+                "image2": "",
+                "fit": "fit",
+                "scale": "md",
+                "caption": "02 — 3/4"
+              },
+              {
+                "template": "plinth-iphone",
+                "angle": "float",
+                "projectSlug": "marpple-shop",
+                "image": "",
+                "image2": "",
+                "fit": "fit",
+                "scale": "md",
+                "caption": "03 — Floating"
+              },
+              {
+                "template": "plinth-iphone",
+                "angle": "flat-lay",
+                "projectSlug": "marpple-shop",
+                "image": "",
+                "image2": "",
+                "fit": "fit",
+                "scale": "md",
+                "caption": "04 — Flat-lay"
+              },
+              {
+                "template": "plinth-iphone",
+                "angle": "front",
+                "projectSlug": "marpple-shop",
+                "image": "",
+                "image2": "",
+                "fit": "fit",
+                "scale": "md",
+                "caption": "05 — Front"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-31-image",
+          "type": "image",
+          "label": "전체 너비 이미지 — 예시",
+          "hidden": false,
+          "data": {
+            "image": "asset:ciety-g.webp",
+            "alt": "예시 전체 너비 이미지",
+            "caption": "이미지 블록: 원본 비율 유지가 기본이고, 16:9·4:3·1:1 크롭도 고를 수 있어요",
+            "ratio": "original"
+          }
+        },
+        {
+          "id": "ex1-32-duo",
+          "type": "duo",
+          "label": "이미지 2열 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Selected screens",
+            "image1": "asset:marpple-b.webp",
+            "caption1": "왼쪽 화면 캡션 — 무엇을 보여주는지 적으세요",
+            "image2": "asset:marpple-c.webp",
+            "caption2": "오른쪽 화면 캡션"
+          }
+        },
+        {
+          "id": "ex1-33-gallery",
+          "type": "gallery",
+          "label": "갤러리 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Gallery",
+            "imageMain": "asset:omnuum-d.webp",
+            "captionMain": "메인 이미지 캡션",
+            "image2": "asset:omnuum-e.webp",
+            "caption2": "작은 이미지 1",
+            "image3": "asset:omnuum-f.webp",
+            "caption3": "작은 이미지 2"
+          }
+        },
+        {
+          "id": "ex1-34-layoutGroup",
+          "type": "layoutGroup",
+          "label": "레이아웃 그룹 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Design decisions",
+            "title": "카드로 묶어 보여주는 결정들",
+            "text": "레이아웃 그룹은 이미지+제목+설명 카드를 2~3열로 묶는 블록이에요. 디자인 결정, 기능 목록, 산출물 소개에 두루 쓰입니다.",
+            "columns": "3",
+            "items": [
+              {
+                "image": "asset:ciety-d.webp",
+                "name": "결정 1 — 3개만 보여주기",
+                "text": "목록을 줄이는 대신, 돌아오는 주기를 설계했다.",
+                "caption": "",
+                "link": "",
+                "tags": "UX, Retention"
+              },
+              {
+                "image": "asset:ciety-e.webp",
+                "name": "결정 2 — 빨간색 제거",
+                "text": "실패를 알리는 색을 시스템에서 아예 뺐다.",
+                "caption": "",
+                "link": "",
+                "tags": "Visual, System"
+              },
+              {
+                "image": "asset:ciety-f.webp",
+                "name": "결정 3 — 알림 하루 1회",
+                "text": "루틴마다 울리던 알림을 아침 한 번으로 합쳤다.",
+                "caption": "",
+                "link": "",
+                "tags": "Notification"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-35-linkCta",
+          "type": "linkCta",
+          "label": "링크 CTA — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Live product",
+            "title": "실제 제품을 써볼 수 있는 링크",
+            "text": "앱스토어, 라이브 사이트, 프로토타입 링크를 버튼으로 거는 블록이에요.",
+            "linkText": "제품 보러 가기 ↗",
+            "link": "https://example.com",
+            "tags": "iOS, Android, Web"
+          }
+        },
+        {
+          "id": "ex1-36-abTest",
+          "type": "abTest",
+          "label": "A/B 테스트 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Experiment",
+            "hypothesis": "홈에 오늘의 루프 3개만 보여주면, 전체 목록을 보여줄 때보다 첫 완료까지의 시간이 짧아질 것이다.",
+            "imageA": "asset:marpple-d.webp",
+            "captionA": "A — 기존: 전체 목록 표시",
+            "imageB": "asset:marpple-e.webp",
+            "captionB": "B — 새 안: 오늘의 루프 3개",
+            "result": "B안의 첫 완료율이 12%p 높았고, 앱을 열고 닫기만 하는 세션이 줄었다. (예시 수치)",
+            "decision": "B안을 전체 적용. 단, 전체 목록을 보고 싶다는 피드백을 반영해 '전체 보기' 진입점을 홈 하단에 추가했다."
+          }
+        },
+        {
+          "id": "ex1-37-metricsDelta",
+          "type": "metricsDelta",
+          "label": "Before→After — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Impact",
+            "text": "출시 전후 8주 비교, 신규 가입자 코호트 기준 (예시 수치 — 실제 지표는 측정 기간과 대상을 꼭 적으세요)",
+            "items": [
+              {
+                "name": "4주 유지율",
+                "before": "21%",
+                "after": "39%",
+                "delta": "+18%p"
+              },
+              {
+                "name": "첫 완료까지 시간",
+                "before": "2.4일",
+                "after": "0.9일",
+                "delta": "-63%"
+              },
+              {
+                "name": "알림 끄기 비율",
+                "before": "34%",
+                "after": "17%",
+                "delta": "-17%p"
+              },
+              {
+                "name": "앱스토어 평점",
+                "before": "3.8",
+                "after": "4.6",
+                "delta": "+0.8"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-38-stats",
+          "type": "stats",
+          "label": "성과 지표 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Outcome in short",
+            "items": [
+              {
+                "value": "39%",
+                "text": "4주 유지율 (예시) — 큰 숫자 하나에 한 줄 설명"
+              },
+              {
+                "value": "12만",
+                "text": "출시 3개월 누적 가입자 (예시)"
+              },
+              {
+                "value": "4.6",
+                "text": "앱스토어 평점 (예시)"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-39-testimonials",
+          "type": "testimonials",
+          "label": "피드백 인용 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "What People Said",
+            "items": [
+              {
+                "quote": "하루 쉬어도 기록이 안 끊기니까, 오히려 더 꾸준히 하게 돼요.",
+                "name": "사용자 리뷰 (예시)"
+              },
+              {
+                "quote": "유지율 그래프가 출시 이후 처음으로 꺾이지 않았습니다.",
+                "name": "PM 코멘트 (예시)"
+              },
+              {
+                "quote": "알림이 응원처럼 느껴진다는 피드백이 반복해서 나옵니다.",
+                "name": "CS 팀 (예시)"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-40-outcome",
+          "type": "outcome",
+          "label": "Outcome — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Outcome",
+            "text": "결과 문단은 숫자의 나열이 아니라 '그래서 무엇이 달라졌는가'로 쓰세요. LOOPIN은 습관을 심판하는 앱에서, 쉬었다가 돌아오는 리듬을 설계하는 앱으로 바뀌었다. 그 변화가 유지율과 평점, 그리고 무엇보다 사용자의 말투에서 확인됐다. (예시 문장)"
+          }
+        },
+        {
+          "id": "ex1-41-retrospective",
+          "type": "retrospective",
+          "label": "회고 KPT — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Retrospective",
+            "keep": "이탈 인터뷰를 먼저 한 것 — 문제 정의가 흔들리지 않았다\n프로토타입 테스트를 2주 단위로 반복한 것",
+            "problem": "알림 문구 테스트를 늦게 시작해 출시 직전에 몰렸다\n태블릿 레이아웃을 후순위로 미뤄 QA가 길어졌다",
+            "tryNext": "다음 프로젝트에서는 카피 테스트를 디자인 단계에 포함하기\n지표 대시보드를 킥오프 때 함께 설계하기"
+          }
+        },
+        {
+          "id": "ex1-42-learnings",
+          "type": "learnings",
+          "label": "배운 점 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Learnings & Next Steps",
+            "items": [
+              {
+                "name": "배운 점 — 실패의 시각화가 행동을 바꾼다",
+                "text": "기능을 더한 게 아니라, 실패를 보여주는 방식을 바꾼 것이 유지율을 움직였다."
+              },
+              {
+                "name": "배운 점 — 줄이는 설계가 더 어렵다",
+                "text": "3개만 보여주는 결정에는 이해관계자 설득이 필요했고, 데이터가 그 근거가 됐다."
+              },
+              {
+                "name": "Next step",
+                "text": "주간 리뷰를 소셜 기능으로 확장할지 검증 중. 친구와 리듬을 공유하는 프로토타입 테스트 예정."
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex1-43-nextProject",
+          "type": "nextProject",
+          "label": "다음 프로젝트 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Next project",
+            "name": "OMNUUM",
+            "meta": "2022 · 다음 케이스로 이동하는 하단 배너예요",
+            "pageId": "case-omnuum"
+          }
+        }
+      ]
+    },
+    {
+      "id": "example-variants",
+      "name": "예시 ② 히어로·미디어 변형",
+      "kind": "case",
+      "slug": "example-variants",
+      "blocks": [
+        {
+          "id": "ex2-1-heading",
+          "type": "heading",
+          "label": "안내 헤딩 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Example 02",
+            "title": "히어로와 미디어 블록의 다른 형태들",
+            "text": "이 페이지는 예시 ①에 들어가지 않은 블록 변형들을 모아둔 곳이에요. 각 블록을 클릭하면 오른쪽 인스펙터에서 어떤 필드를 채우는지 볼 수 있습니다.",
+            "dark": "light"
+          }
+        },
+        {
+          "id": "ex2-2-caseHeroSplit",
+          "type": "caseHeroSplit",
+          "label": "히어로 좌우분할 — 예시",
+          "hidden": false,
+          "data": {
+            "kicker": "2025 · Mobile App (예시)",
+            "name": "LOOPIN",
+            "line": "왼쪽에 타이틀과 메타, 오른쪽에 대표 이미지를 두는 히어로예요. 제품 화면이 강할 때 잘 어울립니다.",
+            "meta": "2025.03 — 2025.08 · Product Design Lead",
+            "tags": "Mobile, Retention, Design System",
+            "image": "asset:omnuum-hero.jpg",
+            "alt": "예시 대표 이미지",
+            "bg": "#f4f5f4",
+            "ink": "#191c20"
+          }
+        },
+        {
+          "id": "ex2-3-caseHeroType",
+          "type": "caseHeroType",
+          "label": "히어로 타이포 — 예시",
+          "hidden": false,
+          "data": {
+            "kicker": "LOOPIN — Case Study (예시)",
+            "headline": "습관은 의지가 아니라\n구조가 만든다.",
+            "line": "이미지 없이 큰 문장으로 여는 히어로예요. 문제 선언이 강한 케이스, 비주얼보다 메시지가 앞서는 프로젝트에 쓰세요.",
+            "meta": "2025 · Product Design · iOS/Android",
+            "bg": "#ffffff",
+            "ink": "#191c20"
+          }
+        },
+        {
+          "id": "ex2-4-richText",
+          "type": "richText",
+          "label": "본문 텍스트 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "본문 블록",
+            "text": "richText는 라벨과 문단만 있는 가장 기본적인 블록이에요.\n\n빈 줄로 문단을 나누면 그대로 렌더링됩니다. 긴 설명, 배경 이야기, 설계 의도를 풀어 쓸 때 쓰세요. 한 문단은 3~4줄을 넘기지 않는 편이 읽기 좋습니다."
+          }
+        },
+        {
+          "id": "ex2-5-split",
+          "type": "split",
+          "label": "텍스트 섹션 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Context",
+            "text": "텍스트 섹션(split)은 왼쪽에 라벨 레일, 오른쪽에 본문이 놓이는 형태예요. 배경(Context), 제약(Constraints), 내 역할(My Role)처럼 짧은 챕터를 나눌 때 좋습니다.",
+            "text2": "본문 2는 선택 사항이에요. 두 번째 문단이 필요할 때만 채우세요."
+          }
+        },
+        {
+          "id": "ex2-6-heading",
+          "type": "heading",
+          "label": "다크 헤딩 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Dark heading",
+            "title": "다크 배경 헤딩은 챕터 전환에",
+            "text": "헤딩 블록은 라이트/다크 배경을 고를 수 있어요. 긴 케이스에서 큰 챕터가 바뀔 때 다크 헤딩으로 호흡을 끊어주면 좋습니다.",
+            "dark": "dark"
+          }
+        },
+        {
+          "id": "ex2-7-spacer",
+          "type": "spacer",
+          "label": "여백 — 예시",
+          "hidden": false,
+          "data": {
+            "size": "lg"
+          }
+        },
+        {
+          "id": "ex2-8-richText",
+          "type": "richText",
+          "label": "여백 설명 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Spacer",
+            "text": "바로 위에 큰 여백(spacer) 블록이 있어요. 섹션 사이 간격을 넓히고 싶을 때 작게/보통/크게 중 골라 넣으세요. 이 문장 위의 빈 공간이 그 예시입니다."
+          }
+        },
+        {
+          "id": "ex2-9-mockup",
+          "type": "mockup",
+          "label": "빈 목업 MacBook — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Empty mockup — MacBook",
+            "caption": "빈 목업 예시: 인스펙터에서 사진을 첨부하면 맥북 화면에 들어가요. 사진 없이도 프레임 형태를 볼 수 있습니다",
+            "template": "plinth-ipad",
+            "angle": "landscape",
+            "theme": "light",
+            "fit": "fit",
+            "image": "asset:marpple-hero.webp",
+            "image2": "",
+            "alt": "예시 화면",
+            "projectSlug": "",
+            "fillMode": "inset-y",
+            "radius": 0
+          }
+        },
+        {
+          "id": "ex2-10-mockup",
+          "type": "mockup",
+          "label": "심플 브라우저 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Browser — Simple Light",
+            "caption": "심플 브라우저 프레임(정면만) 예시. 다크 버전도 있어요",
+            "template": "browser-light",
+            "angle": "front",
+            "theme": "light",
+            "fit": "fit",
+            "image": "asset:ciety-hero.webp",
+            "image2": "",
+            "alt": "예시 화면",
+            "projectSlug": ""
+          }
+        },
+        {
+          "id": "ex2-11-mockupSequence",
+          "type": "mockupSequence",
+          "label": "시퀀스 기기 패밀리 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Mockup Sequence — Grid",
+            "title": "그리드 배치 + 기기 패밀리",
+            "text": "시퀀스 배치 방식은 한 줄/그리드/엇갈림/부채꼴/계단식/대표+작게 중에서 고를 수 있어요. 이 블록은 그리드 배치에 빈 목업 4종을 넣은 예시입니다.",
+            "layout": "grid",
+            "columns": "auto",
+            "theme": "light",
+            "items": [
+              {
+                "template": "empty-macbook",
+                "angle": "front",
+                "projectSlug": "",
+                "image": "asset:omnuum-screen.webp",
+                "image2": "",
+                "fit": "fit",
+                "scale": "lg",
+                "caption": "Desktop"
+              },
+              {
+                "template": "empty-ipad",
+                "angle": "front",
+                "projectSlug": "",
+                "image": "asset:marpple-shop-e.webp",
+                "image2": "",
+                "fit": "fit",
+                "scale": "lg",
+                "caption": "Tablet"
+              },
+              {
+                "template": "empty-iphone",
+                "angle": "front",
+                "projectSlug": "",
+                "image": "asset:marpple-shop-f.webp",
+                "image2": "",
+                "fit": "fit",
+                "scale": "md",
+                "caption": "Mobile"
+              },
+              {
+                "template": "empty-watch",
+                "angle": "front",
+                "projectSlug": "",
+                "image": "asset:play-margin.webp",
+                "image2": "",
+                "fit": "fit",
+                "scale": "sm",
+                "caption": "Watch"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex2-12-mockupSequence",
+          "type": "mockupSequence",
+          "label": "시퀀스 부채꼴 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Mockup Sequence — Fan",
+            "title": "부채꼴 겹침 배치",
+            "text": "같은 시퀀스 블록이라도 배치만 바꾸면 인상이 달라져요. 부채꼴은 화면 플로우를 한눈에 펼칠 때 좋습니다.",
+            "layout": "fan",
+            "columns": "auto",
+            "theme": "light",
+            "items": [
+              {
+                "template": "empty-iphone",
+                "angle": "front",
+                "projectSlug": "",
+                "image": "asset:marpple-shop-a.webp",
+                "image2": "",
+                "fit": "fit",
+                "scale": "md",
+                "caption": "01"
+              },
+              {
+                "template": "empty-iphone",
+                "angle": "front",
+                "projectSlug": "",
+                "image": "asset:marpple-shop-b.webp",
+                "image2": "",
+                "fit": "fit",
+                "scale": "md",
+                "caption": "02"
+              },
+              {
+                "template": "empty-iphone",
+                "angle": "front",
+                "projectSlug": "",
+                "image": "asset:marpple-shop-c.webp",
+                "image2": "",
+                "fit": "fit",
+                "scale": "md",
+                "caption": "03"
+              },
+              {
+                "template": "empty-iphone",
+                "angle": "front",
+                "projectSlug": "",
+                "image": "asset:marpple-shop-d.webp",
+                "image2": "",
+                "fit": "fit",
+                "scale": "md",
+                "caption": "04"
+              },
+              {
+                "template": "empty-iphone",
+                "angle": "front",
+                "projectSlug": "",
+                "image": "asset:marpple-shop-g.webp",
+                "image2": "",
+                "fit": "fit",
+                "scale": "md",
+                "caption": "05"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex2-13-layoutGroup",
+          "type": "layoutGroup",
+          "label": "레이아웃 그룹 2열 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Layout group — 2 columns",
+            "title": "2열 카드 그룹",
+            "text": "예시 ①의 3열과 비교해 보세요. 카드마다 링크와 태그를 붙일 수 있습니다.",
+            "columns": "2",
+            "items": [
+              {
+                "image": "asset:play-gogo.webp",
+                "name": "카드 제목",
+                "text": "카드 설명은 두 줄 안쪽으로 짧게 쓰면 그리드가 정돈돼 보여요.",
+                "caption": "캡션도 넣을 수 있어요",
+                "link": "https://example.com",
+                "tags": "예시, 태그"
+              },
+              {
+                "image": "asset:play-postory.webp",
+                "name": "링크가 있는 카드",
+                "text": "링크 URL을 채우면 카드에 링크가 표시됩니다.",
+                "caption": "",
+                "link": "https://example.com",
+                "tags": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "example-home-blocks",
+      "name": "예시 ③ 홈·Play 블록",
+      "kind": "case",
+      "slug": "example-home-blocks",
+      "blocks": [
+        {
+          "id": "ex3-1-heading",
+          "type": "heading",
+          "label": "안내 헤딩 — 예시",
+          "hidden": false,
+          "data": {
+            "label": "Example 03",
+            "title": "홈 · Play · 전역 블록 모음",
+            "text": "메인 페이지와 Play 페이지, 헤더/푸터에 쓰이는 블록들이에요. 실제 홈 페이지를 편집할 때 이 형태들을 참고하세요. 아래 헤더/푸터 블록은 예시용 사본이라, 실제 전역 헤더/푸터는 'Global' 페이지에서 편집합니다.",
+            "dark": "light"
+          }
+        },
+        {
+          "id": "ex3-2-header",
+          "type": "header",
+          "label": "헤더 — 예시",
+          "hidden": false,
+          "data": {
+            "brand": "JH/L®",
+            "cta": "Contact",
+            "items": [
+              {
+                "name": "Work",
+                "pageId": "home"
+              },
+              {
+                "name": "Play",
+                "pageId": "play"
+              },
+              {
+                "name": "About",
+                "pageId": "home"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex3-3-hero",
+          "type": "hero",
+          "label": "홈 히어로 — 예시",
+          "hidden": false,
+          "data": {
+            "kicker": "Jaehyung Lee — Product Designer",
+            "meta": "Portfolio · Seoul, South Korea",
+            "title": "Product experience Designer",
+            "name": "Jaehyung Lee",
+            "sub": "홈 히어로 예시예요. 큰 타이틀 두 줄, 소개 문장, 우측 오브젝트 이미지로 구성됩니다.",
+            "tagline": "FROM PROBLEM TO PRODUCT.",
+            "image": "asset:hero-contour.webp",
+            "footLeft": "© 2027 Product Designer\nA–Z. No fixed domain",
+            "footRight": "PORTFOLIO ↘"
+          }
+        },
+        {
+          "id": "ex3-4-work",
+          "type": "work",
+          "label": "Work 목록 — 예시",
+          "hidden": false,
+          "data": {
+            "heading": "2020—2025 WORK (예시)",
+            "items": [
+              {
+                "name": "LOOPIN",
+                "year": "2025",
+                "role": "Mobile App · Retention",
+                "line": "작심삼일을 끝내는 습관 루틴 앱 (가상의 예시 프로젝트)",
+                "tags": "UX Research, Design System",
+                "image": "asset:ciety-hero.webp",
+                "pageId": "example-case-study"
+              },
+              {
+                "name": "CIETY",
+                "year": "2022—2023",
+                "role": "Web3 · Community",
+                "line": "Work 카드 예시 — 클릭하면 연결 페이지로 이동해요",
+                "tags": "Web, Community",
+                "image": "asset:omnuum-hero.jpg",
+                "pageId": "case-ciety"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex3-5-process",
+          "type": "process",
+          "label": "How I work — 예시",
+          "hidden": false,
+          "data": {
+            "heading": "How I work",
+            "sub": "작업 방식 단계 블록 예시",
+            "items": [
+              {
+                "name": "Understand",
+                "text": "문제를 데이터와 사용자의 말로 먼저 확인합니다."
+              },
+              {
+                "name": "Connect",
+                "text": "흩어진 요구사항을 하나의 구조로 연결합니다."
+              },
+              {
+                "name": "Craft",
+                "text": "화면과 인터랙션을 디테일까지 다듬습니다."
+              },
+              {
+                "name": "Make & Refine",
+                "text": "출시 후 지표와 피드백으로 계속 개선합니다."
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex3-6-capabilities",
+          "type": "capabilities",
+          "label": "Capabilities — 예시",
+          "hidden": false,
+          "data": {
+            "heading": "Capabilities",
+            "sub": "역량 카드 2열 블록 예시",
+            "items": [
+              {
+                "name": "Product Strategy",
+                "text": "문제 정의부터 지표 설계까지, 제품 방향을 함께 잡습니다."
+              },
+              {
+                "name": "UX Research",
+                "text": "인터뷰와 행동 데이터로 설계 근거를 만듭니다."
+              },
+              {
+                "name": "Interaction Design",
+                "text": "상태와 모션까지 포함한 화면 경험을 설계합니다."
+              },
+              {
+                "name": "Design System",
+                "text": "일관성과 속도를 함께 잡는 시스템으로 확장합니다."
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex3-7-experience",
+          "type": "experience",
+          "label": "경력 행 — 예시",
+          "hidden": false,
+          "data": {
+            "heading": "Additional experience",
+            "sub": "경력 행 목록 블록 예시 — 내용과 기간만 적는 단순한 형태예요",
+            "items": [
+              {
+                "title": "LOOPIN — Product Design Lead (예시)",
+                "period": "2025 — Present"
+              },
+              {
+                "title": "이전 회사 — Product Designer (예시)",
+                "period": "2022 — 2025"
+              },
+              {
+                "title": "그 이전 회사 — UX Designer (예시)",
+                "period": "2020 — 2022"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex3-8-archive",
+          "type": "archive",
+          "label": "아카이브 롤링 — 예시",
+          "hidden": false,
+          "data": {
+            "heading": "Additional Project Archive",
+            "hint": "로고에 호버하면 이미지가 뜨고, 클릭하면 연결 페이지로 이동해요 (예시)",
+            "items": [
+              {
+                "name": "LOOPIN",
+                "row": "1",
+                "image": "asset:ciety-hero.webp",
+                "pageId": "example-case-study"
+              },
+              {
+                "name": "CIETY",
+                "row": "1",
+                "image": "asset:ciety-poster.webp",
+                "pageId": "case-ciety"
+              },
+              {
+                "name": "OMNUUM",
+                "row": "2",
+                "image": "asset:omnuum-poster.webp",
+                "pageId": "case-omnuum"
+              },
+              {
+                "name": "MARPPLE SHOP",
+                "row": "2",
+                "image": "asset:marpple-shop-hero.webp",
+                "pageId": "case-marpple-shop"
+              },
+              {
+                "name": "MARPPLE",
+                "row": "3",
+                "image": "asset:marpple-poster.webp",
+                "pageId": "case-marpple"
+              },
+              {
+                "name": "PLAY",
+                "row": "3",
+                "image": "asset:play-gogo.webp",
+                "pageId": "play"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex3-9-about",
+          "type": "about",
+          "label": "About — 예시",
+          "hidden": false,
+          "data": {
+            "label": "About",
+            "text": "About 블록 예시예요. 큰 문장 하나로 자신을 소개하고, 아래 문단에서 일하는 방식을 풀어 쓰면 됩니다.",
+            "text2": "두 번째 문단에는 관심사나 지향점처럼, 프로젝트 목록만으로 보이지 않는 이야기를 적어보세요."
+          }
+        },
+        {
+          "id": "ex3-10-playHero",
+          "type": "playHero",
+          "label": "Play 히어로 — 예시",
+          "hidden": false,
+          "data": {
+            "title": "Play",
+            "sub": "실험과 사이드 프로젝트",
+            "text": "Play 페이지 머리말 블록 예시예요. 본업 밖에서 만든 것들을 소개하는 짧은 문장을 넣으세요."
+          }
+        },
+        {
+          "id": "ex3-11-playGrid",
+          "type": "playGrid",
+          "label": "실험 목록 — 예시",
+          "hidden": false,
+          "data": {
+            "items": [
+              {
+                "name": "Journale",
+                "desc": "실험 카드 예시 — 무엇을 만들었고 무엇을 배웠는지 한두 줄로",
+                "meta": "React · 2024",
+                "image": "asset:play-journale.webp"
+              },
+              {
+                "name": "gogo!",
+                "desc": "카드마다 이미지·설명·기술 메타를 넣을 수 있어요",
+                "meta": "Prototype · 2024",
+                "image": "asset:play-gogo.webp"
+              },
+              {
+                "name": "Margin",
+                "desc": "세 번째 카드 예시",
+                "meta": "Tool · 2023",
+                "image": "asset:play-margin.webp"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex3-12-principles",
+          "type": "principles",
+          "label": "작업 원칙 — 예시",
+          "hidden": false,
+          "data": {
+            "items": [
+              {
+                "name": "작게 만들어 빨리 확인하기",
+                "text": "원칙 카드 예시 — Play 페이지 하단에 두는 번호 원칙 형태예요."
+              },
+              {
+                "name": "완성보다 학습",
+                "text": "실험에서는 결과물보다 배운 것을 기록합니다."
+              },
+              {
+                "name": "재미가 기준",
+                "text": "스스로 쓰고 싶지 않으면 만들지 않습니다."
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex3-13-footer",
+          "type": "footer",
+          "label": "푸터 — 예시",
+          "hidden": false,
+          "data": {
+            "cta": "함께 일하고 싶다면",
+            "email": "hello@example.com",
+            "phone": "+82 10 0000 0000",
+            "tagline": "Finding friction. Designing flow.",
+            "logo": "JH/L®",
+            "items": [
+              {
+                "name": "Jaehyung Lee",
+                "text": "Product experience Designer"
+              },
+              {
+                "name": "Seoul, South Korea",
+                "text": "Available for projects"
+              },
+              {
+                "name": "Portfolio",
+                "text": "2020 — 2025"
+              },
+              {
+                "name": "© 2025",
+                "text": "All rights reserved"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "examplesV1": true,
+  "designSystem": {
+    "colors": [
+      {
+        "id": "bg",
+        "name": "기본 배경",
+        "value": "#FFFFFF",
+        "darkValue": "#111111",
+        "builtin": true,
+        "hint": "페이지·라이트 섹션 배경"
+      },
+      {
+        "id": "text",
+        "name": "기본 텍스트",
+        "value": "#000000",
+        "darkValue": "#FFFFFF",
+        "builtin": true,
+        "hint": "제목·강조 텍스트"
+      },
+      {
+        "id": "body",
+        "name": "본문 텍스트",
+        "value": "#3D4249",
+        "darkValue": "#CFD3D6",
+        "builtin": true
+      },
+      {
+        "id": "muted",
+        "name": "보조 텍스트",
+        "value": "#62686E",
+        "darkValue": "#9AA0A3",
+        "builtin": true,
+        "hint": "라벨·캡션·메타"
+      },
+      {
+        "id": "surface",
+        "name": "보조 배경",
+        "value": "#F4F5F4",
+        "darkValue": "#1C1E24",
+        "builtin": true,
+        "hint": "카드·플로우 노드"
+      },
+      {
+        "id": "section",
+        "name": "섹션 배경",
+        "value": "#ECEEED",
+        "darkValue": "#17191F",
+        "builtin": true,
+        "hint": "Work 섹션 등"
+      },
+      {
+        "id": "darkBg",
+        "name": "다크 배경",
+        "value": "#141519",
+        "darkValue": "#1E2026",
+        "builtin": true,
+        "hint": "다크 섹션·Next Project"
+      },
+      {
+        "id": "darkText",
+        "name": "다크 텍스트",
+        "value": "#F2F3F2",
+        "darkValue": "#FFFFFF",
+        "builtin": true
+      },
+      {
+        "id": "darkBody",
+        "name": "다크 본문",
+        "value": "#CFD3D6",
+        "darkValue": "#D8DCE0",
+        "builtin": true
+      },
+      {
+        "id": "darkMuted",
+        "name": "다크 보조 텍스트",
+        "value": "#9AA0A3",
+        "darkValue": "#A7ADB5",
+        "builtin": true
+      },
+      {
+        "id": "border",
+        "name": "보더",
+        "value": "#E2E4E2",
+        "darkValue": "#2C2F36",
+        "builtin": true
+      },
+      {
+        "id": "accent",
+        "name": "강조색",
+        "value": "#111111",
+        "darkValue": "#FFFFFF",
+        "builtin": true,
+        "hint": "CTA 버튼·배지·체크"
+      },
+      {
+        "id": "onAccent",
+        "name": "강조 위 텍스트",
+        "value": "#FFFFFF",
+        "darkValue": "#000000",
+        "builtin": true
+      }
+    ],
+    "type": {
+      "heading": {
+        "size": 44,
+        "weight": 700,
+        "lineHeight": 1.12
+      },
+      "body": {
+        "size": 17,
+        "weight": 400,
+        "lineHeight": 1.65
+      },
+      "label": {
+        "size": 11,
+        "weight": 700,
+        "lineHeight": 1.4
+      }
+    },
+    "spacing": {
+      "sectionY": 56,
+      "sectionX": 56,
+      "gap": 18
+    },
+    "radius": {
+      "sm": 12,
+      "md": 16,
+      "lg": 24
+    }
+  }
+}
