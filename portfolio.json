@@ -13,14 +13,14 @@
           "hidden": false,
           "data": {
             "kicker": "Jaehyung Lee — Product Designer",
-            "meta": "Portfolio 2020—2027 · Seoul, South Korea",
+            "meta": "Portfolio 2020—2026 · Seoul, South Korea",
             "title": "Product Experience Designer",
             "name": "Jaehyung Lee",
             "sub": "I design digital products by connecting complex problems, thoughtful systems, and practical execution.",
             "tagline": "From problem to product.",
             "strategy": "",
             "image": "asset:hero-contour.webp",
-            "footLeft": "© 2020—2027 Product Designer\nA–Z. No fixed domain",
+            "footLeft": "© 2020—2026 Product Designer\nA–Z, any domain.",
             "footRight": "Portfolio ↘"
           }
         },
@@ -111,88 +111,151 @@
             "hint": "",
             "items": [
               {
-                "logoType": "text",
-                "name": "CIETY",
-                "image": "asset:ciety-a.webp",
+                "logoType": "image",
+                "name": "Marpple Corporation",
+                "image": "asset:logo-marpple-corporation.svg",
                 "row": "1",
-                "pageId": "case-ciety"
+                "pageId": ""
               },
               {
-                "logoType": "text",
-                "name": "OMNUUM",
-                "image": "asset:omnuum-a.webp",
-                "row": "1",
-                "pageId": "case-omnuum"
-              },
-              {
-                "logoType": "text",
-                "name": "MARPPLE",
-                "image": "asset:marpple-a.webp",
-                "row": "1",
-                "pageId": "case-marpple"
-              },
-              {
-                "logoType": "text",
+                "logoType": "image",
                 "name": "MARPPLE SHOP",
-                "image": "asset:marpple-shop-a.webp",
+                "image": "asset:logo-marpple-shop.svg",
                 "row": "1",
-                "pageId": "case-marpple-shop"
+                "pageId": ""
               },
               {
-                "logoType": "text",
-                "name": "Journale",
-                "image": "asset:play-journale.webp",
-                "row": "2",
-                "pageId": "play"
+                "logoType": "image",
+                "name": "MARPPLE",
+                "image": "asset:logo-marpple.svg",
+                "row": "1",
+                "pageId": ""
               },
               {
-                "logoType": "text",
-                "name": "gogo!",
-                "image": "asset:play-gogo.webp",
-                "row": "2",
-                "pageId": "play"
-              },
-              {
-                "logoType": "text",
-                "name": "Postory",
-                "image": "asset:play-postory.webp",
-                "row": "2",
-                "pageId": "play"
-              },
-              {
-                "logoType": "text",
-                "name": "Cliplish",
-                "image": "asset:play-cliplish.webp",
-                "row": "2",
-                "pageId": "play"
-              },
-              {
-                "logoType": "text",
-                "name": "Margin",
-                "image": "asset:play-margin.webp",
-                "row": "3",
-                "pageId": "play"
-              },
-              {
-                "logoType": "text",
-                "name": "CSV Insight",
-                "image": "asset:play-csv.webp",
-                "row": "3",
-                "pageId": "play"
-              },
-              {
-                "logoType": "text",
-                "name": "CIETY",
-                "image": "asset:ciety-e.webp",
-                "row": "3",
-                "pageId": "case-ciety"
-              },
-              {
-                "logoType": "text",
+                "logoType": "image",
                 "name": "OMNUUM",
-                "image": "asset:omnuum-e.webp",
+                "image": "asset:logo-omnuum.svg",
+                "row": "1",
+                "pageId": ""
+              },
+              {
+                "logoType": "image",
+                "name": "CIETY",
+                "image": "asset:logo-ciety.svg",
+                "row": "1",
+                "pageId": ""
+              },
+              {
+                "logoType": "image",
+                "name": "People Inside",
+                "image": "asset:logo-people-inside.svg",
+                "row": "1",
+                "pageId": ""
+              },
+              {
+                "logoType": "image",
+                "name": "SK Telecom",
+                "image": "asset:logo-sk-telecom.svg",
+                "row": "1",
+                "pageId": ""
+              },
+              {
+                "logoType": "image",
+                "name": "TMAP",
+                "image": "asset:logo-tmap.svg",
+                "row": "2",
+                "pageId": ""
+              },
+              {
+                "logoType": "image",
+                "name": "Jaguar Land Rover",
+                "image": "asset:logo-jaguar-land-rover.svg",
+                "row": "2",
+                "pageId": ""
+              },
+              {
+                "logoType": "image",
+                "name": "Koh Young",
+                "image": "asset:logo-koh-young-technology.svg",
+                "row": "2",
+                "pageId": ""
+              },
+              {
+                "logoType": "image",
+                "name": "KBS News",
+                "image": "asset:logo-kbs-news.svg",
+                "row": "2",
+                "pageId": ""
+              },
+              {
+                "logoType": "image",
+                "name": "Coway",
+                "image": "asset:logo-coway.svg",
+                "row": "2",
+                "pageId": ""
+              },
+              {
+                "logoType": "text",
+                "name": "DAYLI",
+                "image": "",
+                "row": "2",
+                "pageId": ""
+              },
+              {
+                "logoType": "image",
+                "name": "Samsung Electronics",
+                "image": "asset:logo-samsung-electronics.svg",
+                "row": "2",
+                "pageId": ""
+              },
+              {
+                "logoType": "image",
+                "name": "SKT Smart Home",
+                "image": "asset:logo-skt-smart-home.svg",
                 "row": "3",
-                "pageId": "case-omnuum"
+                "pageId": ""
+              },
+              {
+                "logoType": "image",
+                "name": "MBC",
+                "image": "asset:logo-mbc.svg",
+                "row": "3",
+                "pageId": ""
+              },
+              {
+                "logoType": "image",
+                "name": "AREX",
+                "image": "asset:logo-korail-airport-railroad.svg",
+                "row": "3",
+                "pageId": ""
+              },
+              {
+                "logoType": "text",
+                "name": "Inbrain Institute",
+                "image": "",
+                "row": "3",
+                "pageId": ""
+              },
+              {
+                "logoType": "text",
+                "name": "anyming",
+                "image": "",
+                "row": "3",
+                "pageId": ""
+              },
+              {
+                "logoType": "image",
+                "name": "Samyang Foods",
+                "image": "asset:logo-samyang-foods.svg",
+                "row": "3",
+                "pageId": ""
+              },
+              {
+                "logoType": "text",
+                "name": "freelisten",
+                "image": "",
+                "row": "3",
+                "pageId": ""
               }
             ],
             "sub": "SELECTED PROJECTS FROM AGENCY, TEAM, AND CONTRACT WORK."
@@ -244,7 +307,7 @@
           "hidden": false,
           "data": {
             "heading": "Capabilities",
-            "sub": "A–Z. No fixed domain",
+            "sub": "A–Z, any domain.",
             "items": [
               {
                 "name": "Product UX/UI",
@@ -272,7 +335,7 @@
           "hidden": false,
           "data": {
             "heading": "Additional experience",
-            "sub": "Selected projects from agency, team, and contract work.",
+            "sub": "Products and brands I have worked on.",
             "items": [
               {
                 "title": "Marpple Corporation — Product Designer, Product Team",
@@ -349,7 +412,7 @@
             "text": "CIETY는 서로 다른 참여 방식이 하나의 커뮤니티 안에서 이어지도록 설계한 제품입니다. 커뮤니티를 발견하고, 콘텐츠를 나누고, 실시간으로 소통하며, 자신의 정체성과 소속감을 표현하는 경험까지 — 초기 제품 UX/UI 전반을 담당했습니다.",
             "role": "Product UX/UI — Jaehyung Lee",
             "scope": "Onboarding · Community / Channel / Role · Feed / Chat / DM · Live / VOD · My Space · Digital Assets / Commerce",
-            "tools": "제품 방향·구현은 경영진·개발팀 협업 · 브랜드 아이덴티티·서체·Friends는 별도 BX 디자이너와 팀 담당 · 1차 알파 단독 설계 후 BX팀과 베타 리디자인 · Red Dot 2023 Design 크레딧 단독, iF 2024 APP UI/UX Design 수상"
+            "tools": "제품 방향·구현은 경영진·개발팀 협업 · 브랜드 아이덴티티·서체·Friends는 별도 BX 디자이너와 팀 담당 · 1차 알파 단독 설계, 베타는 CCO 지휘 아래 제품 UX/UI 전반 담당·BX팀은 브랜딩 담당 · Red Dot 2023 Design 크레딧 단독, iF 2024 APP UI/UX Design 수상"
           }
         },
         {
@@ -359,7 +422,7 @@
           "hidden": false,
           "data": {
             "label": "3줄 요약 — 문제 · 내 판단 · 측정된 결과",
-            "text": "문제 — 크리에이터의 공지·콘텐츠, 팬과의 대화, 라이브 방송, 디지털 자산과 굿즈가 각각 다른 서비스에 흩어져 있었습니다.\n\n내 판단 — 기능을 한 화면에 모으는 대신, 사용자가 커뮤니티 안에서 자연스럽게 다음 참여로 이동할 수 있도록 구성했습니다.\n\n측정된 결과 — KBW·Consensus·Polygon Connect 현장 테스트에서 초대 가입자의 약 80%가 Giftok을 처음 사용해봤다."
+            "text": "문제 — 크리에이터의 공지·콘텐츠, 팬과의 대화, 라이브 방송, 디지털 자산과 굿즈가 각각 다른 서비스에 흩어져 있었습니다.\n\n내 판단 — 기능을 한 화면에 모으는 대신, 사용자가 커뮤니티 안에서 자연스럽게 다음 참여로 이동할 수 있도록 구성했습니다.\n\n측정된 결과 — KBW·Consensus·Polygon Connect 현장 테스트에서 초대 가입자의 약 70%가 가입 직후 첫 행동(프로필 NFT 교체·NFT 포스팅·댓글·Giftok 전송 중 하나)을 했다."
           }
         },
         {
@@ -370,7 +433,7 @@
           "data": {
             "label": "01 / Problem — 흩어진 참여",
             "headline": "A community built around creators and their fans.",
-            "text": "크리에이터의 콘텐츠와 대화, 라이브, 커머스는 여러 서비스에 흩어져 있었습니다. CIETY는 기능을 모으는 대신, 참여가 이어지는 커뮤니티를 설계하고자 했습니다. 같은 커뮤니티를 사용해도 해야 할 일은 달랐습니다 — Creator / Operator는 만들고, 관리하고, 방송하는 경험을, Member / Fan은 발견하고, 가입하고, 참여하는 경험을 필요로 했습니다.",
+            "text": "크리에이터의 콘텐츠와 대화, 라이브, 커머스는 여러 서비스에 흩어져 있었습니다. CIETY는 기능을 모으는 대신, 참여가 이어지는 커뮤니티를 설계했습니다. 같은 커뮤니티를 사용해도 해야 할 일은 달랐습니다 — Creator / Operator는 만들고, 관리하고, 방송하는 경험을, Member / Fan은 발견하고, 가입하고, 참여하는 경험을 필요로 했습니다.",
             "text2": "CIETY는 서로 다른 참여 방식이 하나의 커뮤니티 안에서 이어지도록 설계한 제품입니다. 커뮤니티를 발견하고, 콘텐츠를 나누고, 실시간으로 소통하며, 자신의 정체성과 소속감을 표현하는 경험까지 — 초기 제품 UX/UI 전반을 담당했습니다."
           }
         },
@@ -509,7 +572,7 @@
           "data": {
             "label": "The Context · 03 / 09",
             "title": "같은 크리에이터를 따라가도, 경험은 서로 다른 곳에 흩어져 있었습니다.",
-            "text": "크리에이터의 공지와 콘텐츠, 팬과의 대화, 라이브 방송, 디지털 자산과 굿즈는 각각 다른 서비스에서 이루어지곤 했습니다.\n\n팬이 크리에이터의 다음 활동에 참여하려면 또 다른 접점을 찾아야 했습니다.\n\nCIETY는 분산된 활동을 단순히 한 화면에 배치하는 대신, 사용자가 커뮤니티 안에서 자연스럽게 다음 참여로 이동할 수 있도록 구성하고자 했습니다.\n\n공지\n\n대화\n\n라이브\n\n디지털 자산\n\n굿즈\n\n↓\n\nCIETY Community\n\nOne place to participate\n\n기능을 하나로 모으는 것보다, 다음 행동으로 이어지게 만드는 것이 중요했습니다.",
+            "text": "크리에이터의 공지와 콘텐츠, 팬과의 대화, 라이브 방송, 디지털 자산과 굿즈는 각각 다른 서비스에서 이루어지곤 했습니다.\n\n팬이 크리에이터의 다음 활동에 참여하려면 또 다른 접점을 찾아야 했습니다.\n\nCIETY는 분산된 활동을 단순히 한 화면에 배치하는 대신, 사용자가 커뮤니티 안에서 자연스럽게 다음 참여로 이동할 수 있도록 구성했습니다.\n\n공지\n\n대화\n\n라이브\n\n디지털 자산\n\n굿즈\n\n↓\n\nCIETY Community\n\nOne place to participate\n\n기능을 하나로 모으는 것보다, 다음 행동으로 이어지게 만드는 것이 중요했습니다.",
             "dark": "light"
           }
         },
@@ -641,7 +704,7 @@
           "data": {
             "label": "Design Decision · Giftok · 07 / 09",
             "title": "좋아요를 넘어, 선물이 대화가 되는 순간.",
-            "text": "좋아요와 댓글은 그 순간의 반응을 남깁니다.\n\nCIETY에서는 팬이 크리에이터에게 선물을 표현하고, 그 선물이 채팅과 라이브의 맥락 안에서 드러나는 경험도 설계했습니다.\n\n팬의 참여를 숫자로만 남기지 않는 방법을 고민했습니다.",
+            "text": "좋아요와 댓글은 그 순간의 반응을 남깁니다.\n\nCIETY에서는 팬이 크리에이터에게 선물을 표현하고, 그 선물이 채팅과 라이브의 맥락 안에서 드러나는 경험도 설계했습니다.\n\n팬의 참여를 숫자로만 남기지 않는 방법을 고민했습니다.\n\n초대장으로 가입하면 지갑 연결이 곧 회원가입이었고, 보유 NFT가 자동으로 불러와져 프로필 사진을 NFT로 바꿀 수 있었습니다. 가입 직후 공식 커뮤니티에 보유 NFT를 포스팅하거나 댓글에 올리고, Giftok으로 토큰을 전송해보는 첫 행동이 이어졌습니다.",
             "dark": "light"
           }
         },
@@ -753,7 +816,7 @@
           "data": {
             "label": "Outcome & Reflection · 09 / 09",
             "title": "설계한 경험이 실제로 작동하도록, 끝까지 연결했습니다.",
-            "text": "CIETY의 제품 UX/UI 전반을 담당하며 경영진·개발팀·브랜드 디자이너와 협업했습니다.\n\n그중 Live의 권한·상태와 종료 후 같은 채널에 VOD가 남는 경험은 개발팀과 조율해 실제 구현·배포했습니다.\n\nRed Dot 2023 수상작의 Design 크레딧은 단독이며, iF 2024 APP UI/UX Design 수상 크레딧에 이름을 올렸습니다. 브랜드 아이덴티티는 BX팀 담당입니다.\n\nProduct UX/UI\n\n초기 제품 전반의 설계\n\nLive / VOD\n\n실제 구현·배포 경험\n\n약 80%\n\n측정된 결과\n\nKBW·Consensus·Polygon Connect 현장 테스트 초대 가입자의 Giftok 첫 사용 (전체 사용자·지속 사용률 아님)\n\n약 3만 명\n\n규모\n\n초반 공식 CIETY 커뮤니티 실제 가입자 수\n\nRed Dot 2023 · iF 2024\n\nDesign 크레딧 단독 · iF APP UI/UX 수상\n\nReflection\n\n기능을 연결하는 것만으로, 참여가 지속되는 것은 아니었습니다.\n\n지금 다시 CIETY를 설계한다면, 기능의 수보다 사람들이 어디에서 첫 참여를 시작하고 왜 다시 돌아오는지를 먼저 검증하고 싶습니다.\n\n특히 가입 후 첫 행동, 접근 제한에 대한 이해도, 방송 종료 후 VOD를 발견하는 경험을 살펴보고 싶습니다.",
+            "text": "CIETY의 제품 UX/UI 전반을 담당하며 경영진·개발팀·브랜드 디자이너와 협업했습니다.\n\n그중 Live의 권한·상태와 종료 후 같은 채널에 VOD가 남는 경험은 개발팀과 조율해 실제 구현·배포했습니다.\n\nRed Dot 2023 수상작의 Design 크레딧은 단독이며, iF 2024 APP UI/UX Design 수상 크레딧에 이름을 올렸습니다. 브랜드 아이덴티티는 BX팀 담당입니다.\n\nProduct UX/UI\n\n초기 제품 전반의 설계\n\nLive / VOD\n\n실제 구현·배포 경험\n\n약 70%\n\n측정된 결과\n\nKBW·Consensus·Polygon Connect 현장 테스트 초대 가입자의 가입 직후 첫 행동 비율 (전체 사용자·지속 사용률 아님)\n\n약 3만 명\n\n규모\n\n초반 공식 CIETY 커뮤니티 실제 가입자 수\n\nRed Dot 2023 · iF 2024\n\nDesign 크레딧 단독 · iF APP UI/UX 수상\n\nReflection\n\n기능을 연결하는 것만으로, 참여가 지속되는 것은 아니었습니다.\n\n지금 다시 CIETY를 설계한다면, 기능의 수보다 사람들이 어디에서 첫 참여를 시작하고 왜 다시 돌아오는지를 먼저 검증하고 싶습니다.\n\n특히 가입 후 첫 행동, 접근 제한에 대한 이해도, 방송 종료 후 VOD를 발견하는 경험을 살펴보고 싶습니다.",
             "dark": "light"
           }
         },
@@ -802,12 +865,12 @@
             "label": "Evidence — 숫자로 남긴 것",
             "items": [
               {
-                "value": "3단계",
-                "text": "JOIN · ACCESS · ACT — 가입·채널 접근·행동 권한을 분리한 접근 모델"
+                "value": "약 70%",
+                "text": "현장 테스트 초대 가입자의 가입 직후 첫 행동 비율 (측정)"
               },
               {
-                "value": "2",
-                "text": "Red Dot 2023 Design 크레딧 단독 · iF 2024 APP UI/UX Design 수상"
+                "value": "약 3만 명",
+                "text": "초반 공식 CIETY 커뮤니티 가입자 규모"
               }
             ]
           }
@@ -854,7 +917,7 @@
           "hidden": false,
           "data": {
             "label": "Outcome — 출시와 그 이후",
-            "text": "CIETY의 제품 UX/UI 전반을 담당하며 경영진·개발팀·BX 디자이너와 협업했습니다. Live의 권한·상태 설계와, 방송 종료 후 같은 채널에 VOD가 남는 경험은 개발팀과 조율해 실제 구현·배포했습니다. Red Dot 2023 수상작의 Design 크레딧은 단독이며, iF 2024 APP UI/UX Design 수상 크레딧에 포함됐습니다. 브랜드 아이덴티티는 BX팀 담당입니다. 측정된 결과로, KBW·Consensus·Polygon Connect 현장 테스트에서 초대 가입자의 약 80%가 Giftok을 처음 사용했습니다. 초반 공식 커뮤니티 가입자 약 3만 명은 별개 규모 수치입니다."
+            "text": "CIETY의 제품 UX/UI 전반을 담당하며 경영진·개발팀·BX 디자이너와 협업했습니다. Live의 권한·상태 설계와, 방송 종료 후 같은 채널에 VOD가 남는 경험은 개발팀과 조율해 실제 구현·배포했습니다. Red Dot 2023 수상작의 Design 크레딧은 단독이며, iF 2024 APP UI/UX Design 수상 크레딧에 포함됐습니다. 브랜드 아이덴티티는 BX팀 담당입니다. 측정된 결과로, KBW·Consensus·Polygon Connect 현장 테스트에서 초대 가입자의 약 70%가 가입 직후 첫 행동을 했습니다. 초반 공식 커뮤니티 가입자 약 3만 명은 별개 규모 수치입니다."
           }
         },
         {
@@ -925,7 +988,7 @@
           "label": "소개 · 메타",
           "hidden": false,
           "data": {
-            "text": "NFT 컬렉션 제작부터 발행과 운영까지, 복잡한 과정을 하나의 Studio로. OMNUUM은 컬렉션 생성과 검수, 민팅 일정, 웹사이트 제작, 멤버십과 팀 관리 등 프로젝트 전반의 작업을 하나의 Studio에서 다룰 수 있도록 설계한 제품입니다.",
+            "text": "OMNUUM은 컬렉션 생성과 검수, 민팅 일정, 웹사이트 제작, 멤버십과 팀 관리 등 프로젝트 전반의 작업을 하나의 Studio에서 다룰 수 있도록 설계한 제품입니다.",
             "role": "Product UX/UI · Information Architecture · Interaction",
             "scope": "Generative Art Builder · Mint Schedule & Reveal · Website Builder · Studio Operations",
             "tools": "프로덕트 디자인 단독 담당 · CEO·CTO·개발팀과 기술 및 사업 조건을 확인하며 설계"
@@ -950,7 +1013,7 @@
             "label": "01 / Problem — 만드는 것보다 완성하는 과정",
             "headline": "A no-code tool for creating and managing generative NFT collections.",
             "text": "이미지를 만드는 일보다, 프로젝트를 완성하는 과정이 더 복잡했습니다. NFT 프로젝트를 만들기 위해서는 이미지 레이어와 희귀도를 정의하는 것뿐 아니라, 메타데이터와 컨트랙트, 민팅 일정, 프로젝트 웹사이트와 운영 환경까지 준비해야 했습니다. 전문 기술을 없애는 것이 아니라, 사용자가 실행할 수 있는 작업으로 바꾸는 것이 과제였습니다.",
-            "text2": "NFT 컬렉션 제작부터 발행과 운영까지, 복잡한 과정을 하나의 Studio로. OMNUUM은 컬렉션 생성과 검수, 민팅 일정, 웹사이트 제작, 멤버십과 팀 관리 등 프로젝트 전반의 작업을 하나의 Studio에서 다룰 수 있도록 설계한 제품입니다."
+            "text2": "OMNUUM은 컬렉션 생성과 검수, 민팅 일정, 웹사이트 제작, 멤버십과 팀 관리 등 프로젝트 전반의 작업을 하나의 Studio에서 다룰 수 있도록 설계한 제품입니다."
           }
         },
         {
@@ -1072,7 +1135,7 @@
           "data": {
             "label": "The Context · 03 / 09",
             "title": "이미지를 만드는 일보다, 프로젝트를 완성하는 과정이 더 복잡했습니다.",
-            "text": "NFT 프로젝트를 만들기 위해서는 이미지 레이어와 희귀도를 정의하는 것뿐 아니라, 메타데이터와 컨트랙트, 민팅 일정, 프로젝트 웹사이트와 운영 환경까지 준비해야 했습니다.\n\n이 과정에는 디자이너와 개발자, 블록체인 전문가의 작업이 얽혀 있었습니다.\n\nOMNUUM은 이러한 전문 작업을 크리에이터가 이해하고 직접 실행할 수 있는 도구로 제공하고자 했습니다.\n\nMultiple Specialized Tasks\n\nTask 01\n\nArtwork & Traits\n\nTask 02\n\nMetadata & Collection\n\nTask 03\n\nMinting & Reveal\n\nTask 04\n\nWebsite & Operations\n\n↓\n\nOMNUUM Studio\n\nOne place to create, validate, operate\n\n전문 기술을 없애는 것이 아니라, 사용자가 실행할 수 있는 작업으로 바꾸는 것이 과제였습니다.",
+            "text": "NFT 프로젝트를 만들기 위해서는 이미지 레이어와 희귀도를 정의하는 것뿐 아니라, 메타데이터와 컨트랙트, 민팅 일정, 프로젝트 웹사이트와 운영 환경까지 준비해야 했습니다.\n\n이 과정에는 디자이너와 개발자, 블록체인 전문가의 작업이 얽혀 있었습니다.\n\nOMNUUM은 이러한 전문 작업을 크리에이터가 이해하고 직접 실행할 수 있는 도구로 제공했습니다.\n\nMultiple Specialized Tasks\n\nTask 01\n\nArtwork & Traits\n\nTask 02\n\nMetadata & Collection\n\nTask 03\n\nMinting & Reveal\n\nTask 04\n\nWebsite & Operations\n\n↓\n\nOMNUUM Studio\n\nOne place to create, validate, operate\n\n전문 기술을 없애는 것이 아니라, 사용자가 실행할 수 있는 작업으로 바꾸는 것이 과제였습니다.",
             "dark": "light"
           }
         },
@@ -1096,7 +1159,7 @@
           "data": {
             "label": "Featured Case · Generative Art Builder · 05 / 09",
             "title": "수천 장을 더 빠르게 만드는 것보다, 어떻게 검수할지가 중요했습니다.",
-            "text": "이미지 생성 규칙을 설정하고 결과를 확인하는 과정에서, 대량 작업에 맞는 새로운 검수 방식이 필요했습니다.\n\n05-A · Designing Generative Rules\n\n창작자가 결과를 우연에 맡기지 않도록.\n\nGenerative Art Builder에서는 이미지 레이어와 Trait, 희귀도, 생성 수량을 설정해 컬렉션의 생성 조건을 정의합니다.\n\n설정할 수 있는 옵션을 제공하는 것만으로는 충분하지 않았습니다.\n\n사용자는 어떤 조합이 만들어질 수 있는지 이해하고, 생성 결과가 자신의 의도에 맞는지 판단할 수 있어야 했습니다.\n\n05-B · The Key Decision\n\nReview thousands, not one by one.\n\n수천 장을 한 장씩 승인해야 할까요?\n\n초기에는 생성된 이미지를 한 장씩 확인하고 승인하는 방식이 논의됐습니다.\n\n하지만 컬렉션이 수천 장으로 늘어날수록 같은 확인 행동을 반복해야 했습니다.\n\n저는 사용자가 품질을 확인해야 한다는 책임은 유지하되, 승인 방식을 대량 작업에 맞게 바꿔야 한다고 판단했습니다.\n\nInitial Proposal\n\nOne-by-one approval\n\n1 image\n\nApprove ✓\n\n1 → 2 → 3 → … → × thousands\n\n각 이미지를 자세히 볼 수 있지만, 수천 번의 반복적인 승인 행동이 필요해집니다.\n\nSelected Approach\n\nGrid-based review\n\nScan all → find exceptions\n\n전체 결과를 한눈에 검수하고, 문제가 있는 이미지를 찾아 필요한 부분만 다시 생성합니다.\n\n논의했던 방식과 최종적으로 선택한 접근의 개념 비교입니다.\n\n검수의 목적은 모든 이미지를 반복해서 클릭하는 것이 아니라, 문제가 있는 결과를 발견하고 판단하는 것이었습니다.\n\n05-C · Grid Review & Selective Regeneration\n\nFind the exceptions. Fix what matters.\n\n전체를 다시 만드는 대신, 필요한 결과를 찾아 수정하도록.\n\n대량으로 생성된 이미지는 전체를 빠르게 훑어보면서 조합이나 시각적 문제가 있는 결과를 발견할 수 있어야 했습니다.\n\n그리드 기반 검수는 개별 이미지를 반복해서 승인하는 작업을 줄이고, 문제가 있는 결과를 선별해 필요한 부분에 집중하도록 구성한 방식입니다.\n\n필요한 이미지만 다시 생성하는 흐름 역시 전체 검수를 반복하는 부담을 줄이는 방향으로 고려했습니다.\n\n모든 결과를 같은 방식으로 반복 확인하기보다, 사용자가 문제를 발견하고 판단해야 하는 순간에 집중하도록 했습니다.\n\n05-D · Review Responsibility\n\n생성 완료가 검수 완료를 의미하지는 않았습니다.\n\n이미지가 생성되었다는 사실과 그 결과를 사용자가 확인하고 확정했다는 사실은 다릅니다.\n\n검수 완료 확인, 다음 단계 진행, 작업 취소와 렌더 결과 손실을 각각 다른 행동으로 다뤘습니다.\n\nPrevent Accidental Loss\n\nConfirm Review\n\nAction 01\n\n검수 완료 확인 — 결과를 확인했다는 판단을 확정합니다.\n\nProceed\n\nAction 02\n\n다음 단계 진행 — 확정 이후의 작업으로 넘어갑니다.\n\nCancel / Discard\n\nAction 03\n\n작업 취소와 렌더 결과 손실 — 취소나 다음 단계의 결과와 주의사항을 안내합니다.\n\n05-E · Design Trade-off\n\nLess repetition. Still accountable.\n\n반복을 줄이는 것과, 검수의 책임을 없애는 것은 달랐습니다.\n\n그리드 검수는 반복적인 확인 동작을 줄이는 방향이지만, 작은 이미지의 시각적 오류를 놓칠 가능성도 있습니다.\n\n검수 업무의 효율을 높이면서도 사용자 판단의 신뢰도를 유지하는 것이 중요한 과제였습니다.\n\n반복을 줄이면서도 검수의 신뢰도를 어떻게 유지할 것인가? 이것은 당시 설계에서도 중요했고, 지금 다시 검토한다면 더 개선하고 싶은 문제입니다.",
+            "text": "이미지 생성 규칙을 설정하고 결과를 확인하는 과정에서, 대량 작업에 맞는 새로운 검수 방식이 필요했습니다.\n\n05-A · Designing Generative Rules\n\n창작자가 결과를 우연에 맡기지 않도록.\n\nGenerative Art Builder에서는 이미지 레이어와 Trait, 희귀도, 생성 수량을 설정해 컬렉션의 생성 조건을 정의합니다.\n\n설정할 수 있는 옵션을 제공하는 것만으로는 충분하지 않았습니다.\n\n사용자는 어떤 조합이 만들어질 수 있는지 이해하고, 생성 결과가 자신의 의도에 맞는지 판단할 수 있어야 했습니다.\n\n05-B · The Key Decision\n\nReview thousands, not one by one.\n\n수천 장을 한 장씩 승인해야 할까요?\n\n초기에는 생성된 이미지를 한 장씩 확인하고 승인하는 방식이 논의됐습니다.\n\n하지만 컬렉션이 수천 장으로 늘어날수록 같은 확인 행동을 반복해야 했습니다.\n\n저는 사용자가 품질을 확인해야 한다는 책임은 유지하되, 승인 방식을 대량 작업에 맞게 바꿔야 한다고 판단했습니다.\n\nInitial Proposal\n\nOne-by-one approval\n\n1 image\n\nApprove ✓\n\n1 → 2 → 3 → … → × thousands\n\n각 이미지를 자세히 볼 수 있지만, 수천 번의 반복적인 승인 행동이 필요해집니다.\n\nSelected Approach\n\nGrid-based review\n\nScan all → find exceptions\n\n전체 결과를 한눈에 검수하고, 문제가 있는 이미지를 찾아 필요한 부분만 다시 생성합니다.\n\n논의했던 방식과 최종적으로 선택한 접근의 개념 비교입니다.\n\n검수의 목적은 모든 이미지를 반복해서 클릭하는 것이 아니라, 문제가 있는 결과를 발견하고 판단하는 것이었습니다.\n\n05-C · Grid Review & Selective Regeneration\n\nFind the exceptions. Fix what matters.\n\n전체를 다시 만드는 대신, 필요한 결과를 찾아 수정하도록.\n\n대량으로 생성된 이미지는 전체를 빠르게 훑어보면서 조합이나 시각적 문제가 있는 결과를 발견할 수 있어야 했습니다.\n\n그리드 기반 검수는 개별 이미지를 반복해서 승인하는 작업을 줄이고, 문제가 있는 결과를 선별해 필요한 부분에 집중하도록 구성한 방식입니다.\n\n필요한 이미지만 다시 생성하는 흐름 역시 전체 검수를 반복하는 부담을 줄이는 방향으로 설계했습니다.\n\n모든 결과를 같은 방식으로 반복 확인하기보다, 사용자가 문제를 발견하고 판단해야 하는 순간에 집중하도록 했습니다.\n\n05-D · Review Responsibility\n\n생성 완료가 검수 완료를 의미하지는 않았습니다.\n\n이미지가 생성되었다는 사실과 그 결과를 사용자가 확인하고 확정했다는 사실은 다릅니다.\n\n검수 완료 확인, 다음 단계 진행, 작업 취소와 렌더 결과 손실을 각각 다른 행동으로 분리했습니다.\n\nPrevent Accidental Loss\n\nConfirm Review\n\nAction 01\n\n검수 완료 확인 — 결과를 확인했다는 판단을 확정합니다.\n\nProceed\n\nAction 02\n\n다음 단계 진행 — 확정 이후의 작업으로 넘어갑니다.\n\nCancel / Discard\n\nAction 03\n\n작업 취소와 렌더 결과 손실 — 취소나 다음 단계의 결과와 주의사항을 안내합니다.\n\n05-E · Design Trade-off\n\nLess repetition. Still accountable.\n\n반복을 줄이는 것과, 검수의 책임을 없애는 것은 달랐습니다.\n\n그리드 검수는 반복적인 확인 동작을 줄이는 방향이지만, 작은 이미지의 시각적 오류를 놓칠 가능성도 있습니다.\n\n검수 업무의 효율을 높이면서도 사용자 판단의 신뢰도를 유지하는 것이 중요한 과제였습니다.\n\n반복을 줄이면서도 검수의 신뢰도를 어떻게 유지할 것인가? 이것은 당시 설계에서도 중요했고, 지금 다시 검토한다면 더 개선하고 싶은 문제입니다.",
             "dark": "dark"
           }
         },
@@ -1330,7 +1393,7 @@
           "data": {
             "label": "Selected Design Decisions · 08 / 09",
             "title": "하나의 프로젝트가 지속적으로 운영되기 위해 필요한 결정들.",
-            "text": "OMNUUM에서 다뤘던 문제는 NFT 이미지 생성과 발행에만 국한되지 않았습니다.\n\n프로젝트를 함께 운영하는 사람의 권한, 사이트의 도메인, 요금과 운영 상태에도 별도의 설계가 필요했습니다.\n\nCard 01\n\nProject Team & Ownership\n\n프로젝트를 생성한 사람과 이후 운영 책임자가 다를 수 있는 상황을 고려했습니다. 팀 초대, 접근 권한, Owner 이전과 같은 협업 시나리오를 다뤘습니다.\n\nInvite\n\nAccess\n\nOwner Transfer\n\nCard 02\n\nTeam ≠ Membership\n\n프로젝트를 함께 제작하는 운영자와 NFT 참여자인 지갑 회원은 역할이 달랐습니다. 팀의 기능 접근 권한과 회원·태그 관리를 별도의 업무 영역으로 구분했습니다.\n\nTeam Access\n\nMembers\n\nTags\n\nCard 03\n\nCustom Domain\n\nDNS와 도메인처럼 비개발자에게 낯선 설정을 예시와 가이드로 설명하고, 외부 등록기관에서 진행해야 할 작업을 이해할 수 있도록 구성했습니다.\n\nDNS\n\nGuide\n\nRegistrar\n\nCard 04\n\nPricing & Payment\n\n호스팅과 Reveal 등 성격이 다른 비용, 플랜 만료와 결제 상태를 구분하여 운영 중 필요한 판단을 돕는 화면을 설계했습니다.\n\nHosting\n\nReveal\n\nPlan & Payment",
+            "text": "OMNUUM에서 다뤘던 문제는 NFT 이미지 생성과 발행에만 국한되지 않았습니다.\n\n프로젝트를 함께 운영하는 사람의 권한, 사이트의 도메인, 요금과 운영 상태에도 별도의 설계가 필요했습니다.\n\nCard 01\n\nProject Team & Ownership\n\n프로젝트를 생성한 사람과 이후 운영 책임자가 다를 수 있는 상황을 설계에 반영했습니다. 팀 초대, 접근 권한, Owner 이전과 같은 협업 시나리오를 설계했습니다.\n\nInvite\n\nAccess\n\nOwner Transfer\n\nCard 02\n\nTeam ≠ Membership\n\n프로젝트를 함께 제작하는 운영자와 NFT 참여자인 지갑 회원은 역할이 달랐습니다. 팀의 기능 접근 권한과 회원·태그 관리를 별도의 업무 영역으로 구분했습니다.\n\nTeam Access\n\nMembers\n\nTags\n\nCard 03\n\nCustom Domain\n\nDNS와 도메인처럼 비개발자에게 낯선 설정을 예시와 가이드로 설명하고, 외부 등록기관에서 진행해야 할 작업을 이해할 수 있도록 구성했습니다.\n\nDNS\n\nGuide\n\nRegistrar\n\nCard 04\n\nPricing & Payment\n\n호스팅과 Reveal 등 성격이 다른 비용, 플랜 만료와 결제 상태를 구분하여 운영 중 필요한 판단을 돕는 화면을 설계했습니다.\n\nHosting\n\nReveal\n\nPlan & Payment",
             "dark": "light"
           }
         },
@@ -1391,12 +1454,12 @@
             "label": "Evidence — 숫자로 남긴 것",
             "items": [
               {
-                "value": "수천 장",
-                "text": "한 번의 그리드 검수로 전체 결과를 확인하는 컬렉션 규모"
+                "value": "30–50%",
+                "text": "검수·재생성 시간 단축 (추정, 실측 기록 없음)"
               },
               {
-                "value": "5단계",
-                "text": "Create · Validate · Publish · Build · Operate — 하나의 Studio 흐름"
+                "value": "40–60%",
+                "text": "재생성 대상 이미지 감소 (추정, 실측 기록 없음)"
               }
             ]
           }
@@ -1487,7 +1550,7 @@
           "label": "MARPPLE SHOP 히어로",
           "hidden": false,
           "data": {
-            "kicker": "Product Design · Creator Commerce",
+            "kicker": "Product Design · 2020–2023 · Creator Commerce",
             "name": "MARPPLE SHOP",
             "subtitle": "크리에이터의 제작과 판매, 팬의 발견과 구매, 그리고 그 뒤의 운영까지.",
             "line": "",
@@ -1527,7 +1590,7 @@
           "hidden": false,
           "data": {
             "label": "3줄 요약 — 문제 · 내 판단 · 추정 결과",
-            "text": "문제 — 프로모션 콘텐츠를 바꿀 때마다 기기·언어별 이미지 9벌을 제작해 개발팀에 전달하고 반영을 요청해야 했습니다.\n\n내 판단 — 이미지 안에 고정되어 있던 텍스트를 분리해, 콘텐츠를 책임지는 운영자가 Admin에서 직접 수정·게시·노출을 관리할 수 있게 했습니다.\n\n추정 결과 — 콘텐츠 변경 리드타임 2–3일에서 당일 게시 수준으로 단축 (추정)\n근거 — 제작·전달·반영 요청 단계가 사라진 구조 기준의 추정치이며, 실측 기록은 없음.\n\n관찰 — 새로운 셀러가 메인에 노출된 사실을 SNS에 공유하는 모습이 확인됐다 (측정 수치가 아님)"
+            "text": "문제 — 프로모션 콘텐츠를 바꿀 때마다 기기·언어별 이미지 9벌을 제작해 개발팀에 전달하고 반영을 요청해야 했습니다.\n\n내 판단 — 이미지 안에 고정되어 있던 텍스트를 분리해, 콘텐츠를 책임지는 운영자가 Admin에서 직접 수정·게시·노출을 관리할 수 있게 했습니다.\n\n추정 결과 — 콘텐츠 변경 리드타임 2–3일에서 당일 게시 수준으로 단축 (추정)\n근거 — 제작·전달·반영 요청 단계가 사라진 구조 기준의 추정치이며, 실측 기록은 없음."
           }
         },
         {
@@ -1549,7 +1612,7 @@
           "hidden": false,
           "data": {
             "label": "02 / Decision — 새 화면보다 운영 권한의 재배치",
-            "text": "아홉 벌에서 한 번의 운영으로. 당시 프로모션 콘텐츠를 변경하려면 기기와 언어에 맞춰 3 × 3 = 9가지 이미지 버전을 제작해 개발팀에 전달해야 했습니다. 저는 이미지 안에 고정되어 있던 텍스트를 분리하고, 콘텐츠를 운영하는 담당자가 Admin에서 직접 수정·게시할 수 있는 방식을 제안했습니다. 핵심은 배너를 자동으로 만들어주는 기능이 아니라, 반복적인 수정과 게시 요청을 운영자 스스로 완료할 수 있는 작업으로 바꾸는 것이었습니다. 입력(CONTENT), 공개(PUBLISH), 노출(PLACEMENT)은 서로 다른 결정으로 구분했습니다.",
+            "text": "아홉 벌에서 한 번의 운영으로. 당시 프로모션 콘텐츠를 변경하려면 기기와 언어에 맞춰 3 × 3 = 9가지 이미지 버전을 제작해 개발팀에 전달해야 했습니다. 저는 이미지 안에 고정되어 있던 텍스트를 분리하고, 콘텐츠를 운영하는 담당자가 Admin에서 직접 수정·게시할 수 있는 방식으로 설계해 출시·운영했습니다. 핵심은 배너를 자동으로 만들어주는 기능이 아니라, 반복적인 수정과 게시 요청을 운영자 스스로 완료할 수 있는 작업으로 바꾸는 것이었습니다. 입력(CONTENT), 공개(PUBLISH), 노출(PLACEMENT)은 서로 다른 결정으로 구분했습니다.",
             "text2": ""
           }
         },
@@ -1681,7 +1744,7 @@
           "data": {
             "label": "My Role & Product Architecture · 04 / 09",
             "title": "고객이 보는 화면부터, 판매와 운영을 위한 도구까지.",
-            "text": "저는 MARPPLE SHOP에서 고객용 메인과 크리에이터 숍, 상품 제작·판매 관련 Seller Studio, 내부 운영 Admin, 브랜드용 Plus 관리 경험 등 여러 사용자 접점의 UX/UI 설계를 초기 약 2년간 단독으로 담당했고, 이후 신규 디자이너에게 인수인계하며 검수를 함께했습니다.\n\n각 영역에서는 서로 다른 문제를 다뤘습니다.\n\n01Buyer / Creator Shop\n\n발견, 상품 탐색, 구매\n\n02Seller Studio\n\n제작, 상품 설정, 가격·수익\n\n03Internal Admin\n\n플랫폼 콘텐츠와 프로모션 운영\n\n04Plus Admin\n\n브랜드·연결된 셀러와 콘텐츠 관리\n\n구매자가 상품을 보는 방식과 판매자가 가격을 설정하는 방식, 운영자가 콘텐츠를 게시하는 방식은 서로 다릅니다.\n\n저는 이 작업들이 실제 서비스 안에서 이어질 수 있도록 화면과 사용자 흐름을 설계하고 관련 팀과 협업했습니다.\n\n좋은 고객 경험은, 뒤에서 그 경험을 유지하는 사람의 작업까지 고려할 때 지속될 수 있습니다.",
+            "text": "저는 MARPPLE SHOP에서 고객용 메인과 크리에이터 숍, 상품 제작·판매 관련 Seller Studio, 내부 운영 Admin, 브랜드용 Plus 관리 경험 등 여러 사용자 접점의 UX/UI 설계를 초기 약 2년간 단독으로 담당했고, 이후 신규 디자이너에게 인수인계하며 검수를 함께했습니다.\n\n각 영역에서는 서로 다른 문제를 맡았습니다.\n\n01Buyer / Creator Shop\n\n발견, 상품 탐색, 구매\n\n02Seller Studio\n\n제작, 상품 설정, 가격·수익\n\n03Internal Admin\n\n플랫폼 콘텐츠와 프로모션 운영\n\n04Plus Admin\n\n브랜드·연결된 셀러와 콘텐츠 관리\n\n구매자가 상품을 보는 방식과 판매자가 가격을 설정하는 방식, 운영자가 콘텐츠를 게시하는 방식은 서로 다릅니다.\n\n저는 이 작업들이 실제 서비스 안에서 이어질 수 있도록 화면과 사용자 흐름을 설계하고 관련 팀과 협업했습니다.\n\n좋은 고객 경험은, 뒤에서 그 경험을 유지하는 사람의 작업까지 고려할 때 지속될 수 있습니다.",
             "dark": "dark"
           }
         },
@@ -1693,7 +1756,7 @@
           "data": {
             "label": "Featured Case · Content Operations · 05 / 09",
             "title": "아홉 벌에서 한 번의 운영으로.",
-            "text": "콘텐츠를 바꾸기 위해 반복해서 다른 팀에 요청해야 했던 업무를, 운영자가 직접 등록하고 게시하고 편성할 수 있는 경험으로 바꿨습니다.\n\n05-A · The Operational Problem\n\nThe problem wasn’t the banner.\n\n배너를 바꾸는 일보다, 배너를 바꾸기 위해 움직여야 하는 조직이 더 큰 문제였습니다.\n\n당시 프로모션 콘텐츠를 변경하려면 콘텐츠팀이 기기와 언어에 맞춰 여러 이미지 버전을 제작하고, 개발팀에 전달해 지정된 시점에 반영을 요청해야 했습니다.\n\n이미지 안에 문구가 포함돼 있었기 때문에 오타 하나를 고쳐도 관련 이미지를 다시 제작해야 했습니다.\n\n특히 이벤트가 주말에 시작되거나 수정이 필요한 경우에는 업무시간 외 대응도 발생했습니다.\n\nNine Asset Variations — 3 Device Layouts × 3 Languages\n\nPC\n\nKR\n\nPC\n\nEN\n\nPC\n\nJP\n\nTablet\n\nKR\n\nTablet\n\nEN\n\nTablet\n\nJP\n\nMobile\n\nKR\n\nMobile\n\nEN\n\nMobile\n\nJP\n\n3 × 3\n\n= 9\n\n가지 이미지 버전\n\n이미지 제작\n\n→\n\n개발팀 전달\n\n→\n\n수동 반영\n\n→\n\n수정 요청\n\n처음에는 부서 간 요청과 전달 속도를 개선하는 방법을 생각할 수 있었습니다.\n\n하지만 제가 주목한 것은 다른 지점이었습니다.\n\n콘텐츠를 책임지는 사람이, 정작 그 콘텐츠를 직접 바꿀 수 없었습니다.\n\n05-B · The Design Decision\n\nDon’t optimize the handoff. Remove the dependency.\n\n더 빨리 전달하는 대신, 직접 바꿀 수 있게 만들었습니다.\n\n저는 이미지 안에 고정되어 있던 텍스트를 분리하고, 콘텐츠를 운영하는 담당자가 Admin에서 직접 수정·게시할 수 있는 방식을 제안했습니다.\n\n관련 팀과 개발 리소스를 논의할 때에는 단순한 UI 기능보다 반복되는 제작·전달·게시 작업의 비용을 설명했습니다.\n\n기존 Plus 운영 경험에서 참고할 수 있는 패턴도 활용했습니다.\n\n핵심은 배너를 자동으로 만들어주는 기능이 아니라 반복적인 수정과 게시 요청을 운영자 스스로 완료할 수 있는 작업으로 바꾸는 것이었습니다.\n\nPrevious Workflow\n\nFixed image assets\n\n문구와 이미지가 결합된 결과물을 여러 버전으로 제작하고 전달.\n\n수정 요청\n\n→\n\n이미지 재작업\n\n→\n\n재전달\n\nDesigned Workflow\n\nEditable content\n\n이미지 자산과 문구를 구분하고 Admin에서 콘텐츠를 수정·관리.\n\n운영자가 수정\n\n→\n\n확인\n\n→\n\n게시\n\n업무의 속도보다, 업무를 완료할 수 있는 주체를 바꾸는 결정이었습니다.\n\n05-C · Content / Publish / Placement\n\nWhat. When. Where.\n\n입력, 공개, 노출은 서로 다른 결정이었습니다.\n\n운영자가 콘텐츠를 직접 수정하려면 단순한 등록 폼 하나로는 충분하지 않았습니다.\n\n무엇을 보여줄지, 언제 보여줄지, 어디에 배치할지를 각각 관리해야 했습니다.\n\n01 / Content\n\nWhat\n\n무엇을 보여줄 것인가\n\nPC·모바일 이미지, 한국어·영어·일본어 문구와 링크를 각각 입력하고 수정하는 경험을 설계했습니다.\n\n이미지에 모든 문구를 합치지 않고 필드별로 관리.\n\n02 / Publish\n\nWhen\n\n언제 보여줄 것인가\n\n콘텐츠를 작성하는 것과 공개하는 것은 다른 작업이었습니다. 공개·비공개·예약 상태와 게시 일정을 관리하도록 했습니다.\n\n공개\n\nPublish\n\n비공개\n\nDraft / Hidden\n\n예약 게시\n\nSchedule\n\n작성 상태와 실제 게시 상태를 구분한 운영 경험.\n\n03 / Placement\n\nWhere\n\n어디에 보여줄 것인가\n\n등록된 콘텐츠가 메인과 기획전에서 어디에, 어떤 순서로 노출될지도 운영자가 조정할 수 있도록 설계했습니다.\n\n⠿\n\n메인 프로모션\n\n01\n\n⠿\n\n기획전 배너\n\n02\n\n⠿\n\n크리에이터 콘텐츠\n\n03\n\n콘텐츠를 등록하는 일과 실제 노출 위치를 편성하는 일을 구분.\n\n하나의 입력 도구 안에서도, 사용자가 내리는 결정은 구별해야 했습니다.\n\n콘텐츠를 수정한 상태와 실제 고객에게 공개된 상태, 메인에서 노출되는 위치를 각각 이해할 수 있도록 구성했습니다.\n\n05-D · Errors & Recovery\n\n운영자가 직접 변경할 수 있다면, 실패했을 때도 이유를 알아야 했습니다.\n\n권한을 운영자에게 넘기면 잘못된 입력이나 파일 업로드가 실제 콘텐츠 운영에 영향을 줄 수 있습니다.\n\n그래서 이미지 규격이 맞지 않는 경우와 파일 용량이 기준을 초과한 경우를 서로 다른 오류로 안내했습니다.\n\nError 01\n\nImage Dimensions\n\n이미지의 가로·세로 규격 수정\n\nError 02\n\nFile Size\n\n파일 용량을 줄이거나 최적화\n\n같은 업로드 실패라도 원인이 다르면 사용자가 취해야 할 행동도 달라집니다.\n\n05-E · Internal Admin / Plus Admin\n\nShared patterns. Different responsibilities.\n\n같은 운영 경험을, 서로 다른 책임 범위에 맞춰.\n\n플랫폼 전체를 관리하는 Internal Admin과 브랜드별 사이트 및 연결된 셀러를 관리하는 Plus Admin은 유사한 콘텐츠 편집 작업을 필요로 했습니다.\n\n하지만 관리할 수 있는 대상과 범위는 같지 않았습니다.\n\nInternal Admin\n\nPlatform-wide operations\n\n플랫폼 전체의 콘텐츠·프로모션·셀러 관련 운영.\n\n플랫폼 콘텐츠 · 프로모션\n\n셀러 관련 운영\n\n메인 노출 편성\n\n공통으로 활용할 수 있는 운영 패턴은 유지하되, 각 운영자가 책임지는 범위를 구분했습니다.\n\n비슷한 관리자 화면을 만드는 것과, 다른 운영 책임을 설계하는 것은 같지 않았습니다.\n\n보이는 화면을 바꾸는 일을, 보이지 않는 반복 요청에서 분리했습니다.\n\n고객에게 보이는 경험뿐 아니라 그 경험을 유지하는 사람의 업무도 제품 디자인의 대상이었습니다.",
+            "text": "콘텐츠를 바꾸기 위해 반복해서 다른 팀에 요청해야 했던 업무를, 운영자가 직접 등록하고 게시하고 편성할 수 있는 경험으로 바꿨습니다.\n\n05-A · The Operational Problem\n\nThe problem wasn’t the banner.\n\n배너를 바꾸는 일보다, 배너를 바꾸기 위해 움직여야 하는 조직이 더 큰 문제였습니다.\n\n당시 프로모션 콘텐츠를 변경하려면 콘텐츠팀이 기기와 언어에 맞춰 여러 이미지 버전을 제작하고, 개발팀에 전달해 지정된 시점에 반영을 요청해야 했습니다.\n\n이미지 안에 문구가 포함돼 있었기 때문에 오타 하나를 고쳐도 관련 이미지를 다시 제작해야 했습니다.\n\n특히 이벤트가 주말에 시작되거나 수정이 필요한 경우에는 업무시간 외 대응도 발생했습니다.\n\nNine Asset Variations — 3 Device Layouts × 3 Languages\n\nPC\n\nKR\n\nPC\n\nEN\n\nPC\n\nJP\n\nTablet\n\nKR\n\nTablet\n\nEN\n\nTablet\n\nJP\n\nMobile\n\nKR\n\nMobile\n\nEN\n\nMobile\n\nJP\n\n3 × 3\n\n= 9\n\n가지 이미지 버전\n\n이미지 제작\n\n→\n\n개발팀 전달\n\n→\n\n수동 반영\n\n→\n\n수정 요청\n\n처음에는 부서 간 요청과 전달 속도를 개선하는 방법을 생각할 수 있었습니다.\n\n하지만 제가 주목한 것은 다른 지점이었습니다.\n\n콘텐츠를 책임지는 사람이, 정작 그 콘텐츠를 직접 바꿀 수 없었습니다.\n\n05-B · The Design Decision\n\nDon’t optimize the handoff. Remove the dependency.\n\n더 빨리 전달하는 대신, 직접 바꿀 수 있게 만들었습니다.\n\n저는 이미지 안에 고정되어 있던 텍스트를 분리하고, 콘텐츠를 운영하는 담당자가 Admin에서 직접 수정·게시할 수 있는 방식으로 설계해 출시·운영했습니다.\n\n관련 팀과 개발 리소스를 논의할 때에는 단순한 UI 기능보다 반복되는 제작·전달·게시 작업의 비용을 설명했습니다.\n\n기존 Plus 운영 경험에서 참고할 수 있는 패턴도 활용했습니다.\n\n핵심은 배너를 자동으로 만들어주는 기능이 아니라 반복적인 수정과 게시 요청을 운영자 스스로 완료할 수 있는 작업으로 바꾸는 것이었습니다.\n\nPrevious Workflow\n\nFixed image assets\n\n문구와 이미지가 결합된 결과물을 여러 버전으로 제작하고 전달.\n\n수정 요청\n\n→\n\n이미지 재작업\n\n→\n\n재전달\n\nDesigned Workflow\n\nEditable content\n\n이미지 자산과 문구를 구분하고 Admin에서 콘텐츠를 수정·관리.\n\n운영자가 수정\n\n→\n\n확인\n\n→\n\n게시\n\n업무의 속도보다, 업무를 완료할 수 있는 주체를 바꾸는 결정이었습니다.\n\n05-C · Content / Publish / Placement\n\nWhat. When. Where.\n\n입력, 공개, 노출은 서로 다른 결정이었습니다.\n\n운영자가 콘텐츠를 직접 수정하려면 단순한 등록 폼 하나로는 충분하지 않았습니다.\n\n무엇을 보여줄지, 언제 보여줄지, 어디에 배치할지를 각각 관리해야 했습니다.\n\n01 / Content\n\nWhat\n\n무엇을 보여줄 것인가\n\nPC·모바일 이미지, 한국어·영어·일본어 문구와 링크를 각각 입력하고 수정하는 경험을 설계했습니다.\n\n이미지에 모든 문구를 합치지 않고 필드별로 관리.\n\n02 / Publish\n\nWhen\n\n언제 보여줄 것인가\n\n콘텐츠를 작성하는 것과 공개하는 것은 다른 작업이었습니다. 공개·비공개·예약 상태와 게시 일정을 관리하도록 했습니다.\n\n공개\n\nPublish\n\n비공개\n\nDraft / Hidden\n\n예약 게시\n\nSchedule\n\n작성 상태와 실제 게시 상태를 구분한 운영 경험.\n\n03 / Placement\n\nWhere\n\n어디에 보여줄 것인가\n\n등록된 콘텐츠가 메인과 기획전에서 어디에, 어떤 순서로 노출될지도 운영자가 조정할 수 있도록 설계했습니다.\n\n⠿\n\n메인 프로모션\n\n01\n\n⠿\n\n기획전 배너\n\n02\n\n⠿\n\n크리에이터 콘텐츠\n\n03\n\n콘텐츠를 등록하는 일과 실제 노출 위치를 편성하는 일을 구분.\n\n하나의 입력 도구 안에서도, 사용자가 내리는 결정은 구별해야 했습니다.\n\n콘텐츠를 수정한 상태와 실제 고객에게 공개된 상태, 메인에서 노출되는 위치를 각각 이해할 수 있도록 구성했습니다.\n\n05-D · Errors & Recovery\n\n운영자가 직접 변경할 수 있다면, 실패했을 때도 이유를 알아야 했습니다.\n\n권한을 운영자에게 넘기면 잘못된 입력이나 파일 업로드가 실제 콘텐츠 운영에 영향을 줄 수 있습니다.\n\n그래서 이미지 규격이 맞지 않는 경우와 파일 용량이 기준을 초과한 경우를 서로 다른 오류로 안내했습니다.\n\nError 01\n\nImage Dimensions\n\n이미지의 가로·세로 규격 수정\n\nError 02\n\nFile Size\n\n파일 용량을 줄이거나 최적화\n\n같은 업로드 실패라도 원인이 다르면 사용자가 취해야 할 행동도 달라집니다.\n\n05-E · Internal Admin / Plus Admin\n\nShared patterns. Different responsibilities.\n\n같은 운영 경험을, 서로 다른 책임 범위에 맞춰.\n\n플랫폼 전체를 관리하는 Internal Admin과 브랜드별 사이트 및 연결된 셀러를 관리하는 Plus Admin은 유사한 콘텐츠 편집 작업을 필요로 했습니다.\n\n하지만 관리할 수 있는 대상과 범위는 같지 않았습니다.\n\nInternal Admin\n\nPlatform-wide operations\n\n플랫폼 전체의 콘텐츠·프로모션·셀러 관련 운영.\n\n플랫폼 콘텐츠 · 프로모션\n\n셀러 관련 운영\n\n메인 노출 편성\n\n공통으로 활용할 수 있는 운영 패턴은 유지하되, 각 운영자가 책임지는 범위를 구분했습니다.\n\n비슷한 관리자 화면을 만드는 것과, 다른 운영 책임을 설계하는 것은 같지 않았습니다.\n\n보이는 화면을 바꾸는 일을, 보이지 않는 반복 요청에서 분리했습니다.\n\n고객에게 보이는 경험뿐 아니라 그 경험을 유지하는 사람의 업무도 제품 디자인의 대상이었습니다.",
             "dark": "dark"
           }
         },
@@ -1735,7 +1798,7 @@
           "data": {
             "label": "Design Decision · Seller Studio · 06 / 09",
             "title": "디자인을 완성하는 것과, 상품을 판매하는 것은 다른 일이었습니다.",
-            "text": "MARPPLE SHOP에서는 크리에이터가 사진이나 디자인을 활용해 상품을 만들 수 있습니다.\n\n하지만 판매를 시작하려면 상품을 제작하는 것 외에도 어떤 옵션을 제공할지, 가격은 얼마로 설정할지, 판매 상태와 수익은 어떻게 관리할지 결정해야 했습니다.\n\n저는 제작 편집과 판매 설정을 서로 다른 작업으로 구분하면서, 크리에이터가 자신의 상품을 직접 운영할 수 있는 경험을 설계했습니다.\n\n06-A · Pricing & Earnings\n\nWhat will I earn?\n\n수수료보다 먼저, 내가 얼마를 받는지.\n\n판매 가격에는 상품 제작 비용과 판매자의 수익이 함께 반영됩니다.\n\n하지만 복잡한 수수료 구조를 이해하는 일이 크리에이터의 목표는 아니었습니다.\n\n크리에이터가 궁금한 것은 결국 “이 상품을 팔면 내가 얼마를 받는가?”였습니다.\n\n그래서 가격 설정을 바라보는 관점을 수수료 계산에서 판매자 수익으로 전환했습니다.\n\nCalculation-centered\n\n판매가 → 수수료 → 수익\n\n상품 가격에서 각종 비용이 차감되는 과정을 이해해야 합니다.\n\nSeller-centered\n\n내 수익 → 소비자 가격\n\n크리에이터가 얻고 싶은 수익을 기준으로 판매 가격을 판단합니다.\n\n디자인 가격을 정하면 소비자 가격과 판매 수량별 수익이 함께 보이는 실제 설정 화면.\n\n같은 가격 정보라도, 사용자가 중요하게 생각하는 것에서 시작하면 이해하는 방식이 달라집니다.\n\n06-B · Mobile Seller Experience\n\n상품 판매와 운영을 PC 앞에서만 할 필요는 없었습니다.\n\n크리에이터의 판매 활동은 상품 제작에만 머물지 않습니다.\n\n주문과 판매 현황을 확인하고, 상품을 관리하고, 자신의 숍 정보를 수정하는 작업도 이어집니다.\n\n모바일 Seller Studio에서는 작은 화면에 PC 메뉴를 그대로 줄여 넣기보다, 이동 중에도 필요한 작업을 발견하고 처리할 수 있는 정보구조를 고려했습니다.\n\n상품 관리\n\n판매·수익 확인\n\n주문 관리\n\n숍 정보 설정\n\n상품 노출 순서\n\n판매 통계",
+            "text": "MARPPLE SHOP에서는 크리에이터가 사진이나 디자인을 활용해 상품을 만들 수 있습니다.\n\n하지만 판매를 시작하려면 상품을 제작하는 것 외에도 어떤 옵션을 제공할지, 가격은 얼마로 설정할지, 판매 상태와 수익은 어떻게 관리할지 결정해야 했습니다.\n\n저는 제작 편집과 판매 설정을 서로 다른 작업으로 구분하면서, 크리에이터가 자신의 상품을 직접 운영할 수 있는 경험을 설계했습니다.\n\n06-A · Pricing & Earnings\n\nWhat will I earn?\n\n수수료보다 먼저, 내가 얼마를 받는지.\n\n판매 가격에는 상품 제작 비용과 판매자의 수익이 함께 반영됩니다.\n\n하지만 복잡한 수수료 구조를 이해하는 일이 크리에이터의 목표는 아니었습니다.\n\n크리에이터가 궁금한 것은 결국 “이 상품을 팔면 내가 얼마를 받는가?”였습니다.\n\n그래서 가격 설정을 바라보는 관점을 수수료 계산에서 판매자 수익으로 전환했습니다.\n\nCalculation-centered\n\n판매가 → 수수료 → 수익\n\n상품 가격에서 각종 비용이 차감되는 과정을 이해해야 합니다.\n\nSeller-centered\n\n내 수익 → 소비자 가격\n\n크리에이터가 얻고 싶은 수익을 기준으로 판매 가격을 판단합니다.\n\n디자인 가격을 정하면 소비자 가격과 판매 수량별 수익이 함께 보이는 실제 설정 화면.\n\n같은 가격 정보라도, 사용자가 중요하게 생각하는 것에서 시작하면 이해하는 방식이 달라집니다.\n\n06-B · Mobile Seller Experience\n\n상품 판매와 운영을 PC 앞에서만 할 필요는 없었습니다.\n\n크리에이터의 판매 활동은 상품 제작에만 머물지 않습니다.\n\n주문과 판매 현황을 확인하고, 상품을 관리하고, 자신의 숍 정보를 수정하는 작업도 이어집니다.\n\n모바일 Seller Studio에서는 작은 화면에 PC 메뉴를 그대로 줄여 넣기보다, 이동 중에도 필요한 작업을 발견하고 처리할 수 있는 정보구조를 설계했습니다.\n\n상품 관리\n\n판매·수익 확인\n\n주문 관리\n\n숍 정보 설정\n\n상품 노출 순서\n\n판매 통계",
             "dark": "light"
           }
         },
@@ -1785,7 +1848,7 @@
           "data": {
             "label": "Design Decision · Discovery & Main Renewal · 07 / 09",
             "title": "같은 상품이라도, 누구의 작품인지에 따라 다르게 보일 수 있도록.",
-            "text": "POD 상품은 같은 티셔츠나 머그컵처럼 동일한 상품 목업을 활용하는 경우가 많았습니다.\n\n서로 다른 크리에이터가 만든 디자인이더라도, 상품을 똑같은 크기와 배치로 나열하면 각자의 개성이 드러나기 어려웠습니다.\n\n당시 메인 페이지의 이용 행태를 검토하면서, 사용자가 첫 배너 이후의 콘텐츠를 충분히 탐색하지 않는다는 문제도 살펴봤습니다.\n\n저는 크리에이터와 상품을 보여주는 방식 자체를 다시 고민했습니다.\n\n상품을 나열하는 전시장이 아니라, 새로운 크리에이터를 발견하는 매거진처럼.\n\nDisplay Approach\n\nProduct-centered display\n\n유사한 상품 목업이 반복되는 진열.\n\nEditorial Approach\n\nEditorial discovery\n\n크리에이터와 상품, 기획전 콘텐츠가 서로 다른 크기와 구성으로 등장하는 메인 경험.\n\n01\n\n콘텐츠의 크기와 배열\n\n동일한 상품 그리드만 반복하기보다 배너와 기획전, 콘텐츠를 다양한 크기로 배치했습니다.\n\n02\n\n새로운 크리에이터의 발견\n\n이미 잘 알려진 셀러뿐 아니라 새로운 셀러와 그들의 상품이 노출될 기회를 고려했습니다.\n\n03\n\n크리에이터의 정체성과 상품 연결\n\n상품을 선택하기 전에 누가 만들었는지 이해할 수 있도록 크리에이터 정보와 상품 탐색을 연결했습니다.\n\nQualitative Observation\n\n발견 자체가 크리에이터에게 가치가 되도록.\n\n당시 작업을 돌아보면, 새로운 셀러가 메인에 노출된 사실을 SNS에 공유하는 모습을 확인할 수 있었습니다.\n\n이는 노출이 단순한 광고 지면 이상으로, 크리에이터가 자신의 활동을 알리는 기회가 될 수 있다는 신호였습니다.\n\n좋은 발견 경험은 상품을 보여주는 것에서 끝나지 않습니다.\n\n누구의 작품인지 이해하고, 관심을 갖고, 다른 상품을 탐색하는 행동으로 이어져야 했습니다.",
+            "text": "POD 상품은 같은 티셔츠나 머그컵처럼 동일한 상품 목업을 활용하는 경우가 많았습니다.\n\n서로 다른 크리에이터가 만든 디자인이더라도, 상품을 똑같은 크기와 배치로 나열하면 각자의 개성이 드러나기 어려웠습니다.\n\n당시 메인 페이지의 이용 행태를 검토하면서, 사용자가 첫 배너 이후의 콘텐츠를 충분히 탐색하지 않는다는 문제도 살펴봤습니다.\n\n저는 크리에이터와 상품을 보여주는 방식 자체를 다시 고민했습니다.\n\n상품을 나열하는 전시장이 아니라, 새로운 크리에이터를 발견하는 매거진처럼.\n\nDisplay Approach\n\nProduct-centered display\n\n유사한 상품 목업이 반복되는 진열.\n\nEditorial Approach\n\nEditorial discovery\n\n크리에이터와 상품, 기획전 콘텐츠가 서로 다른 크기와 구성으로 등장하는 메인 경험.\n\n01\n\n콘텐츠의 크기와 배열\n\n동일한 상품 그리드만 반복하기보다 배너와 기획전, 콘텐츠를 다양한 크기로 배치했습니다.\n\n02\n\n새로운 크리에이터의 발견\n\n이미 잘 알려진 셀러뿐 아니라 새로운 셀러와 그들의 상품이 노출될 기회를 만들었습니다.\n\n03\n\n크리에이터의 정체성과 상품 연결\n\n상품을 선택하기 전에 누가 만들었는지 이해할 수 있도록 크리에이터 정보와 상품 탐색을 연결했습니다.\n\nQualitative Observation\n\n발견 자체가 크리에이터에게 가치가 되도록.\n\n콘텐츠디자인팀·운영팀이 #마플샵 태그·멘션 기록을 확인해 피드백해줬는데, 새로운 셀러가 메인에 노출된 화면을 캡처해 SNS에 공유하며 좋아하는 모습이 반복됐습니다.\n\n이는 노출이 단순한 광고 지면 이상으로, 크리에이터가 자신의 활동을 알리는 기회가 될 수 있다는 신호였습니다.\n\n좋은 발견 경험은 상품을 보여주는 것에서 끝나지 않습니다.\n\n누구의 작품인지 이해하고, 관심을 갖고, 다른 상품을 탐색하는 행동으로 이어져야 했습니다.",
             "dark": "light"
           }
         },
@@ -1835,7 +1898,7 @@
           "data": {
             "label": "Selected Design Decisions · 08 / 09",
             "title": "만들고 판매하는 과정에는 다른 종류의 문제들이 남아 있었습니다.",
-            "text": "MARPPLE SHOP에서는 메인 페이지와 운영 Admin 외에도 상품 유형, 판매 설정, 크리에이터 숍과 구매 경험 등 여러 화면을 설계했습니다.\n\n01POD & Digital Goods\n\n실물 굿즈는 제작·옵션·배송을 고려해야 하지만, 디지털 상품은 파일과 사용 안내 등 전달 조건이 다릅니다. 같은 상품 등록 구조 안에서도 유형별로 필요한 정보를 구별했습니다.\n\n02Creator Shop Identity\n\n크리에이터의 프로필과 소개, 외부 채널, 상품 목록이 하나의 숍에서 어떻게 연결되는지 고려했습니다.\n\n01\n\n상품 발견\n\nDiscover\n\n02\n\n구매\n\nPurchase\n\n03\n\n주문 확인\n\nOrder\n\n03Order & Purchase Experience\n\n상품을 발견한 뒤 구매하고 주문을 확인하는 접점도 제품 경험의 일부로 다뤘습니다. 구매자가 다음 단계와 완료 상태를 이해할 수 있는 화면이 필요했습니다.",
+            "text": "MARPPLE SHOP에서는 메인 페이지와 운영 Admin 외에도 상품 유형, 판매 설정, 크리에이터 숍과 구매 경험 등 여러 화면을 설계했습니다.\n\n01POD & Digital Goods\n\n실물 굿즈는 제작·옵션·배송을 고려해야 하지만, 디지털 상품은 파일과 사용 안내 등 전달 조건이 다릅니다. 같은 상품 등록 구조 안에서도 유형별로 필요한 정보를 구별했습니다.\n\n02Creator Shop Identity\n\n크리에이터의 프로필과 소개, 외부 채널, 상품 목록이 하나의 숍에서 어떻게 연결되는지 설계했습니다.\n\n01\n\n상품 발견\n\nDiscover\n\n02\n\n구매\n\nPurchase\n\n03\n\n주문 확인\n\nOrder\n\n03Order & Purchase Experience\n\n상품을 발견한 뒤 구매하고 주문을 확인하는 접점도 제품 경험의 일부로 설계했습니다. 구매자가 다음 단계와 완료 상태를 이해할 수 있는 화면이 필요했습니다.",
             "dark": "light"
           }
         },
@@ -1926,12 +1989,12 @@
             "label": "Evidence — 숫자로 남긴 것",
             "items": [
               {
-                "value": "9 → 1",
-                "text": "기기·언어별 이미지 버전 9벌에서 하나의 운영 흐름으로"
+                "value": "2–3일 → 당일",
+                "text": "콘텐츠 변경 리드타임 (추정, 실측 기록 없음)"
               },
               {
-                "value": "4",
-                "text": "Buyer · Seller · Operator · Brand Manager — 연결한 사용자 접점"
+                "value": "9 → 1",
+                "text": "기기·언어별 이미지 버전 9벌에서 하나의 운영 흐름으로"
               }
             ]
           }
@@ -2049,10 +2112,10 @@
           "label": "소개 · 메타",
           "hidden": false,
           "data": {
-            "text": "누구나 자신의 디자인을 실제 상품으로 만들 수 있도록. MARPPLE은 사용자가 화면에서 이미지를 배치하는 순간부터 상품의 재질과 규격, 인쇄와 재단, 수량에 따른 제작 조건을 함께 고려해야 하는 커스터마이징 플랫폼입니다.",
+            "text": "MARPPLE은 사용자가 화면에서 이미지를 배치하는 순간부터 상품의 재질과 규격, 인쇄와 재단, 수량에 따른 제작 조건을 함께 고려해야 하는 커스터마이징 플랫폼입니다.",
             "role": "Product UX/UI · Maker / Sticker / BIZ",
             "scope": "Product Maker · Sticker Editor · Desktop & Mobile Navigation · BIZ Discovery",
-            "tools": "기재 범위 단독 담당 · 제작센터 방문과 현장 직원·운영자 인터뷰로 제작 과정 이해"
+            "tools": "Maker·Sticker·BIZ·GNB 범위 단독 담당 · 제작센터 방문과 현장 직원·운영자 인터뷰로 제작 과정 이해"
           }
         },
         {
@@ -2074,7 +2137,7 @@
             "label": "01 / Problem — 화면의 완성 ≠ 제작 가능",
             "headline": "A custom merchandise platform that brings personal designs to life.",
             "text": "화면에서 완성된 디자인이, 그대로 제작 가능한 것은 아니었습니다. 스티커에는 재단할 윤곽이 필요하고, 상품에 따라 인쇄할 수 있는 색상과 인쇄면의 조건이 달라집니다. 단체 제작에서는 수량과 단가 역시 중요한 판단 기준이 됩니다. 디자인할 수 있는 것과 실제 만들 수 있는 것 사이의 간격을 줄이는 일이 중요했습니다 — DESIGN → VALIDATE → PRODUCE → DELIVER.",
-            "text2": "누구나 자신의 디자인을 실제 상품으로 만들 수 있도록. MARPPLE은 사용자가 화면에서 이미지를 배치하는 순간부터 상품의 재질과 규격, 인쇄와 재단, 수량에 따른 제작 조건을 함께 고려해야 하는 커스터마이징 플랫폼입니다."
+            "text2": "MARPPLE은 사용자가 화면에서 이미지를 배치하는 순간부터 상품의 재질과 규격, 인쇄와 재단, 수량에 따른 제작 조건을 함께 고려해야 하는 커스터마이징 플랫폼입니다."
           }
         },
         {
@@ -2216,7 +2279,7 @@
           "data": {
             "label": "My Role & Product Scope · 04 / 09",
             "title": "새로운 제작 경험을 설계하고, 운영 중인 제품을 확장했습니다.",
-            "text": "MARPPLE에서는 상품 이미지 편집과 스티커 제작 도구를 담당했고, 이후 더 다양한 상품군을 다루는 과정에서 카테고리·GNB·탐색 경험과 제조 조건 관련 QA도 담당했습니다.\n\n중요한 점은 이 작업들이 하나의 시기에 이루어진 단일 리디자인이 아니라는 것입니다. 제품이 성장하면서 서로 다른 시점에 발생한 문제들을 다룬 경험입니다.\n\n2020–2022 / Maker & Sticker\n\n사용자가 직접 만드는 경험\n\n상품 이미지 편집, 스티커 자동 칼선과 직접 보정, 자유형·규격형 제작 가이드를 다뤘습니다.\n\nImage Editing\n\nCutline\n\nSticker Types\n\nEditor States\n\n2023 / BIZ & GNB\n\n다양한 상품을 찾고 제작을 준비하는 경험\n\n상품 분류와 GNB 구조, PC·모바일 탐색, 인쇄 조건과 수량별 가격 안내, 개발 QA를 다뤘습니다.\n\nTaxonomy\n\nNavigation\n\nPrint Constraints\n\nRelease QA\n\n새로운 제작 도구에서는 사용자가 어떻게 쉽게 시작할 것인가가 중요했습니다. 반면 운영 중인 서비스의 개선에서는 상품과 사용자 요구가 늘어날 때 어떻게 기존 구조를 확장하고 실제 동작까지 검증할 것인가가 중요했습니다.",
+            "text": "MARPPLE에서는 상품 이미지 편집과 스티커 제작 도구를 담당했고, 이후 더 다양한 상품군을 다루는 과정에서 카테고리·GNB·탐색 경험과 제조 조건 관련 QA도 담당했습니다.\n\n중요한 점은 이 작업들이 하나의 시기에 이루어진 단일 리디자인이 아니라는 것입니다. 제품이 성장하면서 서로 다른 시점에 발생한 문제들을 다룬 경험입니다.\n\n2020–2022 / Maker & Sticker\n\n사용자가 직접 만드는 경험\n\n상품 이미지 편집, 스티커 자동 칼선과 직접 보정, 자유형·규격형 제작 가이드를 설계했습니다.\n\nImage Editing\n\nCutline\n\nSticker Types\n\nEditor States\n\n2023 / BIZ & GNB\n\n다양한 상품을 찾고 제작을 준비하는 경험\n\n상품 분류와 GNB 구조, PC·모바일 탐색, 인쇄 조건과 수량별 가격 안내, 개발 QA를 담당했습니다.\n\nTaxonomy\n\nNavigation\n\nPrint Constraints\n\nRelease QA\n\n새로운 제작 도구에서는 사용자가 어떻게 쉽게 시작할 것인가가 중요했습니다. 반면 운영 중인 서비스의 개선에서는 상품과 사용자 요구가 늘어날 때 어떻게 기존 구조를 확장하고 실제 동작까지 검증할 것인가가 중요했습니다.",
             "dark": "light"
           }
         },
@@ -2269,7 +2332,7 @@
           "hidden": false,
           "data": {
             "label": "SIMULATED DEMO — Try the cutline flow",
-            "text": "실제 에디터가 아닙니다. 아트웍은 위 스티커 에디터 화면에서 가져왔고, 칼선 윤곽과 노드는 흐름을 설명하는 시뮬레이션 도식입니다. 자동 칼선을 눌러도 새로 계산되지 않습니다 — 미리 준비된 윤곽 상태가 표시될 뿐입니다. 칼선을 켜고 끄고, 노드를 끌어 보정하고, 스티커 종류와 인쇄 조건을 바꿔 보세요.\n\nSticker Type\n자유형 스티커\n규격형 스티커\nAutomatic Cutline\n자동 칼선\n표시 중\nRefine the Path · 윤곽 오프셋\n좁게\n넓게\n작업 영역의 노드를 직접 끌어 윤곽을 보정해 볼 수도 있습니다.\nPrint Conditions\n인쇄 색상·도수 조건 확인\nFreeform · 작업 순서\n이미지·텍스트를 배치합니다\n자동으로 만들어진 칼선을 확인합니다\n필요하면 노드와 경로를 직접 보정합니다\n인쇄 색상·도수 조건을 확인합니다\n데모 처음으로\nFreeform Sticker · Define the outline\n칼선 표시 중\n인쇄 색상 변환 미리보기 (시뮬레이션)\n아트웍은 실제 스티커 에디터 화면에서 가져온 것이고, 칼선 윤곽·노드·시트 칸은 제작 흐름을 설명하는 시뮬레이션 도식입니다. 실제 출시 화면이나 실제 생성 결과가 아닙니다.\n! 인쇄 조건을 확인해 주세요\n개별 이미지는 문제가 없더라도, 여러 이미지를 한 면에 배치하면 인쇄 가능한 색상 수를 초과할 수 있습니다. 화면에서 보이는 색상과 인쇄 가능한 색상으로 변환된 결과도 달라질 수 있습니다.\n문제가 있는 인쇄면으로 돌아갑니다\n색상 수를 줄이거나 이미지를 조정합니다\n변환된 결과를 확인하고 다시 진행합니다\n인쇄 색상·도수 관련 일부는 당시 설계안 또는 검토 중인 제안입니다. 실제 출시된 모든 제조 규칙을 설명하는 것이 아닙니다.\n자동 칼선이 표시된 준비된 상태입니다. 노드를 끌어 보정하거나, 규격형으로 바꿔 작업 순서가 어떻게 달라지는지 확인해 보세요."
+            "text": "실제 에디터가 아닙니다. 아트웍은 위 스티커 에디터 화면에서 가져왔고, 칼선 윤곽과 노드는 흐름을 설명하는 시뮬레이션 도식입니다. 자동 칼선을 눌러도 새로 계산되지 않습니다 — 미리 준비된 윤곽 상태가 표시될 뿐입니다. 칼선을 켜고 끄고, 노드를 끌어 보정하고, 스티커 종류와 인쇄 조건을 바꿔 보세요.\n\nSticker Type\n자유형 스티커\n규격형 스티커\nAutomatic Cutline\n자동 칼선\n표시 중\nRefine the Path · 윤곽 오프셋\n좁게\n넓게\n작업 영역의 노드를 직접 끌어 윤곽을 보정해 볼 수도 있습니다.\nPrint Conditions\n인쇄 색상·도수 조건 확인\nFreeform · 작업 순서\n이미지·텍스트를 배치합니다\n자동으로 만들어진 칼선을 확인합니다\n필요하면 노드와 경로를 직접 보정합니다\n인쇄 색상·도수 조건을 확인합니다\n데모 처음으로\nFreeform Sticker · Define the outline\n칼선 표시 중\n인쇄 색상 변환 미리보기 (시뮬레이션)\n아트웍은 실제 스티커 에디터 화면에서 가져온 것이고, 칼선 윤곽·노드·시트 칸은 제작 흐름을 설명하는 시뮬레이션 도식입니다. 실제 출시 화면이나 실제 생성 결과가 아닙니다.\n! 인쇄 조건을 확인해 주세요\n개별 이미지는 문제가 없더라도, 여러 이미지를 한 면에 배치하면 인쇄 가능한 색상 수를 초과할 수 있습니다. 화면에서 보이는 색상과 인쇄 가능한 색상으로 변환된 결과도 달라질 수 있습니다.\n문제가 있는 인쇄면으로 돌아갑니다\n색상 수를 줄이거나 이미지를 조정합니다\n변환된 결과를 확인하고 다시 진행합니다\n자동 칼선이 표시된 준비된 상태입니다. 노드를 끌어 보정하거나, 규격형으로 바꿔 작업 순서가 어떻게 달라지는지 확인해 보세요."
           }
         },
         {
@@ -2348,7 +2411,7 @@
           "data": {
             "label": "Design Decision · Product Discovery & GNB · 06 / 09",
             "title": "상품이 늘어난다면, 메뉴를 늘리는 것만으로는 부족했습니다.",
-            "text": "2023년에는 지류와 판촉·BIZ 상품 등 다양한 제작 상품군이 확대되면서, 사용자가 원하는 제품을 찾는 기준도 복잡해졌습니다. 사용자는 상품 이름을 이미 알고 찾아올 수도 있고, 사용 목적이나 종류를 살펴보면서 제작할 상품을 결정할 수도 있습니다.\n\n기존 의류 중심의 분류만으로 이러한 탐색을 모두 설명하기 어려웠습니다. 저는 이 시기의 카테고리·GNB·검색 관련 개선을 담당하며, 상품을 분류하는 기준과 사용자에게 추천하는 정보의 역할을 구별했습니다.\n\n06-A · Information Architecture\n\n상품이 무엇인지, 어떤 조건을 갖는지, 무엇을 추천할지는 다른 정보였습니다.\n\nCategory\n\n무슨 상품인가?\n\n상품군의 구분\n\n의류·지류·굿즈 등 상품군\n\nAttribute\n\n어떤 조건인가?\n\n상품의 조건\n\n상품의 종류·규격·재질 등\n\nCuration\n\n무엇을 제안하는가?\n\n운영자의 제안\n\n추천 상품·검색어·배너\n\n상품의 구조를 설명하는 정보와 운영자가 편성하는 콘텐츠를 구분해야 변화하는 상품군에 대응할 수 있었습니다.\n\nCategory·Attribute·Curation을 섞으면 단순해 보이지만, 사용자가 왜 이 상품을 보고 있는지 설명할 수 없게 됩니다.\n\n06-B · Desktop Navigation\n\nPC에서는 넓은 화면을 활용해 분류와 추천을 함께 비교하도록.\n\nPC의 Hover 메뉴에서는 여러 단계의 카테고리뿐 아니라 추천 검색어와 상품, 프로모션 콘텐츠까지 함께 보여줄 수 있었습니다. 하지만 한 화면에 많은 내용을 배치하는 것만으로 좋은 탐색이 만들어지지는 않습니다.\n\n상품을 찾는 흐름과 추천 콘텐츠를 발견하는 흐름이 서로 방해하지 않도록 정보의 관계와 시각적 우선순위를 검토했습니다.\n\nDiscovery & Curation 상품 탐색과 추천 콘텐츠를 하나의 메뉴 안에서 함께 제공합니다.\n\n넓은 화면에서 여러 분류와 콘텐츠를 한 번에 비교할 수 있는 것이 PC 탐색의 강점이었습니다.\n\n06-C · Mobile Navigation\n\n모바일에서는 메뉴의 깊이보다, 다시 탐색할 수 있는 길이 중요했습니다.\n\n모바일 사용자는 메인 페이지에서 순서대로 상품을 탐색할 수도 있지만, 외부 링크를 통해 특정 상품의 깊은 페이지로 바로 들어올 수도 있습니다. 이때 단순한 뒤로 가기만으로는 새로운 상품군을 찾기 어렵습니다.\n\n저는 현재 위치를 알려주는 카테고리 정보와 전체 메뉴에 접근하는 경로를 구분하고, 상품명 줄바꿈과 스크롤 상태 같은 실제 사용 문제도 함께 검토했습니다.\n\nBack\n\n이전 경로로 돌아가는 행동\n\nMenu\n\n새로운 탐색 목적지를 찾는 행동\n\nBack은 이전 경로로 돌아가는 행동이고, Menu는 새로운 탐색 목적지를 찾는 행동입니다. 두 행동을 하나의 기능으로 취급하지 않는 것이 중요했습니다.",
+            "text": "2023년에는 지류와 판촉·BIZ 상품 등 다양한 제작 상품군이 확대되면서, 사용자가 원하는 제품을 찾는 기준도 복잡해졌습니다. 사용자는 상품 이름을 이미 알고 찾아올 수도 있고, 사용 목적이나 종류를 살펴보면서 제작할 상품을 결정할 수도 있습니다.\n\n기존 의류 중심의 분류만으로 이러한 탐색을 모두 설명하기 어려웠습니다. 저는 이 시기의 카테고리·GNB·검색 관련 개선을 담당하며, 상품을 분류하는 기준과 사용자에게 추천하는 정보의 역할을 구별했습니다.\n\n06-A · Information Architecture\n\n상품이 무엇인지, 어떤 조건을 갖는지, 무엇을 추천할지는 다른 정보였습니다.\n\nCategory\n\n무슨 상품인가?\n\n상품군의 구분\n\n의류·지류·굿즈 등 상품군\n\nAttribute\n\n어떤 조건인가?\n\n상품의 조건\n\n상품의 종류·규격·재질 등\n\nCuration\n\n무엇을 제안하는가?\n\n운영자의 제안\n\n추천 상품·검색어·배너\n\n상품의 구조를 설명하는 정보와 운영자가 편성하는 콘텐츠를 구분해야 변화하는 상품군에 대응할 수 있었습니다.\n\nCategory·Attribute·Curation을 섞으면 단순해 보이지만, 사용자가 왜 이 상품을 보고 있는지 설명할 수 없게 됩니다.\n\n06-B · Desktop Navigation\n\nPC에서는 넓은 화면을 활용해 분류와 추천을 함께 비교하도록.\n\nPC의 Hover 메뉴에서는 여러 단계의 카테고리뿐 아니라 추천 검색어와 상품, 프로모션 콘텐츠까지 함께 보여줄 수 있었습니다. 하지만 한 화면에 많은 내용을 배치하는 것만으로 좋은 탐색이 만들어지지는 않습니다.\n\n상품을 찾는 흐름과 추천 콘텐츠를 발견하는 흐름이 서로 방해하지 않도록 정보의 관계와 시각적 우선순위를 설계했습니다.\n\nDiscovery & Curation 상품 탐색과 추천 콘텐츠를 하나의 메뉴 안에서 함께 제공합니다.\n\n넓은 화면에서 여러 분류와 콘텐츠를 한 번에 비교할 수 있는 것이 PC 탐색의 강점이었습니다.\n\n06-C · Mobile Navigation\n\n모바일에서는 메뉴의 깊이보다, 다시 탐색할 수 있는 길이 중요했습니다.\n\n모바일 사용자는 메인 페이지에서 순서대로 상품을 탐색할 수도 있지만, 외부 링크를 통해 특정 상품의 깊은 페이지로 바로 들어올 수도 있습니다. 이때 단순한 뒤로 가기만으로는 새로운 상품군을 찾기 어렵습니다.\n\n저는 현재 위치를 알려주는 카테고리 정보와 전체 메뉴에 접근하는 경로를 구분하고, 상품명 줄바꿈과 스크롤 상태 같은 실제 사용 문제도 함께 점검했습니다.\n\nBack\n\n이전 경로로 돌아가는 행동\n\nMenu\n\n새로운 탐색 목적지를 찾는 행동\n\nBack은 이전 경로로 돌아가는 행동이고, Menu는 새로운 탐색 목적지를 찾는 행동입니다. 두 행동을 하나의 기능으로 취급하지 않는 것이 중요했습니다.",
             "dark": "light"
           }
         },
@@ -2390,7 +2453,7 @@
           "data": {
             "label": "Design Decision · Print Constraints & Ordering · 07 / 09",
             "title": "화면에서는 괜찮아 보여도, 실제로 인쇄할 수 없는 디자인이 있었습니다.",
-            "text": "사용자가 상품에 이미지를 배치할 때, 화면에서는 원하는 색상과 구성이 자연스러워 보일 수 있습니다. 하지만 실제 제작에서는 상품별 인쇄 방식과 허용 색상, 인쇄면의 조건이 달랐습니다.\n\n특히 개별 이미지는 문제가 없더라도 여러 이미지를 한 면에 배치했을 때 인쇄 가능한 색상 수를 초과하는 경우가 있었습니다. 이러한 제약을 결제 직전에 처음 발견하게 하는 것보다, 사용자가 디자인을 결정하는 순간 이해할 수 있도록 하는 방식이 필요했습니다.\n\n07-A · Printable Design\n\n제작 조건을 경고문이 아니라, 수정할 수 있는 정보로.\n\nColor Conversion\n\n왜 달라지는지 미리 안내\n\n인쇄 가능한 색상으로 변환되는 상황에서, 왜 결과가 달라지는지 미리 안내하는 방법을 설계했습니다.\n\nPrint Area Validation\n\n인쇄면 전체의 조건\n\n개별 이미지가 아니라 인쇄면 전체의 조건 때문에 발생하는 오류를 고려했습니다.\n\nRecovery Action\n\n수정할 수 있는 경로\n\n문제가 있는 인쇄면으로 돌아가 사용자가 수정할 수 있도록 하는 경로를 검토했습니다.\n\n인쇄 색상·도수 관련 일부는 당시 설계안 또는 검토 중인 제안입니다. 실제 출시된 모든 제조 규칙을 설명하는 것이 아닙니다.\n\n07-B · Quantity & Pricing\n\n단체 주문에서는 수량을 바꿔가며 가격을 비교할 수 있어야 했습니다.\n\nBIZ 상품은 주문 수량에 따라 단가가 달라지는 경우가 있습니다. 수량별 가격표에 숫자와 단위가 반복되거나 모바일 화면에서 정보가 지나치게 압축되면, 사용자가 원하는 주문 조건을 비교하기 어렵습니다.\n\n저는 관련 가격표의 가독성과 표시 문제를 QA 과정에서 확인하고 개발팀과 개선 작업을 진행했습니다.\n\nPrinting Conditions\n\n제작 가능한가?\n\n인쇄면과 색상·도수의 조건을 사용자가 편집 중 이해하도록.\n\nOrder Quantity\n\n얼마나 제작할 것인가?\n\n수량에 따른 단가와 주문 조건을 비교하기 쉽게.\n\n실제 제작의 제약을 이해할 수 있어야, 사용자는 자신 있게 다음 행동을 결정할 수 있습니다.",
+            "text": "사용자가 상품에 이미지를 배치할 때, 화면에서는 원하는 색상과 구성이 자연스러워 보일 수 있습니다. 하지만 실제 제작에서는 상품별 인쇄 방식과 허용 색상, 인쇄면의 조건이 달랐습니다.\n\n특히 개별 이미지는 문제가 없더라도 여러 이미지를 한 면에 배치했을 때 인쇄 가능한 색상 수를 초과하는 경우가 있었습니다. 이러한 제약을 결제 직전에 처음 발견하게 하는 것보다, 사용자가 디자인을 결정하는 순간 이해할 수 있도록 하는 방식이 필요했습니다.\n\n07-A · Printable Design\n\n제작 조건을 경고문이 아니라, 수정할 수 있는 정보로.\n\nColor Conversion\n\n왜 달라지는지 미리 안내\n\n인쇄 가능한 색상으로 변환되는 상황에서, 왜 결과가 달라지는지 미리 안내하는 방법을 설계했습니다.\n\nPrint Area Validation\n\n인쇄면 전체의 조건\n\n개별 이미지가 아니라 인쇄면 전체의 조건 때문에 발생하는 오류를 설계에 반영했습니다.\n\nRecovery Action\n\n수정할 수 있는 경로\n\n문제가 있는 인쇄면으로 돌아가 사용자가 수정할 수 있는 경로를 설계했습니다.\n\n\n07-B · Quantity & Pricing\n\n단체 주문에서는 수량을 바꿔가며 가격을 비교할 수 있어야 했습니다.\n\nBIZ 상품은 주문 수량에 따라 단가가 달라지는 경우가 있습니다. 수량별 가격표에 숫자와 단위가 반복되거나 모바일 화면에서 정보가 지나치게 압축되면, 사용자가 원하는 주문 조건을 비교하기 어렵습니다.\n\n저는 관련 가격표의 가독성과 표시 문제를 QA 과정에서 확인하고 개발팀과 개선 작업을 진행했습니다.\n\nPrinting Conditions\n\n제작 가능한가?\n\n인쇄면과 색상·도수의 조건을 사용자가 편집 중 이해하도록.\n\nOrder Quantity\n\n얼마나 제작할 것인가?\n\n수량에 따른 단가와 주문 조건을 비교하기 쉽게.\n\n실제 제작의 제약을 이해할 수 있어야, 사용자는 자신 있게 다음 행동을 결정할 수 있습니다.",
             "dark": "light"
           }
         },
@@ -2432,7 +2495,7 @@
           "data": {
             "label": "Selected Design Decisions · 08 / 09",
             "title": "실제로 만드는 과정에는 더 많은 작은 판단이 필요했습니다.",
-            "text": "MARPPLE에서 다룬 작업은 스티커 제작과 GNB뿐만이 아니었습니다. 이미지 편집, 상품별 안내, 검색과 모바일 탐색, 배포 이후의 QA까지 다양한 사용 상황을 검토했습니다.\n\n01Image Editing in Product Context\n\n이미지 필터와 변형을 독립적인 도구로 끝내지 않고, 최종 결과가 실제 상품의 제작 영역에 적용된 상태로 이어지도록 구성했습니다.\n\n02Search & Navigation States\n\n검색 자동완성과 카테고리 이동, 헤더의 표시 상태가 서로 방해하지 않도록 검토했습니다. 특히 작은 화면에서 긴 상품명과 스크롤 위치를 다루는 문제가 있었습니다.\n\n03Design-to-Development QA\n\n설계한 메뉴가 실제 화면에서 어떻게 동작하는지 확인하고, 카테고리 표기·로딩·스크롤·상품 노출 문제를 개발팀과 함께 점검했습니다.\n\n04Production-aware Product Design\n\n디자인 화면이 실제 생산 작업과 어떻게 연결되는지 고려하면서, 사용자에게 필요한 제작 가이드와 경고를 검토했습니다.",
+            "text": "MARPPLE에서 다룬 작업은 스티커 제작과 GNB뿐만이 아니었습니다. 이미지 편집, 상품별 안내, 검색과 모바일 탐색, 배포 이후의 QA까지 다양한 사용 상황을 점검했습니다.\n\n01Image Editing in Product Context\n\n이미지 필터와 변형을 독립적인 도구로 끝내지 않고, 최종 결과가 실제 상품의 제작 영역에 적용된 상태로 이어지도록 구성했습니다.\n\n02Search & Navigation States\n\n검색 자동완성과 카테고리 이동, 헤더의 표시 상태가 서로 방해하지 않도록 설계했습니다. 특히 작은 화면에서 긴 상품명과 스크롤 위치를 다루는 문제가 있었습니다.\n\n03Design-to-Development QA\n\n설계한 메뉴가 실제 화면에서 어떻게 동작하는지 확인하고, 카테고리 표기·로딩·스크롤·상품 노출 문제를 개발팀과 함께 점검했습니다.\n\n04Production-aware Product Design\n\n디자인 화면이 실제 생산 작업과 어떻게 연결되는지 고려하면서, 사용자에게 필요한 제작 가이드와 경고를 설계했습니다.",
             "dark": "light"
           }
         },
@@ -2543,12 +2606,8 @@
             "label": "Evidence — 숫자로 남긴 것",
             "items": [
               {
-                "value": "3",
-                "text": "Category · Attribute · Curation — 나눈 탐색 정보의 관점"
-              },
-              {
-                "value": "5단계",
-                "text": "Design · Validate · Produce · Deliver · Improve — 제작 흐름"
+                "value": "70–80%",
+                "text": "자유형 스티커 제작 건 기준 자동 칼선 그대로 사용률 (추정, 실측 기록 없음)"
               }
             ]
           }
@@ -2650,6 +2709,12 @@
           "hidden": false,
           "data": {
             "items": [
+              {
+                "name": "Guild Wiki",
+                "desc": "길드원 60명이 실제로 쓰는 커뮤니티 위키. 누구나 글·사진을 올리고, 성격검사 카드로 서로를 알아가는 공간을 설계·배포·운영 중입니다.",
+                "meta": "Community · AI-assisted build & operation · Cloudflare Workers · D1 · R2 — Live, in use",
+                "image": ""
+              },
               {
                 "name": "Journale",
                 "desc": "Turn a camera roll into a story you can revisit and shape.",
@@ -2767,12 +2832,12 @@
             "logo": "JH/L®",
             "items": [
               {
-                "name": "© 2020—2027",
+                "name": "© 2020—2026",
                 "text": "Still becoming."
               },
               {
                 "name": "Product Designer",
-                "text": "A-Z. No fixed domain"
+                "text": "A–Z, any domain."
               },
               {
                 "name": "Seoul, South Korea",
