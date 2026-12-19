@@ -1439,10 +1439,10 @@
         {
           "id": "outcome-64",
           "type": "outcome",
-          "label": "Measured — 출시·운영된 제품",
+          "label": "Shipped — 출시·운영된 제품",
           "hidden": false,
           "data": {
-            "label": "Measured — 출시·운영된 제품",
+            "label": "Shipped — 출시·운영된 제품",
             "text": "OMNUUM은 단순한 콘셉트 디자인이 아니라 실제 출시·운영된 제품이었습니다. 생성 규칙부터 검수, 민팅과 Reveal, 웹사이트, 팀과 멤버십, 결제에 이르기까지 서로 다른 작업을 하나의 제품 안에서 이해할 수 있는 경험으로 구체화했습니다."
           }
         },
@@ -1974,10 +1974,10 @@
         {
           "id": "outcome-92",
           "type": "outcome",
-          "label": "Measured — 줄어든 전달 부담",
+          "label": "Outcome — 줄어든 전달 부담",
           "hidden": false,
           "data": {
-            "label": "Measured — 줄어든 전달 부담",
+            "label": "Outcome — 줄어든 전달 부담",
             "text": "MARPPLE SHOP에서는 크리에이터의 제작·판매와 팬의 발견·구매, 플랫폼의 운영·브랜드 관리를 연결하는 여러 제품 경험에 참여했습니다. 운영자가 Admin을 통해 직접 변경할 수 있는 범위가 넓어지면서, 콘텐츠팀과 개발팀 사이의 반복적인 전달 부담이 줄어든 경험도 있었습니다."
           }
         },
@@ -2591,10 +2591,10 @@
         {
           "id": "outcome-124",
           "type": "outcome",
-          "label": "Measured — 적용·검증·배포까지",
+          "label": "Shipped — 적용·검증·배포까지",
           "hidden": false,
           "data": {
-            "label": "Measured — 적용·검증·배포까지",
+            "label": "Shipped — 적용·검증·배포까지",
             "text": "MARPPLE에서는 이미지 편집과 스티커 제작 경험을 다루고, 이후 운영 중인 제품의 카테고리·GNB·상품 탐색 개선과 개발 QA에도 참여했습니다. 2023년 10월에는 카테고리 적용과 스테이지 검증, 배포 체크와 이후 QA에 참여했습니다."
           }
         },
